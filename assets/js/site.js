@@ -67,7 +67,7 @@
       ["Environmental footprint", "impact/giving.html#environment"] ] },
     { h: "Company", items: [
       ["About", "company/about.html"], ["Team", "company/team.html"], ["Careers", "company/careers.html"],
-      ["Contact", "company/contact.html"], ["Investor", "investor.html"], ["Log in", "login.html"] ] }
+      ["Contact", "company/contact.html"], ["Privacy", "company/privacy.html"], ["Investor", "investor.html"], ["Log in", "login.html"] ] }
   ];
 
   /* ── Root: work out the site root from this script's own URL ───────── */
