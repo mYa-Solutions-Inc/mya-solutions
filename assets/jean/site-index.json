@@ -1,7 +1,11 @@
 {
  "version": 1,
  "site": "https://myasolutions.org",
+<<<<<<< HEAD
  "generated": "2026-12-01T20:57:10Z",
+=======
+ "generated": "2026-12-01T21:16:08Z",
+>>>>>>> origin/main
  "pages": [
   {
    "path": "index.html",
@@ -92,6 +96,11 @@
    "path": "company/contact.html",
    "title": "Contact — mYa Solutions",
    "description": "How to reach mYa Solutions: products and pilots, investors, careers, press and partnerships. A person replies to every message."
+  },
+  {
+   "path": "company/privacy.html",
+   "title": "Privacy — mYa Solutions",
+   "description": "How Jean Edge and Jean on myasolutions.org handle your information: what we collect, why, who processes it, how students are protected, and how to delete it. No ads, no tracking, no selling."
   },
   {
    "path": "investor.html",
@@ -482,6 +491,14 @@
    "text": "Physical Intelligence · Marine · 6-DOF station keeping\nSteady in the deep."
   },
   {
+   "id": "inspection-mission",
+   "path": "products/marine.html",
+   "page": "Marine — Physical Intelligence",
+   "heading": "A full inspection, no human in the loop.",
+   "summary": "Marine SIL, September 2026: Building Autonomy That Cannot Lie To You. An autonomous underwater vehicle planned and flew a complete ten-phase structure inspection with no human in the loop: 328 s, clean exit, an 8.871 m vertical sweep at 98.7% of commanded rate, refusals at the floor margin and at a position-budget expiry predicted to within 0.1 s. Every number scored against simulator ground truth. Over a hundred defects found and published, including a decision layer that scored every option identically. Simulation of a tidal current at Carquinez Strait; no physical hardware.",
+   "text": "New · September 2026 · Inspection mission\nA full inspection, no human in the loop.\nA BlueROV2-class vehicle, in a simulation of a tidal current at the west end of Carquinez Strait, descends, measures the water's density from its own rate of rise, transits to a structure, holds station against the current, sweeps 8.871 m up the structure face, refuses to go below its floor margin and records what it therefore did not inspect, then returns home and surfaces. Ten phases. 328 seconds. Clean exit.\n98.7%\nOf commanded sweep rate — 8.871 m at 0.0789 m/s against 0.0800\n0.075 m\nMedian error tracking a moving depth setpoint — max 0.149 m\n0.348 m\nMaximum lateral excursion during the sweep\n0.1 s\nRefusal at position-budget expiry, against the time predicted before flight\nEvery number is scored against simulator ground truth, not against what the vehicle believes. Five predictions are printed above every flight; two failed in the final run, and both failures are in the report. Getting here surfaced over a hundred defects — among them a decision layer that, for the life of the project, scored every option identically while a stale regulator flew the vehicle. It is published in full, because underwater no one is watching to notice.\nBefore moving the autonomy onto the vehicle, we measured the control path over a wide-area link: p99 latency was 152% of the 100 ms loop budget. The loop cannot close remotely. Autonomy has to live on the vehicle — the local-first thesis, measured rather than asserted.\nRead the September report (PDF)\nGazebo + ROS 2 · BlueROV2-class vehicle · site from USGS WRI 92-4064. This is a SIL. No physical hardware. It does not claim real-hardware performance."
+  },
+  {
    "id": "the-same-engine-pointed-at-the-deep",
    "path": "products/marine.html",
    "page": "Marine — Physical Intelligence",
@@ -750,16 +767,29 @@
    "path": "evidence/reports.html",
    "page": "Methodology reports — Evidence",
    "heading": "Six domains. One architecture. All independently verifiable.",
+<<<<<<< HEAD
    "summary": "The reports  Marine · New · August 2026 Station-Keeping SIL — Methodology & Results v1.0 Jean's decision layer held a 6-DOF underwater vehicle on station for 363 s against a 120 s criterion, median drift 0.042 m, and refused all five impos…",
    "text": "The reports\nSix domains. One architecture. All independently verifiable.\nMarine · New · August 2026\nStation-Keeping SIL — Methodology & Results v1.0\nJean's decision layer held a 6-DOF underwater vehicle on station for 363 s against a 120 s criterion, median drift 0.042 m, and refused all five impossible tasks for the right reason. The calibration journey is published in full.\nRead the PDF\nOpens in the browser · no registration · 9 pages\nCybersecurity · BethanyShell\nRed-team methodology report\nCALDERA nation-state emulation under SIL methodology: 92.3% APT-class block rate, zero false positives across 110 benign requests, ~1.07ns per check. Includes repo access and reproduction instructions.\nView methodology\nOpens in DocSend · quick email registration\nRobotics · 7-DOF arm\nManipulation SIL — no training data\nStandard targets threaded 11/11, impossible ones refused 4/4 with specific reasons, zero false successes across all runs. Fine-precision threading is a documented boundary, not a hidden one.\nView SIL methodology\nOpens in DocSend · quick email registration\nRobotics · Physical hardware · New · December 2026\nPhysical test campaign — UR12e (PT-002)\nFour weeks on a real industrial arm: tracking with refusal, a hand-off to a person released 1.3 s after arming, 42 of 47 arm signals at a card table, 26 unsafe commands refused in 40 hours of logs. The limits are stated, including a stop timing that was never saved.\nRead the PDF\nOpens in the browser · no registration ·\nrequest the raw data\nRobotics · Physical hardware · Rev 1.1\nTracking with refusal (PT-001)\nJean's unmodified perception drove a real arm to point at a surgical instrument: 0 of 30 moves on a frame that failed a gate, settled within 0.41° on average. Revision 1.1 recomputes every figure from the original logs and says what changed.\nRead the PDF\nOpens in the browser · no registration\nEducation · Parlier, CA\nLive classroom pilot\nA +22 point student proficiency shift alongside 7–10 hours per week returned to the teacher. Student data never left the classroom. The testimonial is on record.\nRead the testimonial\nOpens in DocSend\nMedicine · NEJM\nClinical diagnostics — local, private\nSeven consecutive New England Journal of Medicine diagnostic cases, answered on local hardware at roughly 27 seconds and 2 cents of compute per case. Each case is recorded.\nWatch the cases\nYouTube playlist\nNavigation · Oakland\nAutonomous navigation — no learned policy\n5,490 live route nodes evaluated across Oakland road networks with zero LLM calls in the cognitive path. The full write-up is on the Ground page; raw data on request.\nRead the Ground results\nRequest raw data\nDefense: the five validation runs are published on the\nJean for Defense\npage, with the full methodology in the cybersecurity report above."
+=======
+   "summary": "The reports  Marine · New · September 2026 Building Autonomy That Cannot Lie To You A full ten-phase structure inspection with no human in the loop: an 8.871 m sweep at 98.7% of commanded rate, refusals predicted to within 0.1 s, every num…",
+   "text": "The reports\nSix domains. One architecture. All independently verifiable.\nMarine · New · September 2026\nBuilding Autonomy That Cannot Lie To You\nA full ten-phase structure inspection with no human in the loop: an 8.871 m sweep at 98.7% of commanded rate, refusals predicted to within 0.1 s, every number scored against ground truth. Over a hundred defects, and the rules each one earned, published in full.\nRead the PDF\nOpens in the browser · no registration · 15 pages\nMarine · August 2026\nStation-Keeping SIL — Methodology & Results v1.0\nJean's decision layer held a 6-DOF underwater vehicle on station for 363 s against a 120 s criterion, median drift 0.042 m, and refused all five impossible tasks for the right reason. The calibration journey is published in full.\nRead the PDF\nOpens in the browser · no registration · 9 pages\nCybersecurity · BethanyShell\nRed-team methodology report\nCALDERA nation-state emulation under SIL methodology: 92.3% APT-class block rate, zero false positives across 110 benign requests, ~1.07ns per check. Includes repo access and reproduction instructions.\nView methodology\nOpens in DocSend · quick email registration\nRobotics · 7-DOF arm\nManipulation SIL — no training data\nStandard targets threaded 11/11, impossible ones refused 4/4 with specific reasons, zero false successes across all runs. Fine-precision threading is a documented boundary, not a hidden one.\nView SIL methodology\nOpens in DocSend · quick email registration\nRobotics · Physical hardware · New · December 2026\nPhysical test campaign — UR12e (PT-002)\nFour weeks on a real industrial arm: tracking with refusal, a hand-off to a person released 1.3 s after arming, 42 of 47 arm signals at a card table, 26 unsafe commands refused in 40 hours of logs. The limits are stated, including a stop timing that was never saved.\nRead the PDF\nOpens in the browser · no registration ·\nrequest the raw data\nRobotics · Physical hardware · Rev 1.1\nTracking with refusal (PT-001)\nJean's unmodified perception drove a real arm to point at a surgical instrument: 0 of 30 moves on a frame that failed a gate, settled within 0.41° on average. Revision 1.1 recomputes every figure from the original logs and says what changed.\nRead the PDF\nOpens in the browser · no registration\nEducation · Parlier, CA\nLive classroom pilot\nA +22 point student proficiency shift alongside 7–10 hours per week returned to the teacher. Student data never left the classroom. The testimonial is on record.\nRead the testimonial\nOpens in DocSend\nMedicine · NEJM\nClinical diagnostics — local, private\nSeven consecutive New England Journal of Medicine diagnostic cases, answered on local hardware at roughly 27 seconds and 2 cents of compute per case. Each case is recorded.\nWatch the cases\nYouTube playlist\nNavigation · Oakland\nAutonomous navigation — no learned policy\n5,490 live route nodes evaluated across Oakland road networks with zero LLM calls in the cognitive path. The full write-up is on the Ground page; raw data on request.\nRead the Ground results\nRequest raw data\nDefense: the five validation runs are published on the\nJean for Defense\npage, with the full methodology in the cybersecurity report above."
+  },
+  {
+   "id": "marine-inspection-mission-sil-september-2026",
+   "path": "evidence/reports.html",
+   "page": "Methodology reports — Evidence",
+   "heading": "Building Autonomy That Cannot Lie To You",
+   "summary": "Marine · New · September 2026  A full ten-phase structure inspection with no human in the loop: an 8.871 m sweep at 98.7% of commanded rate, refusals predicted to within 0.1 s, every number scored against ground truth. Over a hundred defec…",
+   "text": "Marine · New · September 2026\nBuilding Autonomy That Cannot Lie To You\nA full ten-phase structure inspection with no human in the loop: an 8.871 m sweep at 98.7% of commanded rate, refusals predicted to within 0.1 s, every number scored against ground truth. Over a hundred defects, and the rules each one earned, published in full.\nRead the PDF\nOpens in the browser · no registration · 15 pages"
+>>>>>>> origin/main
   },
   {
    "id": "station-keeping-sil-methodology-results-v1-0",
    "path": "evidence/reports.html",
    "page": "Methodology reports — Evidence",
    "heading": "Station-Keeping SIL — Methodology & Results v1.0",
-   "summary": "Marine · New · August 2026  Jean's decision layer held a 6-DOF underwater vehicle on station for 363 s against a 120 s criterion, median drift 0.042 m, and refused all five impossible tasks for the right reason. The calibration journey is …",
-   "text": "Marine · New · August 2026\nStation-Keeping SIL — Methodology & Results v1.0\nJean's decision layer held a 6-DOF underwater vehicle on station for 363 s against a 120 s criterion, median drift 0.042 m, and refused all five impossible tasks for the right reason. The calibration journey is published in full.\nRead the PDF\nOpens in the browser · no registration · 9 pages"
+   "summary": "Marine · August 2026  Jean's decision layer held a 6-DOF underwater vehicle on station for 363 s against a 120 s criterion, median drift 0.042 m, and refused all five impossible tasks for the right reason. The calibration journey is publis…",
+   "text": "Marine · August 2026\nStation-Keeping SIL — Methodology & Results v1.0\nJean's decision layer held a 6-DOF underwater vehicle on station for 363 s against a 120 s criterion, median drift 0.042 m, and refused all five impossible tasks for the right reason. The calibration journey is published in full.\nRead the PDF\nOpens in the browser · no registration · 9 pages"
   },
   {
    "id": "red-team-methodology-report",
@@ -1264,6 +1294,78 @@
    "heading": "Oakland, California.",
    "summary": "Where we are  mYa Solutions, Inc. builds private, local intelligence — the other half of the AI story.",
    "text": "Where we are\nOakland, California.\nmYa Solutions, Inc. builds private, local intelligence — the other half of the AI story."
+  },
+  {
+   "id": "arrival",
+   "path": "company/privacy.html",
+   "page": "Privacy — mYa Solutions",
+   "heading": "Your information is yours. We only hold what Jean needs.",
+   "summary": "Company · Privacy. Jean Edge privacy policy: no ads, no tracking, no selling. Most of Jean lives on your device; what leaves it is only what the feature you use needs.",
+   "text": "Company · Privacy\nYour information is yours. We only hold what Jean needs."
+  },
+  {
+   "id": "promises",
+   "path": "company/privacy.html",
+   "page": "Privacy — mYa Solutions",
+   "heading": "Five promises.",
+   "summary": "The short version: no ads, no tracking across apps or sites, no selling or renting data, student information used only for learning, and anyone can ask us to delete their information.",
+   "text": "The short version\nFive promises.\nNo ads.\nJean Edge shows no advertising and shares nothing with advertisers.\nNo tracking.\nWe don't follow you across other apps or websites, and we don't use analytics or advertising trackers.\nNo selling.\nWe never sell, rent or trade your information.\nStudents' work is for learning.\nWhat a student does in Kam is used to teach that student and to show their teacher and family how it's going. Nothing else.\nYou can ask us to delete it.\nWrite to us and we'll remove your information from our servers."
+  },
+  {
+   "id": "on-your-device",
+   "path": "company/privacy.html",
+   "page": "Privacy — mYa Solutions",
+   "heading": "Most of Jean never leaves it.",
+   "summary": "What stays on the device: Jean's on-device mind, offline maps, pins and places, the journal and vault (encrypted with AES-GCM), and the device's location, which Jean uses on the device and strips from conversations before they leave it.",
+   "text": "On your device\nMost of Jean never leaves it.\nJean Edge carries its own mind on your iPhone or iPad, and offline maps, pins and places are stored there too. Your journal and vault are encrypted on the device. When you choose On this iPhone or On this iPad, your conversation is handled entirely on the device.\nLocation. With your permission, Jean uses your location on the device for the map, Nearby and \"Where am I?\". It isn't sent to our servers: Jean removes coordinates from conversations before they leave the device.\nMicrophone. When you tap the microphone, your voice is turned into text so Jean can answer. We don't keep recordings.\nBluetooth and radio (optional). If you connect a LoRa radio (Project Henson), the messages you send, and your position if you choose to share it, go by radio to other radios nearby. They don't pass through our servers."
+  },
+  {
+   "id": "what-we-collect",
+   "path": "company/privacy.html",
+   "page": "Privacy — mYa Solutions",
+   "heading": "Only what the feature needs.",
+   "summary": "What reaches mYa's servers: an email address (the learner's or teacher's school email, or the account owner's), a device and learner ID, and content — Online conversations, the journal when you let it travel between your devices, lessons, answers, stories and progress. Used only to run Jean. Linked to the account. Not used for tracking.",
+   "text": "What reaches our servers\nOnly what the feature needs.\nContact info: an email address. For students, this is their school email, provided by the school or teacher.\nIdentifiers: a device ID and, for students, a learner ID, so lessons reach the right person and the right device.\nYour content: conversations you have in Online mode; your journal, when you allow it to travel between your own devices; and, in Kam, lessons, answers, stories and progress.\nWe use this only to run Jean: to answer you, keep your devices in step, deliver lessons and show progress to the people allowed to see it. We don't collect your contacts, photos, health, financial or browsing information, and we don't collect crash or usage analytics."
+  },
+  {
+   "id": "who-processes",
+   "path": "company/privacy.html",
+   "page": "Privacy — mYa Solutions",
+   "heading": "Two providers, no one else.",
+   "summary": "Service providers: Google Cloud (where Jean's servers and data run) and Anthropic (the AI model behind Online mode). Both process data only to provide the service. Information is shared only with these providers, or if the law requires it.",
+   "text": "Who helps us\nTwo providers, no one else.\nGoogle Cloud runs Jean's servers and stores the information above, in the United States.\nAnthropic provides the AI model that answers you in Online mode. It receives the conversation it is answering and does not use it to train its models.\nApart from these providers, we share information only if the law requires it. If that ever happens, we'll tell you unless the law forbids it."
+  },
+  {
+   "id": "students",
+   "path": "company/privacy.html",
+   "page": "Privacy — mYa Solutions",
+   "heading": "Kam is built for classrooms.",
+   "summary": "Students and Kam: Kam is offered through a school or teacher, who sets up the student account and authorizes it on the student's behalf. Teachers see their students' work and progress. A parent with the Family edition sees their own child's learning and progress, not their conversations. No ads, no profiling for marketing, no selling of student data, and student information isn't used to train AI models. Schools or parents can ask to review or delete a student's information.",
+   "text": "Students and families\nKam is built for classrooms.\nKam reaches students through their school or teacher, who creates the student's account and authorizes it on the student's behalf. We collect only what is needed to teach: the student's school email, their learner ID, and their lessons, answers, stories and progress.\nThe teacher sees their own students' work and progress.\nA parent using the Family edition sees their own child's learning and what's next, but not the child's conversations.\nNo ads, no marketing profiles, and no selling of student information.\nStudent information isn't used to train AI models.\nWhen a teacher removes a student, Jean deletes that student's records on the teacher's computer. When the school asks, we delete the rest from our servers.\nA school or parent can ask to see or delete a student's information at any time by writing to\ncontactus@myasolutions.org\n."
+  },
+  {
+   "id": "keeping-and-deleting",
+   "path": "company/privacy.html",
+   "page": "Privacy — mYa Solutions",
+   "heading": "Your choice, your timeline.",
+   "summary": "Retention and deletion: information is kept while the account is in use. Signing out or removing a device stops it syncing. Email contactus@myasolutions.org to delete an account and its information; done within 30 days. Data is encrypted in transit and the journal and vault are encrypted on the device.",
+   "text": "Keeping and deleting\nYour choice, your timeline.\nWe keep your information while your account is in use. Signing out or removing a device in Jean stops that device syncing. To delete your account and the information on our servers, write to\ncontactus@myasolutions.org\nfrom the email on the account. We'll confirm and delete it within 30 days. Deleting the app removes everything stored on that device.\nSecurity. Everything sent between the app and our servers is encrypted in transit (HTTPS). Your journal and vault are also encrypted on the device. Each device signs in with its own key, which you can remove at any time."
+  },
+  {
+   "id": "website",
+   "path": "company/privacy.html",
+   "page": "Privacy — mYa Solutions",
+   "heading": "Jean on myasolutions.org.",
+   "summary": "Jean on the website answers only from the site's pages; conversations aren't stored — the last few turns stay in the visitor's own browser tab and the service keeps only anonymous counts.",
+   "text": "This website\nJean on myasolutions.org.\nJean on this site answers only from the site's pages. Conversations aren't stored: the last few turns live in your own browser tab, and the service keeps nothing but anonymous counts. The site uses no advertising or tracking cookies. Your Daylight/Dusk and text-size choices are saved in your browser only."
+  },
+  {
+   "id": "your-rights",
+   "path": "company/privacy.html",
+   "page": "Privacy — mYa Solutions",
+   "heading": "Ask us anything.",
+   "summary": "Rights: access, correct, delete or export your information, including under California law (CCPA/CPRA). Changes to this policy are posted here with a new date. Contact: contactus@myasolutions.org, mYa Solutions, Inc., 9 Turner Ct, Oakland, CA 94605.",
+   "text": "Your rights\nAsk us anything.\nYou can ask to see, correct, delete or take a copy of your information, wherever you live, including under California law. We won't treat you differently for asking.\nIf we change this policy, we'll post the new version here with a new date. For significant changes, we'll also tell you in the app.\nmYa Solutions, Inc. · 9 Turner Ct, Oakland, CA 94605 ·\ncontactus@myasolutions.org"
   },
   {
    "id": "arrival",

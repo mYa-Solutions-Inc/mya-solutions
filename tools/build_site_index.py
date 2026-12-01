@@ -36,7 +36,7 @@ PAGES = [
     "products/ground.html", "products/air.html", "products/pricing.html",
     "evidence/reports.html", "evidence/become-a-believer.html",
     "impact/giving.html", "impact/b-corp.html",
-    "company/about.html", "company/team.html", "company/careers.html", "company/contact.html",
+    "company/about.html", "company/team.html", "company/careers.html", "company/contact.html", "company/privacy.html",
     "investor.html", "login.html",
 ]
 
