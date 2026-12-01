@@ -1,7 +1,7 @@
 {
  "version": 1,
  "site": "https://myasolutions.org",
- "generated": "2026-10-03T22:50:38Z",
+ "generated": "2026-12-01T02:46:06Z",
  "pages": [
   {
    "path": "index.html",
@@ -92,6 +92,11 @@
    "path": "company/contact.html",
    "title": "Contact — mYa Solutions",
    "description": "How to reach mYa Solutions: products and pilots, investors, careers, press and partnerships. A person replies to every message."
+  },
+  {
+   "path": "company/privacy.html",
+   "title": "Privacy — mYa Solutions",
+   "description": "How Jean Edge and Jean on myasolutions.org handle your information: what we collect, why, who processes it, how students are protected, and how to delete it. No ads, no tracking, no selling."
   },
   {
    "path": "investor.html",
@@ -1256,6 +1261,78 @@
    "heading": "Oakland, California.",
    "summary": "Where we are  mYa Solutions, Inc. builds private, local intelligence — the other half of the AI story.",
    "text": "Where we are\nOakland, California.\nmYa Solutions, Inc. builds private, local intelligence — the other half of the AI story."
+  },
+  {
+   "id": "arrival",
+   "path": "company/privacy.html",
+   "page": "Privacy — mYa Solutions",
+   "heading": "Your information is yours. We only hold what Jean needs.",
+   "summary": "Company · Privacy. Jean Edge privacy policy: no ads, no tracking, no selling. Most of Jean lives on your device; what leaves it is only what the feature you use needs.",
+   "text": "Company · Privacy\nYour information is yours. We only hold what Jean needs."
+  },
+  {
+   "id": "promises",
+   "path": "company/privacy.html",
+   "page": "Privacy — mYa Solutions",
+   "heading": "Five promises.",
+   "summary": "The short version: no ads, no tracking across apps or sites, no selling or renting data, student information used only for learning, and anyone can ask us to delete their information.",
+   "text": "The short version\nFive promises.\nNo ads.\nJean Edge shows no advertising and shares nothing with advertisers.\nNo tracking.\nWe don't follow you across other apps or websites, and we don't use analytics or advertising trackers.\nNo selling.\nWe never sell, rent or trade your information.\nStudents' work is for learning.\nWhat a student does in Kam is used to teach that student and to show their teacher and family how it's going. Nothing else.\nYou can ask us to delete it.\nWrite to us and we'll remove your information from our servers."
+  },
+  {
+   "id": "on-your-device",
+   "path": "company/privacy.html",
+   "page": "Privacy — mYa Solutions",
+   "heading": "Most of Jean never leaves it.",
+   "summary": "What stays on the device: Jean's on-device mind, offline maps, pins and places, the journal and vault (encrypted with AES-GCM), and the device's location, which Jean uses on the device and strips from conversations before they leave it.",
+   "text": "On your device\nMost of Jean never leaves it.\nJean Edge carries its own mind on your iPhone or iPad, and offline maps, pins and places are stored there too. Your journal and vault are encrypted on the device. When you choose On this iPhone or On this iPad, your conversation is handled entirely on the device.\nLocation. With your permission, Jean uses your location on the device for the map, Nearby and \"Where am I?\". It isn't sent to our servers: Jean removes coordinates from conversations before they leave the device.\nMicrophone. When you tap the microphone, your voice is turned into text so Jean can answer. We don't keep recordings.\nBluetooth and radio (optional). If you connect a LoRa radio (Project Henson), the messages you send, and your position if you choose to share it, go by radio to other radios nearby. They don't pass through our servers."
+  },
+  {
+   "id": "what-we-collect",
+   "path": "company/privacy.html",
+   "page": "Privacy — mYa Solutions",
+   "heading": "Only what the feature needs.",
+   "summary": "What reaches mYa's servers: an email address (the learner's or teacher's school email, or the account owner's), a device and learner ID, and content — Online conversations, the journal when you let it travel between your devices, lessons, answers, stories and progress. Used only to run Jean. Linked to the account. Not used for tracking.",
+   "text": "What reaches our servers\nOnly what the feature needs.\nContact info: an email address. For students, this is their school email, provided by the school or teacher.\nIdentifiers: a device ID and, for students, a learner ID, so lessons reach the right person and the right device.\nYour content: conversations you have in Online mode; your journal, when you allow it to travel between your own devices; and, in Kam, lessons, answers, stories and progress.\nWe use this only to run Jean: to answer you, keep your devices in step, deliver lessons and show progress to the people allowed to see it. We don't collect your contacts, photos, health, financial or browsing information, and we don't collect crash or usage analytics."
+  },
+  {
+   "id": "who-processes",
+   "path": "company/privacy.html",
+   "page": "Privacy — mYa Solutions",
+   "heading": "Two providers, no one else.",
+   "summary": "Service providers: Google Cloud (where Jean's servers and data run) and Anthropic (the AI model behind Online mode). Both process data only to provide the service. Information is shared only with these providers, or if the law requires it.",
+   "text": "Who helps us\nTwo providers, no one else.\nGoogle Cloud runs Jean's servers and stores the information above, in the United States.\nAnthropic provides the AI model that answers you in Online mode. It receives the conversation it is answering and does not use it to train its models.\nApart from these providers, we share information only if the law requires it. If that ever happens, we'll tell you unless the law forbids it."
+  },
+  {
+   "id": "students",
+   "path": "company/privacy.html",
+   "page": "Privacy — mYa Solutions",
+   "heading": "Kam is built for classrooms.",
+   "summary": "Students and Kam: Kam is offered through a school or teacher, who sets up the student account and authorizes it on the student's behalf. Teachers see their students' work and progress. A parent with the Family edition sees their own child's learning and progress, not their conversations. No ads, no profiling for marketing, no selling of student data, and student information isn't used to train AI models. Schools or parents can ask to review or delete a student's information.",
+   "text": "Students and families\nKam is built for classrooms.\nKam reaches students through their school or teacher, who creates the student's account and authorizes it on the student's behalf. We collect only what is needed to teach: the student's school email, their learner ID, and their lessons, answers, stories and progress.\nThe teacher sees their own students' work and progress.\nA parent using the Family edition sees their own child's learning and what's next, but not the child's conversations.\nNo ads, no marketing profiles, and no selling of student information.\nStudent information isn't used to train AI models.\nWhen a teacher removes a student, Jean deletes that student's records on the teacher's computer. When the school asks, we delete the rest from our servers.\nA school or parent can ask to see or delete a student's information at any time by writing to\ncontactus@myasolutions.org\n."
+  },
+  {
+   "id": "keeping-and-deleting",
+   "path": "company/privacy.html",
+   "page": "Privacy — mYa Solutions",
+   "heading": "Your choice, your timeline.",
+   "summary": "Retention and deletion: information is kept while the account is in use. Signing out or removing a device stops it syncing. Email contactus@myasolutions.org to delete an account and its information; done within 30 days. Data is encrypted in transit and the journal and vault are encrypted on the device.",
+   "text": "Keeping and deleting\nYour choice, your timeline.\nWe keep your information while your account is in use. Signing out or removing a device in Jean stops that device syncing. To delete your account and the information on our servers, write to\ncontactus@myasolutions.org\nfrom the email on the account. We'll confirm and delete it within 30 days. Deleting the app removes everything stored on that device.\nSecurity. Everything sent between the app and our servers is encrypted in transit (HTTPS). Your journal and vault are also encrypted on the device. Each device signs in with its own key, which you can remove at any time."
+  },
+  {
+   "id": "website",
+   "path": "company/privacy.html",
+   "page": "Privacy — mYa Solutions",
+   "heading": "Jean on myasolutions.org.",
+   "summary": "Jean on the website answers only from the site's pages; conversations aren't stored — the last few turns stay in the visitor's own browser tab and the service keeps only anonymous counts.",
+   "text": "This website\nJean on myasolutions.org.\nJean on this site answers only from the site's pages. Conversations aren't stored: the last few turns live in your own browser tab, and the service keeps nothing but anonymous counts. The site uses no advertising or tracking cookies. Your Daylight/Dusk and text-size choices are saved in your browser only."
+  },
+  {
+   "id": "your-rights",
+   "path": "company/privacy.html",
+   "page": "Privacy — mYa Solutions",
+   "heading": "Ask us anything.",
+   "summary": "Rights: access, correct, delete or export your information, including under California law (CCPA/CPRA). Changes to this policy are posted here with a new date. Contact: contactus@myasolutions.org, mYa Solutions, Inc., 9 Turner Ct, Oakland, CA 94605.",
+   "text": "Your rights\nAsk us anything.\nYou can ask to see, correct, delete or take a copy of your information, wherever you live, including under California law. We won't treat you differently for asking.\nIf we change this policy, we'll post the new version here with a new date. For significant changes, we'll also tell you in the app.\nmYa Solutions, Inc. · 9 Turner Ct, Oakland, CA 94605 ·\ncontactus@myasolutions.org"
   },
   {
    "id": "arrival",
