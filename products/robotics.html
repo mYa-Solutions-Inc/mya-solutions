@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jean for Robotics — mYa Solutions</title>
-<meta name="description" content="Jean controls a 7-DOF robotic arm without training data — deterministic reasoning, not a learned policy. 11/11 standard threading, 4/4 impossible tasks refused, zero false successes.">
+<meta name="description" content="Jean controls a 7-DOF robotic arm without training data — deterministic reasoning, not a learned policy. 11/11 standard threading, 4/4 impossible tasks refused, zero false successes. Then four weeks on a real UR12e industrial arm, with raw data.">
 <link rel="canonical" href="https://myasolutions.org/products/robotics.html">
 <meta property="og:title" content="Jean for Robotics — Physical intelligence. No training required.">
 <meta property="og:description" content="11/11 standard threading, 4/4 impossible tasks refused with reasons, zero false successes — no training data.">
@@ -16,7 +16,7 @@
 <link rel="stylesheet" href="../assets/css/blocks.css">
 <script src="../assets/js/site.js" defer></script>
 </head>
-<body data-group="Products" data-back="products/physical.html" data-back-label="Physical" data-jean-suggest="What did the arm achieve?|What are the honest limits?|Can I get the raw data?">
+<body data-group="Products" data-back="products/physical.html" data-back-label="Physical" data-jean-suggest="What did the arm achieve?|What happened on the real arm?|What are the honest limits?|Can I get the raw data?">
 <div data-site-header></div>
 <main id="main">
 
@@ -39,6 +39,7 @@
     <p class="lede">Jean controls a 7-DOF robotic arm using <strong>deterministic reasoning</strong> — not a learned policy, not a neural network trained on millions of examples. The same engine that handles education and cybersecurity handles a physical arm in the real world.</p>
     <div class="actions">
       <a class="btn btn--primary" href="#proof">See the results ↓</a>
+      <a class="btn btn--line" href="#physical-arm">On a real arm ↓</a>
       <a class="btn btn--line" href="#get-in-touch">Start a conversation</a>
     </div>
   </div>
@@ -119,7 +120,7 @@
       <div class="section-head">
         <p class="eyebrow">The receipts</p>
         <h2 class="title">Every trial documented. <span class="em">Raw data available.</span></h2>
-        <p class="lede">This is a Software-in-the-Loop test — ROS 2, MoveIt 2, Gazebo on an AWS x86 instance. No physical hardware. All results posted publicly. Full methodology and raw JSON available on request.</p>
+        <p class="lede">This is a Software-in-the-Loop test — ROS 2, MoveIt 2, Gazebo on an AWS x86 instance. No physical hardware. All results posted publicly. Full methodology and raw JSON available on request. The physical-hardware results follow below.</p>
       </div>
       <h3 class="title-sm">Per-trial results — standard target (1.2mm eye)</h3>
       <div class="table-wrap"><table class="table">
@@ -143,6 +144,45 @@
     </div>
   </section>
 
+  <!-- Physical hardware: PT-001, PT-002 -->
+  <section class="band" id="physical-arm" data-summary="On a real arm. For four weeks, 23 October to 19 November 2026, Jean drove a Universal Robots UR12e industrial arm with real cameras, a real gripper and a person in the cell. Two physical test reports record it, and a script recomputes every figure from the raw logs. 0 of 30 moves made on a frame that failed a perception gate; let go 1.3 s after arming when a person took a mug; 42 of 47 arm signals at the card table completed; 26 unsafe or impossible commands refused in 40 hours of arm logs, each with its cause. Honest limits: hand-eye calibration reached 5.98 mm against a 3 mm target, the 72 ms stop timing was never saved to a file, and the sample sizes are small.">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">On a real arm · Universal Robots UR12e · 23 Oct – 19 Nov 2026</p>
+        <h2 class="title">Then we put Jean on real hardware. <span class="em">Every number has its raw file.</span></h2>
+        <p class="lede">For four weeks Jean drove an industrial arm with real cameras, a real gripper and a person in the cell. She tracked an instrument and refused to move on bad perception, handed a person a mug, and played cards at a table. Two physical test reports record it, and a script recomputes every figure from the logs.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="stat-n">0 of 30</div><div class="stat-l">Moves made on a camera frame that failed a perception gate. 25 frames refused, each with a stated cause</div></div>
+        <div class="stat"><div class="stat-n">1.3 s</div><div class="stat-l">From watching for a hand-off to letting go, when a person took the mug at a 12.8 N pull</div></div>
+        <div class="stat"><div class="stat-n">42/47</div><div class="stat-l">Arm signals at the card table completed. The other 5 she stopped short and said why</div></div>
+        <div class="stat"><div class="stat-n">26</div><div class="stat-l">Unsafe or impossible commands refused in 40 hours of arm logs, each naming its cause</div></div>
+      </div>
+      <h3 class="title-sm mt-3">What was measured</h3>
+      <div class="table-wrap"><table class="table">
+        <thead><tr><th>Test</th><th>Result</th><th>Evidence</th></tr></thead>
+        <tbody>
+          <tr class="is-hero"><td>Tracking with refusal, 24 Oct (PT-001)</td><td>Settled within 0.41° on average, 0.63° worst; depth surface noise 0.551 mm</td><td>Raw data</td></tr>
+          <tr><td>Hand-off, 15 Nov</td><td>Five taught steps, each within 0.0021° of the taught pose; released on the person's pull</td><td>Raw data</td></tr>
+          <tr><td>Card table, 15–19 Nov</td><td>35 blackjack plays and pieces of advice, 0 departures from basic strategy; 4 of 5 hole-card pairs read by her own camera</td><td>Raw data</td></tr>
+          <tr><td>The arm's own logs, 15–19 Nov</td><td>26 sessions, 40 hours at 20 Hz, no gap in the record longer than half a second</td><td>Raw data</td></tr>
+          <tr><td>Stop path, 5 Nov</td><td>72 ms worst case against a 2,000 ms requirement</td><td>Record only: shown on screen, never saved</td></tr>
+        </tbody>
+      </table></div>
+      <div class="card blueprint mt-3" style="border-color:var(--color-accent-400);background:var(--color-accent-100);padding:40px 38px">
+        <p class="card-kicker">What the hardware did not show</p>
+        <h3>The limits are in the reports, with the numbers.</h3>
+        <p>Hand-eye calibration reached <strong>5.98 mm</strong> against a 3 mm target, and the two calibration methods disagree by 128 mm. The <strong>72 ms stop timing was never written to a file</strong>, so it stays record only. One operator, one arm, small samples: these are measured demonstrations, not a statistical qualification. Re-checking the logs also corrected PT-001's own count of refusals from 29 to 25. The arm has since been returned; the campaign is closed.</p>
+      </div>
+      <div class="actions mt-3">
+        <a class="btn btn--primary" href="../evidence/reports/physical-test-pt002-campaign.pdf" target="_blank" rel="noopener">Read the campaign report (PT-002)</a>
+        <a class="btn btn--line" href="../evidence/reports/physical-test-pt001-v1.1.pdf" target="_blank" rel="noopener">Read PT-001</a>
+        <a class="btn btn--line" href="mailto:ir@myasolutions.org?subject=jean-physical-tests%20%E2%80%94%20repository%20access&amp;body=Please%20add%20me%20as%20a%20reviewer%20on%20the%20physical%20test%20repository.%20My%20GitHub%20username%3A%20">Request repository access</a>
+      </div>
+      <p class="fine mt-2">PDFs open in the browser · no registration · the raw logs, calibration files and the script that recomputes every figure are in a private repository, opened to reviewers on request.</p>
+    </div>
+  </section>
+
   <!-- One engine, many substrates -->
   <section class="band band--mid" id="substrate">
     <div class="wrap">
@@ -152,7 +192,7 @@
         <p class="lede">The robotics SIL is corroborating evidence for substrate invariance — the architectural property that one reasoning engine generalizes across physical domains without being rebuilt. Here's the full picture.</p>
       </div>
       <div class="grid grid--3">
-        <div class="card blueprint" style="border-color:var(--color-accent-400)"><h3>Robotics</h3><p>7-DOF arm · 11/11 standard threading · 0 false successes · This SIL</p></div>
+        <div class="card blueprint" style="border-color:var(--color-accent-400)"><h3>Robotics</h3><p>7-DOF arm SIL · 11/11 standard threading · 0 false successes · then four weeks on a real UR12e</p></div>
         <div class="card blueprint"><h3>Medicine</h3><p>7/7 NEJM cases · 27s · 2¢ compute · No training data</p></div>
         <div class="card blueprint"><h3>Cybersecurity</h3><p>92.3% APT block · 0 false positives · 1,700+ assessments</p></div>
         <div class="card blueprint"><h3>Navigation</h3><p>5,490 Oakland nodes · 0 LLM calls · Live route evaluation</p></div>
