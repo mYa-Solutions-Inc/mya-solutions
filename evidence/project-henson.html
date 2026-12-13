@@ -2,17 +2,19 @@
 <!--
   FILE: evidence/project-henson.html
   ROOT: myasolutions.org/evidence/
-  DESCRIPTION: Project Henson demo page (unlisted: noindex, not in the sitemap
-    or the nav; reached by link or QR code). Jean Edge field tests 1-5,
-    8-12 Dec 2026, shown in real screen recordings from the phone: Eyes,
-    getting back, first aid, a marked fire, a tsunami route, Lake Merritt.
+  DESCRIPTION: Project Henson, as a slide show on the web (unlisted: noindex,
+    not in the sitemap or the nav; reached by link or QR code). 18 slides from
+    the Project Henson deck, with the phone recordings playing in place: Eyes,
+    the way back, first aid, a marked fire, a tsunami route, the seawall, Lake
+    Merritt. Side to side on a computer (arrows, keys, swipe); top to bottom on
+    a phone. Clips play muted when their slide is on screen; tap for sound.
     Links the methodology report (PDF) and the open black-box checker.
   AUTHOR: Ayinde Rudolph, Ed.D. | mYa Solutions | arudolph@myasolutions.org
 -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Project Henson — Jean, off the grid | mYa Solutions</title>
 <meta name="robots" content="noindex, nofollow">
 <meta name="description" content="Jean on an ordinary phone, with no signal: five field tests, shown as they happened.">
@@ -21,154 +23,402 @@
 <meta property="og:description" content="Five field tests, no signal, shown as they happened.">
 <meta property="og:image" content="https://myasolutions.org/media/henson/fire_route.jpg">
 <link rel="icon" href="../assets/favicon.png">
-<script>try{var t=localStorage.getItem("mya-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dusk":"day");document.documentElement.setAttribute("data-theme",t);var z=["100%","112.5%","125%"][+localStorage.getItem("mya-size")||0];if(z)document.documentElement.style.fontSize=z}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/fonts.css">
 <link rel="stylesheet" href="../assets/css/tokens.css">
-<link rel="stylesheet" href="../assets/css/base.css">
-<link rel="stylesheet" href="../assets/css/blocks.css">
-<script src="../assets/js/site.js" defer></script>
 <style>
-  .henson-logo { width: 72px; height: 72px; border-radius: 16px; margin: 0 0 1rem; box-shadow: 0 8px 24px rgb(0 0 0 / .25); }
-  .clips { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 2rem 1.5rem; }
-  .clip { margin: 0; }
-  .clip video { width: 100%; aspect-ratio: 720 / 1560; object-fit: cover; border-radius: 28px; background: #0f2a3a; box-shadow: 0 14px 34px rgb(15 42 58 / .22); display: block; }
-  .clip figcaption { margin-top: .85rem; }
-  .clip figcaption strong { display: block; font-size: 1.05rem; margin-bottom: .2rem; }
-  .clip figcaption span { opacity: .8; font-size: .95rem; line-height: 1.45; }
-  .dedication { max-width: 46rem; margin-inline: auto; text-align: center; }
+  :root { --night: oklch(20% 0.04 240); --night-b: oklch(27% 0.06 225); --sand: oklch(98.8% 0.007 85); --sand-2: oklch(95.5% 0.018 85);
+          --deep: oklch(24% 0.035 240); --soft: oklch(40% 0.04 235); --reef: oklch(46% 0.09 215); --sea: oklch(80% 0.12 192);
+          --on: oklch(98% 0.008 85); --on-soft: oklch(88% 0.025 200); --coral: oklch(58% 0.15 40); }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--night); color: var(--deep); font-family: var(--sans, "Hanken Grotesk", system-ui, sans-serif); }
+  body { overflow: hidden; }
+  .deck { display: flex; height: 100svh; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; }
+  .deck::-webkit-scrollbar { display: none; }
+  .slide { flex: 0 0 100vw; height: 100svh; scroll-snap-align: start; display: flex; align-items: center; padding: 5.5rem clamp(1.25rem, 5vw, 5rem) 5.5rem; background: var(--sand); position: relative; overflow: hidden; }
+  .slide.dark { background: radial-gradient(ellipse 60% 70% at 50% 115%, oklch(80% 0.12 192 / .28), transparent 70%), linear-gradient(to bottom, var(--night), var(--night-b)); color: var(--on); }
+  .slide.sand2 { background: var(--sand-2); }
+  .slide.sea { background: linear-gradient(135deg, oklch(42% 0.08 205), oklch(32% 0.07 220)); color: var(--on); }
+  .in { width: 100%; max-width: 78rem; margin: 0 auto; }
+  .eyebrow { font-size: .8rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--reef); margin: 0 0 1rem; }
+  .dark .eyebrow, .sea .eyebrow { color: var(--sea); }
+  h1, h2 { font-family: var(--serif, "Newsreader", Georgia, serif); font-weight: 400; line-height: 1.04; margin: 0 0 1.1rem; letter-spacing: -.01em; }
+  h1 { font-size: clamp(2.8rem, 7vw, 6.2rem); }
+  h2 { font-size: clamp(2rem, 4.2vw, 3.6rem); }
+  .em { font-style: italic; color: var(--reef); }
+  .dark .em, .sea .em { color: var(--sea); }
+  h3 { font-size: 1.15rem; font-weight: 600; margin: 0 0 .4rem; }
+  p { font-size: clamp(1rem, 1.35vw, 1.2rem); line-height: 1.55; margin: 0 0 1rem; color: var(--soft); }
+  .dark p, .sea p { color: var(--on-soft); }
+  .lede { font-size: clamp(1.15rem, 1.8vw, 1.55rem); line-height: 1.45; }
+  .split { display: grid; grid-template-columns: 1fr auto; gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+  .split.rev { grid-template-columns: auto 1fr; }
+  .phones { display: flex; gap: clamp(.8rem, 2vw, 1.6rem); justify-content: center; }
+  .phone { position: relative; height: min(68svh, 40rem); aspect-ratio: 720 / 1560; border-radius: 2rem; overflow: hidden; background: #0f2a3a; box-shadow: 0 18px 44px oklch(10% 0.04 240 / .35); flex: none; }
+  .phone video, .phone img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .sound { position: absolute; left: 50%; bottom: .9rem; transform: translateX(-50%); border: 0; border-radius: 99px; padding: .5rem .9rem; font: 600 .85rem/1 var(--sans, sans-serif); background: oklch(98% 0.008 85 / .92); color: var(--deep); cursor: pointer; box-shadow: 0 4px 14px rgb(0 0 0 / .25); white-space: nowrap; }
+  .cards { display: grid; gap: 1rem; grid-template-columns: repeat(var(--n, 5), 1fr); margin-top: 1.5rem; }
+  .card { background: var(--sand); border-radius: 1.1rem; padding: 1.3rem; }
+  .sand .card, .slide:not(.dark):not(.sand2):not(.sea) .card { background: var(--sand-2); }
+  .dark .card { background: oklch(30% 0.05 230); }
+  .card p { font-size: .98rem; margin: 0; }
+  .when { font-size: .75rem !important; font-weight: 700; letter-spacing: .1em; color: var(--reef) !important; margin: 0 0 .5rem !important; }
+  .big { font-family: var(--serif, Georgia, serif); font-size: clamp(3.5rem, 9vw, 7.5rem); line-height: 1; color: var(--reef); margin: 0 0 .6rem; }
+  .dark .big { color: var(--sea); }
+  .big.coral { color: var(--coral); }
+  .steps { display: grid; grid-template-columns: repeat(7, 1fr); gap: .9rem; margin-top: 1.6rem; }
+  .step { border-top: 4px solid var(--reef); padding-top: .9rem; }
+  .step b { display: block; color: var(--reef); margin-bottom: .3rem; }
+  .step p { font-size: .95rem; }
+  .three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 1rem; }
+  .three .item { display: flex; gap: 1rem; align-items: flex-start; }
+  .three .phone { height: min(48svh, 26rem); border-radius: 1.4rem; }
+  .btns { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.6rem; }
+  .btn { display: inline-block; padding: .85rem 1.3rem; border-radius: 99px; font-weight: 600; text-decoration: none; border: 1.5px solid currentColor; color: inherit; }
+  .btn.primary { background: var(--sea); color: var(--deep); border-color: var(--sea); }
+  .mono { font-family: ui-monospace, Menlo, monospace; font-size: .95em; color: var(--sea); }
+  .fig { max-height: 66svh; max-width: 100%; border-radius: 1rem; box-shadow: 0 12px 30px rgb(0 0 0 / .15); }
+  .logo { width: 64px; height: 64px; border-radius: 14px; margin-bottom: 1.2rem; box-shadow: 0 8px 24px rgb(0 0 0 / .3); }
+  .fine { font-size: .85rem; opacity: .75; }
+  /* chrome */
+  .bar { position: fixed; inset: 0 0 auto 0; display: flex; align-items: center; gap: 1rem; padding: .9rem clamp(1rem, 3vw, 2rem); z-index: 5; color: var(--on); pointer-events: none; mix-blend-mode: normal; }
+  .bar > * { pointer-events: auto; }
+  .bar a { color: inherit; text-decoration: none; font-weight: 600; font-size: .9rem; }
+  .pill { background: oklch(20% 0.04 240 / .72); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-radius: 99px; padding: .5rem .9rem; }
+  .bar .sp { flex: 1; }
+  .nav { position: fixed; left: 50%; bottom: 1.1rem; transform: translateX(-50%); display: flex; align-items: center; gap: .6rem; z-index: 5; background: oklch(20% 0.04 240 / .72); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); padding: .4rem .5rem; border-radius: 99px; color: var(--on); }
+  .nav button { border: 0; background: transparent; color: inherit; font-size: 1.2rem; width: 2.4rem; height: 2.4rem; border-radius: 99px; cursor: pointer; }
+  .nav button:hover { background: oklch(98% 0.008 85 / .12); }
+  .count { font-size: .85rem; font-weight: 600; min-width: 4.2rem; text-align: center; font-variant-numeric: tabular-nums; }
+  .progress { position: fixed; left: 0; top: 0; height: 3px; background: var(--sea); z-index: 6; transition: width .3s; }
+  @media (prefers-reduced-motion: no-preference) { .slide .in > * { transition: opacity .6s, transform .6s; } .slide:not(.on) .in > * { opacity: 0; transform: translateY(14px); } }
+  /* phones and tall screens: one slide after another, top to bottom */
+  @media (max-width: 860px), (max-aspect-ratio: 4/5) {
+    body { overflow: auto; }
+    .deck { display: block; height: auto; overflow: visible; scroll-snap-type: none; }
+    .slide { height: auto; min-height: 100svh; padding: 5rem 1.25rem 6rem; }
+    .split, .split.rev { grid-template-columns: 1fr; }
+    .split.rev .phones { order: 2; }
+    .split > *, .in { min-width: 0; }
+    .phone { height: auto; width: min(66vw, 18rem); }
+    .phones:has(.phone + .phone) .phone { width: calc((100vw - 3.5rem) / 2); max-width: 15rem; }
+    .phones { gap: .75rem; }
+    .three .phone { height: auto; width: 36vw; }
+    .cards { grid-template-columns: 1fr 1fr; }
+    .steps { grid-template-columns: 1fr 1fr; }
+    .three { grid-template-columns: 1fr; }
+    .nav button.arrow { display: none; }
+    .slide:not(.on) .in > * { opacity: 1; transform: none; }
+  }
 </style>
 </head>
-<body data-group="Evidence" data-back="evidence/reports.html" data-back-label="Evidence" data-jean-suggest="What is Project Henson?|Does it really work with no signal?|What failed?">
-<div data-site-header></div>
-<main id="main">
+<body>
+<div class="progress" id="progress"></div>
+<div class="bar">
+  <a class="pill" href="reports.html">← Evidence</a>
+  <span class="sp"></span>
+  <a class="pill" href="reports/project-henson-field-tests-2026-12.pdf" target="_blank" rel="noopener">Methodology (PDF)</a>
+</div>
 
-  <section class="window-hero window-hero--interior" id="arrival" data-summary="Project Henson · Jean, off the grid. Jean on an ordinary iPhone with no signal: five field tests in December 2026, shown as they happened.">
-    <div class="window">
-      <div class="window-pane window-pane--short">
-        <div class="window-scene painted"></div>
-        <div class="window-shade"></div>
-        <div class="window-copy">
-          <img class="henson-logo" src="../assets/logo.jpg" alt="mYa Solutions">
-          <p class="eyebrow">Project Henson · Field tests, December 2026</p>
-          <h1 class="display">Jean, <span class="em">off the grid.</span></h1>
-          <div class="jean-mount" data-jean-ask data-jean-style="glass" data-jean-suggest="What is Project Henson?|Does it really work with no signal?|What failed?"></div>
+<main class="deck" id="deck">
+
+  <section class="slide dark" data-title="Jean, off the grid">
+    <div class="in split">
+      <div>
+        <img class="logo" src="../assets/logo.jpg" alt="mYa Solutions">
+        <p class="eyebrow">Project Henson · mYa Solutions</p>
+        <h1>Jean, <span class="em">off the grid.</span></h1>
+        <p class="lede">An AI companion that keeps thinking when the network is gone. Five field tests, 8–12 December 2026, recorded on the phone in Airplane Mode.</p>
+        <p class="fine">Use the arrows, your keyboard, or swipe.</p>
+      </div>
+      <div class="phones"><div class="phone"><video src="../media/henson/fire_route.mp4" poster="../media/henson/fire_route.jpg" muted loop playsinline preload="metadata" aria-label="Marking a fire and the route out, on the phone"></video></div></div>
+    </div>
+  </section>
+
+  <section class="slide sea" data-title="The problem">
+    <div class="in">
+      <p class="eyebrow">The problem</p>
+      <h1 style="max-width:16ch">When the network goes, most apps go quiet.</h1>
+      <p class="lede" style="max-width:46rem">A trail past the last bar of signal. A wildfire that takes down the towers. An earthquake. The moments people most need help are often the moments the phone loses its link.</p>
+    </div>
+  </section>
+
+  <section class="slide" data-title="The name">
+    <div class="in" style="max-width:50rem;text-align:center">
+      <p class="eyebrow">The name</p>
+      <h2>Named for <span class="em">Matthew Henson.</span></h2>
+      <p class="lede">Matthew Alexander Henson (1866–1955) was the navigator of Robert Peary’s 1909 expedition to the North Pole. He learned the Inuit language, built the sledges and found the way across ice that no map could show, and for decades his part went unrecognized.</p>
+      <p class="lede">Jean is built for the same work: finding the way where there is no map and no signal, and getting people home.</p>
+    </div>
+  </section>
+
+  <section class="slide sand2" data-title="What Henson is">
+    <div class="in">
+      <p class="eyebrow">What Henson is</p>
+      <h2>Jean on a phone, <span class="em">with nothing behind it.</span></h2>
+      <p>Everything runs on the device. Off-the-shelf long-range radios are the only extra hardware.</p>
+      <div class="cards" style="--n:5">
+        <div class="card"><h3>Maps and ground</h3><p>Streets, trails, places and 3D terrain stored on the phone.</p></div>
+        <div class="card"><h3>Eyes</h3><p>The camera warns of drop-offs, slopes and things in the way.</p></div>
+        <div class="card"><h3>Team by radio</h3><p>Positions, messages and help alerts, sealed with the team’s key.</p></div>
+        <div class="card"><h3>Ready</h3><p>Reads the place, finds safe ground and times the way out.</p></div>
+        <div class="card"><h3>Black box</h3><p>A signed record of every safety decision, open to check.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="Five field tests">
+    <div class="in">
+      <p class="eyebrow">Five field tests in five days</p>
+      <h2>Each test went <span class="em">one step further.</span></h2>
+      <div class="cards" style="--n:5">
+        <div class="card"><p class="when">TEST 1 · 8 DEC</p><h3>Alone, offline</h3><p>Unmarked trails, never walked before. Guided back to the start.</p></div>
+        <div class="card"><p class="when">TEST 2</p><h3>Two people</h3><p>First try at meeting up. It froze; the fixes made test 3 work.</p></div>
+        <div class="card"><p class="when">TEST 3 · 9 DEC</p><h3>Radio only</h3><p>Team, messages, pins and help over radio: 7 of 9 passed, none failed.</p></div>
+        <div class="card"><p class="when">TEST 4 · 10 DEC</p><h3>A lost phone</h3><p>A phone left outside called for help; the searcher was led to it.</p></div>
+        <div class="card"><p class="when">TEST 5 · 12 DEC</p><h3>Three dangers</h3><p>Hills, shoreline, lake: a different plan for each place.</p></div>
+      </div>
+      <p class="fine" style="margin-top:1.4rem">Every test: a written plan, Airplane Mode, screen recordings, a scored report and fixes that open the next test.</p>
+    </div>
+  </section>
+
+  <section class="slide sand2" data-title="Test 1 on video">
+    <div class="in split">
+      <div>
+        <p class="eyebrow">Test 1 · on video</p>
+        <h2>Lost on a trail, then hurt, <span class="em">with no signal.</span></h2>
+        <p>Left: Jean walks you back the way you came, counting down the feet to the start (sped up 4×).</p>
+        <p>Right: a fall, offline. First aid one step at a time, then her camera looks around for what could make a splint.</p>
+      </div>
+      <div class="phones">
+        <div class="phone"><video src="../media/henson/back.mp4" poster="../media/henson/back.jpg" muted loop playsinline preload="metadata" aria-label="Guided back the way you came, sped up"></video></div>
+        <div class="phone"><video src="../media/henson/first_aid.mp4" poster="../media/henson/first_aid.jpg" muted loop playsinline preload="metadata" aria-label="Offline first aid, including how to splint an arm or leg"></video><button class="sound" type="button">Sound on</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide dark" data-title="19 ft">
+    <div class="in split" style="grid-template-columns:auto 1fr">
+      <div><p class="big">19 ft</p><p class="lede" style="max-width:20rem">from a “lost” phone, at night, guided over radio alone.</p></div>
+      <div>
+        <p class="eyebrow">Field test 4</p>
+        <p class="lede">A second phone was left outside, asking for help. Its alert crossed the radio with no cell signal. Jean led the searcher in and warned him about a drop-off in the dark.</p>
+        <p>It also showed what wasn’t ready: a locked phone stopped asking for help, and the distance froze off the path. Both were fixed the same night.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="Three places">
+    <div class="in">
+      <p class="eyebrow">Field test 5 · 12 December</p>
+      <h2>One morning, three places, <span class="em">three different plans.</span></h2>
+      <div class="three">
+        <div class="item"><div class="phone"><img src="../media/henson/fire_route.jpg" alt="Oakland hills: a fire marked, and the way out"></div><div><h3>Oakland hills</h3><p>Wildfire. Built-up ground away from the fire, with a time to leave.</p></div></div>
+        <div class="item"><div class="phone"><img src="../media/henson/tsunami_route.jpg" alt="Alameda: the route to high ground"></div><div><h3>Alameda shoreline</h3><p>Tsunami. High ground she found herself, 94 ft up.</p></div></div>
+        <div class="item"><div class="phone"><img src="../media/henson/merritt.jpg" alt="Lake Merritt: Jean explains the Hayward Fault and filled land"></div><div><h3>Lake Merritt</h3><p>Earthquake on filled land. Off the fill, to higher ground.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide sand2" data-title="Oakland hills">
+    <div class="in split rev">
+      <div class="phones"><div class="phone"><video src="../media/henson/fire_route.mp4" poster="../media/henson/fire_route.jpg" muted loop playsinline preload="metadata" aria-label="Marking a fire, the alert to the team, and the route to the fire station"></video></div></div>
+      <div>
+        <p class="eyebrow">Oakland hills · wildfire</p>
+        <h2>Mark the fire. <span class="em">Jean does the rest.</span></h2>
+        <p>One tap marked a fire 0.6 mi away and sent it to the team. Jean ranked the ways out and named a fire station 1.1 mi west as the best choice.</p>
+        <p>Leave within 8 minutes; the way closes in about 12. Then she guided the route, turn by turn.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide dark" data-title="Eyes">
+    <div class="in split rev">
+      <div class="phones"><div class="phone"><video src="../media/henson/eyes_hills.mp4" poster="../media/henson/eyes_hills.jpg" muted loop playsinline preload="metadata" aria-label="Walking the hills with Eyes on: a drop-off, the slope, a shrub in the way"></video><button class="sound" type="button">Sound on</button></div></div>
+      <div>
+        <p class="eyebrow">Eyes · Oakland hills</p>
+        <h2>Walking with Jean <span class="em">watching the ground.</span></h2>
+        <p>Hold the phone up and the camera becomes her eyes. On an unmarked slope she called out a drop-off 11 ft ahead, the angle of the slope, a shrub in the way, and what was moving beside the path.</p>
+        <p>Tap Sound on to hear her.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="Alameda">
+    <div class="in split">
+      <div>
+        <p class="eyebrow">Alameda shoreline · tsunami</p>
+        <h2>Not the nearest shelter: <span class="em">higher ground.</span></h2>
+        <p>By the old Naval Air Station, Jean named tsunami, earthquake and flooding as the risks. She read the ground for miles around and found a spot 94 ft above sea level, 11 minutes away by road.</p>
+        <p>At the seawall, her camera called out the water, a moving fence and the rocks below.</p>
+      </div>
+      <div class="phones">
+        <div class="phone"><video src="../media/henson/tsunami_route.mp4" poster="../media/henson/tsunami_route.jpg" muted loop playsinline preload="metadata" aria-label="The road route from Alameda to high ground at 94 ft"></video></div>
+        <div class="phone"><video src="../media/henson/eyes_seawall.mp4" poster="../media/henson/eyes_seawall.jpg" muted loop playsinline preload="metadata" aria-label="Eyes at the seawall"></video><button class="sound" type="button">Sound on</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide sand2" data-title="Lake Merritt">
+    <div class="in split rev">
+      <div class="phones"><div class="phone"><video src="../media/henson/merritt.mp4" poster="../media/henson/merritt.jpg" muted loop playsinline preload="metadata" aria-label="Jean explains Lake Merritt's risks and plans the way off the filled land"></video></div></div>
+      <div>
+        <p class="eyebrow">Lake Merritt · earthquake</p>
+        <h2>She knows what <span class="em">the land is made of.</span></h2>
+        <p>Asked what could happen here, Jean named the Hayward Fault and the old bay fill around the lake, which can liquefy in strong shaking.</p>
+        <p>Her plan led off the filled land to high ground, 161 ft up and 1.2 mi away.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" data-title="How Jean decides">
+    <div class="in">
+      <p class="eyebrow">How Jean decides</p>
+      <h2>Like an emergency planner, <span class="em">from the ground up.</span></h2>
+      <div class="steps">
+        <div class="step"><b>1</b><h3>Read the place</h3><p>Height, slope, shore, official hazard zones.</p></div>
+        <div class="step"><b>2</b><h3>Name the dangers</h3><p>Ten hazards, weighed for this spot and month.</p></div>
+        <div class="step"><b>3</b><h3>Find safe ground</h3><p>About 144 spots read, the best kept per hazard.</p></div>
+        <div class="step"><b>4</b><h3>Route and judge</h3><p>By road, pros and cons in plain words.</p></div>
+        <div class="step"><b>5</b><h3>Time the way out</h3><p>When to leave, and the point of no return.</p></div>
+        <div class="step"><b>6</b><h3>Keep watching</h3><p>A change of plan in one tap.</p></div>
+        <div class="step"><b>7</b><h3>Learn</h3><p>Every drill sharpens the next plan.</p></div>
+      </div>
+      <p class="lede" style="margin-top:2rem;color:var(--deep)">You decide. Jean explains, ranks and times; nothing moves until someone taps Go.</p>
+    </div>
+  </section>
+
+  <section class="slide dark" data-title="Live data">
+    <div class="in">
+      <p class="eyebrow">Why live data matters</p>
+      <h2>The deadline can move by hours <span class="em">once the real wind or fire is known.</span></h2>
+      <div class="split" style="grid-template-columns:1fr 1fr;margin-top:1.5rem">
+        <div><p class="big">135 → 39 min</p><p>Time until the way out closes when the wind is forecast to turn toward you.</p></div>
+        <div><p class="big">190 → 18 min</p><p>The same, once the fire has been seen moving your way.</p></div>
+      </div>
+      <p class="fine">Scenario tests in Jean’s code, 200 runs each; not field measurements.</p>
+    </div>
+  </section>
+
+  <section class="slide sand2" data-title="The honest record">
+    <div class="in split">
+      <div>
+        <p class="eyebrow">The honest record</p>
+        <p class="big coral">28</p>
+        <h2>problems found <span class="em">in five tests.</span></h2>
+        <p>Each one is written up as what we saw, why it happened and the fix. Most were fixed the same day. In test 5, a fire marked 12 miles away was still setting a deadline in Alameda: now a marked fire counts only near you.</p>
+      </div>
+      <img class="fig" src="../media/henson/what-went-wrong.jpg" alt="Two screens from test 5: a deadline set by a far-away fire, and a found spot mislabelled as a known meeting place">
+    </div>
+  </section>
+
+  <section class="slide dark" data-title="Trust you can check">
+    <div class="in">
+      <p class="eyebrow">Trust you can check</p>
+      <h2>Every safety decision goes in <span class="em">a black box anyone can verify.</span></h2>
+      <div class="split" style="grid-template-columns:auto 1fr;align-items:start;margin-top:1rem">
+        <div><p class="big">141</p><p style="max-width:16rem">entries from four days of testing. Chain intact, signature valid.</p></div>
+        <div>
+          <p class="lede">Each entry is chained to the one before it, and each export is signed with a key that never leaves the phone. Change or delete one entry and every link after it breaks.</p>
+          <p>The checker is open source: <span class="mono">github.com/mYa-Solutions-Inc/jean-blackbox</span></p>
+          <div class="btns"><a class="btn primary" href="https://github.com/mYa-Solutions-Inc/jean-blackbox" target="_blank" rel="noopener">Verify the black box</a></div>
         </div>
       </div>
     </div>
   </section>
 
-  <div class="intro">
-    <p class="lede">When the network goes, most apps go quiet. Project Henson puts Jean on an ordinary phone with nothing behind it: maps, the shape of the ground, a camera that watches your step, a team over long-range radio, and a plan for whatever can happen where you stand. Everything below was recorded on the phone, in Airplane Mode.</p>
-    <div class="actions">
-      <a class="btn btn--primary" href="#watch">Watch it work</a>
-      <a class="btn btn--line" href="reports/project-henson-field-tests-2026-12.pdf" target="_blank" rel="noopener">Read the methodology</a>
-    </div>
-  </div>
-
-  <section id="named-for" class="band band--rule">
-    <div class="wrap--narrow dedication">
-      <p class="eyebrow">The name</p>
-      <h2 class="title">Named for <span class="em">Matthew Henson.</span></h2>
-      <p class="body">Matthew Alexander Henson (1866–1955) was the navigator of Robert Peary’s 1909 expedition to the North Pole. He learned the Inuit language, built the sledges and found the way across ice that no map could show, and for decades his part went unrecognized. Jean is built for the same work: finding the way where there is no map and no signal, and getting people home.</p>
+  <section class="slide" data-title="Limits">
+    <div class="in">
+      <p class="eyebrow">What this does not show yet</p>
+      <h2>Early tests, <span class="em">run by the builders.</span></h2>
+      <div class="cards" style="--n:3">
+        <div class="card"><h3>Small</h3><p>One or two people, five short tests, scored by the team that built it, against video.</p></div>
+        <div class="card"><h3>Models, not events</h3><p>Fire, wind and arrival times come from simple models. No real fire, flood or tsunami was involved.</p></div>
+        <div class="card"><h3>Short range</h3><p>Radio tests ran under 600 ft. Range, relays and battery life over an hour are still to test.</p></div>
+      </div>
+      <p class="lede" style="margin-top:2rem;color:var(--deep)">We publish each round, including what failed.</p>
     </div>
   </section>
 
-  <section id="watch" class="band">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Recorded on the phone</p>
-        <h2 class="title">No signal. <span class="em">Still thinking.</span></h2>
-        <p class="body">Tap a clip to play it. Turn the sound on to hear Jean.</p>
-      </div>
-      <div class="clips">
-        <figure class="clip">
-          <video src="../media/henson/eyes_hills.mp4" poster="../media/henson/eyes_hills.jpg" controls playsinline preload="none"></video>
-          <figcaption><strong>Eyes on the trail</strong><span>Hold the phone up and the camera becomes Jean’s eyes: a drop-off 11 ft ahead, the slope of the ground, a shrub in the way.</span></figcaption>
-        </figure>
-        <figure class="clip">
-          <video src="../media/henson/back.mp4" poster="../media/henson/back.jpg" controls playsinline preload="none"></video>
-          <figcaption><strong>The way back</strong><span>Lost on unmarked trails, no signal: Jean walks you back the way you came, counting down to the start. Sped up 4×.</span></figcaption>
-        </figure>
-        <figure class="clip">
-          <video src="../media/henson/first_aid.mp4" poster="../media/henson/first_aid.jpg" controls playsinline preload="none"></video>
-          <figcaption><strong>First aid, offline</strong><span>After a fall: one step at a time, how to splint an arm or leg, then the camera looks for what could make a splint.</span></figcaption>
-        </figure>
-        <figure class="clip">
-          <video src="../media/henson/fire_route.mp4" poster="../media/henson/fire_route.jpg" controls playsinline preload="none"></video>
-          <figcaption><strong>A fire in the hills</strong><span>One tap marks a fire and tells the team. Jean ranks the ways out, says when to leave, and guides the route.</span></figcaption>
-        </figure>
-        <figure class="clip">
-          <video src="../media/henson/tsunami_route.mp4" poster="../media/henson/tsunami_route.jpg" controls playsinline preload="none"></video>
-          <figcaption><strong>Tsunami on the shoreline</strong><span>In Alameda, Jean reads the ground for miles and finds high ground herself, 94 ft up, then routes to it by road.</span></figcaption>
-        </figure>
-        <figure class="clip">
-          <video src="../media/henson/eyes_seawall.mp4" poster="../media/henson/eyes_seawall.jpg" controls playsinline preload="none"></video>
-          <figcaption><strong>At the seawall</strong><span>Water, a moving fence, rocks below: what the camera sees at the edge, said out loud.</span></figcaption>
-        </figure>
-        <figure class="clip">
-          <video src="../media/henson/merritt.mp4" poster="../media/henson/merritt.jpg" controls playsinline preload="none"></video>
-          <figcaption><strong>Filled land at Lake Merritt</strong><span>Asked what could happen here, Jean names the Hayward Fault and the bay fill that can liquefy, then plans the way off it.</span></figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <section id="numbers" class="band band--steel">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Five field tests in five days</p>
-        <h2 class="title">Each test went <span class="em">one step further.</span></h2>
-      </div>
-      <div class="grid grid--4">
-        <div class="stat"><p class="stat-n">5</p><p class="stat-l">field tests, 8–12 December 2026, all in Airplane Mode</p></div>
-        <div class="stat"><p class="stat-n">19 ft</p><p class="stat-l">from a “lost” phone at night, guided over radio alone</p></div>
-        <div class="stat"><p class="stat-n">3</p><p class="stat-l">places in one morning, each with its own danger and its own plan</p></div>
-        <div class="stat"><p class="stat-n">28</p><p class="stat-l">problems found, each written up with its cause and its fix</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="how-she-decides" class="band">
-    <div class="wrap split split--text-wide" style="align-items:start">
-      <div>
-        <p class="eyebrow">How Jean decides</p>
-        <h2 class="title">Like an emergency planner, <span class="em">from the ground up.</span></h2>
-        <p class="body">For each place she weighs ten hazards, from wildfire and earthquake to tsunami and flooding, against the ground under you and the official hazard maps stored on the phone. Then she finds safe ground, routes to it by road and times the way out. The person always decides: nothing moves until someone taps Go.</p>
-      </div>
-      <ol class="promises">
-        <li><div><h3>Read the place</h3><p>Height, slope, the shore, hazard zones.</p></div></li>
-        <li><div><h3>Find safe ground</h3><p>The best spot for each danger, found from the ground.</p></div></li>
-        <li><div><h3>Time the way out</h3><p>When to leave, and the point of no return.</p></div></li>
-        <li><div><h3>Keep watching</h3><p>A change of plan in one tap; she learns from every drill.</p></div></li>
-      </ol>
-    </div>
-  </section>
-
-  <section id="check-the-work" class="band band--steel">
-    <div class="wrap--narrow center">
-      <p class="eyebrow">Trust you can check</p>
-      <h2 class="title">Every safety decision goes in <span class="em">a black box anyone can verify.</span></h2>
-      <p class="lede">Each entry is chained to the one before it and every export is signed on the phone. Change or delete one entry and the chain breaks. The checker is open source, and the full report says what worked, what failed and what these tests do not show yet.</p>
-      <div class="actions center">
-        <a class="btn btn--primary" href="reports/project-henson-field-tests-2026-12.pdf" target="_blank" rel="noopener">Read the methodology (PDF)</a>
-        <a class="btn btn--line" href="https://github.com/mYa-Solutions-Inc/jean-blackbox" target="_blank" rel="noopener">Verify the black box</a>
-      </div>
-      <p class="fine mt-1">Small, early tests run by the builders. The drones in these tests were simulated.</p>
-    </div>
-  </section>
-
-  <section id="next" class="band">
-    <div class="wrap--narrow center">
+  <section class="slide sea" data-title="What comes next">
+    <div class="in">
       <p class="eyebrow">What comes next</p>
-      <h2 class="title">Henson is complete. <span class="em">Next: Operation Chappie.</span></h2>
-      <p class="lede">The same Jean coordinates search drones and ground robots, sharing what each has searched. It runs today as a live simulation beside real people.</p>
-      <div class="actions center">
-        <a class="btn btn--line" href="mailto:contactus@myasolutions.org?subject=Project%20Henson">Talk to us</a>
-        <a class="btn btn--line" href="reports.html">More evidence</a>
+      <h1 style="max-width:18ch">Henson is complete. <span class="em">Next: Operation Chappie.</span></h1>
+      <p class="lede" style="max-width:46rem">The same on-device Jean coordinates search drones and ground robots, sharing what each has searched. It runs today as a live simulation beside real people; next come weather in the simulation, then real aircraft.</p>
+      <div class="btns">
+        <a class="btn primary" href="reports/project-henson-field-tests-2026-12.pdf" target="_blank" rel="noopener">Read the methodology</a>
+        <a class="btn" href="mailto:contactus@myasolutions.org?subject=Project%20Henson">Talk to us</a>
+        <a class="btn" href="reports.html">More evidence</a>
       </div>
+      <p class="fine" style="margin-top:2rem">mYa Solutions · Oakland, California · myasolutions.org</p>
     </div>
   </section>
 
 </main>
-<div data-site-footer></div>
+
+<nav class="nav" aria-label="Slides">
+  <button class="arrow" type="button" id="prev" aria-label="Previous slide">←</button>
+  <span class="count" id="count">1 / 18</span>
+  <button class="arrow" type="button" id="next" aria-label="Next slide">→</button>
+</nav>
+
+<script>
+(function () {
+  var deck = document.getElementById("deck");
+  var slides = Array.prototype.slice.call(deck.querySelectorAll(".slide"));
+  var count = document.getElementById("count"), bar = document.getElementById("progress");
+  var current = 0;
+  var stacked = function () { return matchMedia("(max-width: 860px), (max-aspect-ratio: 4/5)").matches; };
+  function go(i) {
+    i = Math.max(0, Math.min(slides.length - 1, i));
+    slides[i].scrollIntoView({ behavior: "smooth", block: "start", inline: "start" });
+  }
+  function show(i) {
+    current = i;
+    count.textContent = (i + 1) + " / " + slides.length;
+    bar.style.width = ((i + 1) / slides.length * 100) + "%";
+    if (!stacked() && history.replaceState) history.replaceState(null, "", "#" + (i + 1));
+  }
+  // play the clips on the slide that is showing; pause the rest
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      var s = e.target, on = e.intersectionRatio >= 0.55;
+      s.classList.toggle("on", on);
+      s.querySelectorAll("video").forEach(function (v) { if (on) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } else v.pause(); });
+      if (on) show(slides.indexOf(s));
+    });
+  }, { threshold: [0, 0.55, 1] });
+  slides.forEach(function (s) { io.observe(s); });
+  document.getElementById("prev").onclick = function () { go(current - 1); };
+  document.getElementById("next").onclick = function () { go(current + 1); };
+  document.addEventListener("keydown", function (e) {
+    if (e.target && /INPUT|TEXTAREA/.test(e.target.tagName)) return;
+    if (e.key === "ArrowRight" || e.key === "PageDown" || (e.key === " " && !stacked())) { e.preventDefault(); go(current + 1); }
+    if (e.key === "ArrowLeft" || e.key === "PageUp") { e.preventDefault(); go(current - 1); }
+    if (e.key === "Home") go(0);
+    if (e.key === "End") go(slides.length - 1);
+  });
+  // a mouse wheel moves one slide at a time, side to side
+  var wheelLock = 0;
+  deck.addEventListener("wheel", function (e) {
+    if (stacked() || Math.abs(e.deltaY) < Math.abs(e.deltaX)) return;
+    e.preventDefault();
+    if (Date.now() - wheelLock < 650 || Math.abs(e.deltaY) < 8) return;
+    wheelLock = Date.now();
+    go(current + (e.deltaY > 0 ? 1 : -1));
+  }, { passive: false });
+  // "Sound on": unmute that clip, play it from the start, and keep the others quiet
+  document.querySelectorAll(".sound").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var v = b.parentNode.querySelector("video");
+      var turnOn = v.muted;
+      document.querySelectorAll("video").forEach(function (o) { o.muted = true; });
+      document.querySelectorAll(".sound").forEach(function (o) { o.textContent = "Sound on"; });
+      if (turnOn) { v.muted = false; v.currentTime = 0; v.play(); b.textContent = "Sound off"; }
+    });
+  });
+  var start = parseInt((location.hash || "").slice(1), 10);
+  if (start > 1 && start <= slides.length) setTimeout(function () { slides[start - 1].scrollIntoView({ block: "start", inline: "start" }); }, 50);
+})();
+</script>
 </body>
 </html>
