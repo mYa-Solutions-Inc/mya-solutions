@@ -81,12 +81,14 @@
   .fig { max-height: 66svh; max-width: 100%; border-radius: 1rem; box-shadow: 0 12px 30px rgb(0 0 0 / .15); }
   .logo { width: 64px; height: 64px; border-radius: 14px; margin-bottom: 1.2rem; box-shadow: 0 8px 24px rgb(0 0 0 / .3); }
   .fine { font-size: .85rem; opacity: .75; }
+  .print-only { display: none; }
   /* chrome */
   .bar { position: fixed; inset: 0 0 auto 0; display: flex; align-items: center; gap: 1rem; padding: .9rem clamp(1rem, 3vw, 2rem); z-index: 5; color: var(--on); pointer-events: none; mix-blend-mode: normal; }
   .bar > * { pointer-events: auto; }
   .bar a { color: inherit; text-decoration: none; font-weight: 600; font-size: .9rem; }
   .pill { background: oklch(20% 0.04 240 / .72); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-radius: 99px; padding: .5rem .9rem; }
   .bar .sp { flex: 1; }
+  @media (max-width: 560px) { .bar { gap: .5rem; } .bar .meth, .bar .long { display: none; } }
   .nav { position: fixed; left: 50%; bottom: 1.1rem; transform: translateX(-50%); display: flex; align-items: center; gap: .6rem; z-index: 5; background: oklch(20% 0.04 240 / .72); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); padding: .4rem .5rem; border-radius: 99px; color: var(--on); }
   .nav button { border: 0; background: transparent; color: inherit; font-size: 1.2rem; width: 2.4rem; height: 2.4rem; border-radius: 99px; cursor: pointer; }
   .nav button:hover { background: oklch(98% 0.008 85 / .12); }
@@ -98,7 +100,7 @@
     body { overflow: auto; }
     .deck { display: block; height: auto; overflow: visible; scroll-snap-type: none; }
     .slide { height: auto; min-height: 100svh; padding: 5rem 1.25rem 6rem; }
-    .split, .split.rev { grid-template-columns: 1fr; }
+    .split, .split.rev, .split[style] { grid-template-columns: 1fr !important; }
     .split.rev .phones { order: 2; }
     .split > *, .in { min-width: 0; }
     .phone { height: auto; width: min(66vw, 18rem); }
@@ -111,14 +113,32 @@
     .nav button.arrow { display: none; }
     .slide:not(.on) .in > * { opacity: 1; transform: none; }
   }
+  /* printing or saving as PDF: one phone-sized page per slide */
+  @media print {
+    @page { size: 390px 844px; margin: 0; }
+    html, body { height: auto; overflow: visible; background: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .deck { display: block; height: auto; overflow: visible; }
+    .slide { width: 390px; height: 844px; min-height: 0; padding: 2.4rem 1.25rem 1.6rem; break-after: page; overflow: hidden; }
+    .bar, .nav, .progress, .sound, .no-print { display: none !important; }
+    .print-only { display: block; }
+    .slide .in > * { opacity: 1 !important; transform: none !important; }
+    h1 { font-size: 2.5rem; } h2 { font-size: 1.85rem; } .big { font-size: 3.4rem; }
+    p { font-size: .9rem; } .lede { font-size: 1.02rem; } .card { padding: .8rem; } .card p, .step p { font-size: .8rem; }
+    .phone { width: 44vw !important; max-width: 11rem; height: auto; border-radius: 1.2rem; }
+    .phones:has(.phone + .phone) .phone { width: 40vw !important; }
+    .three { gap: .7rem; } .three .phone { width: 24vw !important; } .three p { font-size: .82rem; }
+    .fig { max-height: 46vh; }
+    .logo { width: 48px; height: 48px; }
+  }
 </style>
 </head>
 <body>
 <div class="progress" id="progress"></div>
 <div class="bar">
-  <a class="pill" href="../evidence/project-henson.html">mYa Solutions · Project Henson</a>
+  <a class="pill" href="../evidence/project-henson.html">mYa · <span class="long">Project </span>Henson</a>
   <span class="sp"></span>
-  <a class="pill" href="../evidence/reports/project-henson-field-tests-2026-12.pdf" target="_blank" rel="noopener">Methodology (PDF)</a>
+  <a class="pill" href="../evidence/reports/project-henson-phone.pdf" download>Download PDF</a>
+  <a class="pill meth" href="../evidence/reports/project-henson-field-tests-2026-12.pdf" target="_blank" rel="noopener">Methodology (PDF)</a>
 </div>
 
 <main class="deck" id="deck">
@@ -130,7 +150,8 @@
         <p class="eyebrow">Project Henson · mYa Solutions</p>
         <h1>Jean, <span class="em">off the grid.</span></h1>
         <p class="lede">An AI companion that keeps thinking when the network is gone. Five field tests, 8–12 December 2026, recorded on the phone in Airplane Mode.</p>
-        <p class="fine">Use the arrows, your keyboard, or swipe.</p>
+        <p class="fine no-print">Use the arrows, your keyboard, or swipe.</p>
+        <p class="fine print-only">Watch the clips with sound at <a href="https://myasolutions.org/henson/" style="color:inherit">myasolutions.org/henson</a></p>
       </div>
       <div class="phones"><div class="phone"><video src="../media/henson/fire_route.mp4" poster="../media/henson/fire_route.jpg" muted loop playsinline preload="metadata" aria-label="Marking a fire and the route out, on the phone"></video></div></div>
     </div>
@@ -348,6 +369,7 @@
       <p class="lede" style="max-width:46rem">The same on-device Jean coordinates search drones and ground robots, sharing what each has searched. It runs today as a live simulation beside real people; next come weather in the simulation, then real aircraft.</p>
       <div class="btns">
         <a class="btn primary" href="../evidence/reports/project-henson-field-tests-2026-12.pdf" target="_blank" rel="noopener">Read the methodology</a>
+        <a class="btn" href="../evidence/reports/project-henson-phone.pdf" download>Download this as a PDF</a>
         <a class="btn" href="mailto:contactus@myasolutions.org?subject=Project%20Henson">Talk to us</a>
         <a class="btn" href="../evidence/project-henson.html">The full story</a>
       </div>
