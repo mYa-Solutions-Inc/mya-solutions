@@ -38,6 +38,8 @@ PAGES = [
     "impact/giving.html", "impact/b-corp.html",
     "company/about.html", "company/team.html", "company/careers.html", "company/contact.html", "company/privacy.html",
     "investor.html", "login.html",
+    # Project Henson (unlisted pages, but Jean may answer from them)
+    "evidence/project-henson.html", "evidence/project-henson-report.html", "henson/index.html",
 ]
 
 SKIP_TAGS = {"script", "style", "noscript", "svg", "template"}

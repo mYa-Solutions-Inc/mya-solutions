@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<!--
+  FILE: evidence/project-henson-report.html
+  ROOT: myasolutions.org/evidence/
+  DESCRIPTION: The Project Henson methodology report as a web page that reads well
+    on a phone (the PDF stays for printing). Same text as the report of 12 Dec 2026,
+    one section per part so Jean (the website guide) can answer from it and point
+    to it. Unlisted: noindex, not in the sitemap or the menus.
+  AUTHOR: Ayinde Rudolph, Ed.D. | mYa Solutions | arudolph@myasolutions.org
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project Henson: How we field-test Jean — methodology | mYa Solutions</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="How Jean Edge was field-tested with no signal, 8–12 December 2026: method, results, failures, evidence and limits.">
+<link rel="canonical" href="https://myasolutions.org/evidence/project-henson-report.html">
+<link rel="icon" href="../assets/favicon.png">
+<script>try{var t=localStorage.getItem("mya-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dusk":"day");document.documentElement.setAttribute("data-theme",t);var z=["100%","112.5%","125%"][+localStorage.getItem("mya-size")||0];if(z)document.documentElement.style.fontSize=z}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/blocks.css">
+<script src="../assets/js/site.js" defer></script>
+<style>
+  .report { max-width: 46rem; margin: 0 auto; padding: 2rem var(--gutter) 5rem; }
+  .report h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.6rem, 4vw, 2.2rem); margin: 2.6rem 0 .8rem; }
+  .report p, .report li { font-size: 1.05rem; line-height: 1.65; }
+  .report ul, .report ol { padding-left: 1.3rem; } .report li { margin-bottom: .45rem; }
+  .report .table-scroll { overflow-x: auto; margin: 1.2rem 0; -webkit-overflow-scrolling: touch; }
+  .report table { border-collapse: collapse; font-size: .92rem; min-width: 34rem; }
+  .report th, .report td { border-bottom: 1px solid var(--line); padding: .55rem .6rem; text-align: left; vertical-align: top; }
+  .report th { font-weight: 600; }
+  .rfig { margin: 1.4rem 0; } .rfig img { width: 100%; height: auto; border-radius: 14px; }
+  .rfig figcaption { font-size: .85rem; opacity: .7; margin-top: .4rem; }
+  .report-head { max-width: 46rem; margin: 0 auto; padding: 2.5rem var(--gutter) 0; }
+  .report-head h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 6vw, 3.2rem); line-height: 1.08; margin: .3rem 0 .8rem; }
+</style>
+</head>
+<body data-group="Evidence" data-back="evidence/project-henson.html" data-back-label="Project Henson" data-jean-suggest="What did the field tests show?|What failed?|How is the black box checked?">
+<div data-site-header></div>
+<main id="main">
+  <div class="report-head">
+    <p class="eyebrow">Project Henson · Methodology report</p>
+    <h1>How we field-test Jean</h1>
+    <p class="fine">12 December 2026 · Ayinde Rudolph, Ed.D. · mYa Solutions</p>
+    <div class="actions">
+      <a class="btn btn--primary" href="../henson/">Watch the slide show</a>
+      <a class="btn btn--line" href="reports/project-henson-field-tests-2026-12.pdf" download>Download the PDF</a>
+      <a class="btn btn--line" href="mailto:ir@myasolutions.org?subject=Project%20Henson%20%E2%80%94%20request%20a%20demo">Request a demo</a>
+    </div>
+  </div>
+  <article id="full-report" class="report">
+<section class="report-part" id="summary">
+<h2>Summary</h2>
+<p>In five field tests over five days (8–12 Dec 2026), Jean Edge ran with no cell signal and no internet. On ordinary iPhones and an iPad it guided a person back to their start, connected two people over long-range radio, and led a searcher to within 19 ft of a "lost" phone left outside at night. In the last test it read three very different places and chose where to go for the danger each one holds. Every test also turned up failures, 28 in all. Most were fixed in code the same day, and each fix goes back into the next test. This report covers how we test, what held up, what didn't, and where the evidence is.</p>
+<ul>
+<li><strong>Field test 1</strong> (one person, offline): 11 of 15 capabilities passed, 3 partly, 1 failed.</li>
+<li><strong>Field tests 2–3</strong> (two people over LoRa radio): test 2 froze when the two walked toward each other. After the fixes, test 3 passed 7 of 9, with 2 partial and no failures.</li>
+<li><strong>Field test 4</strong> (a phone left outside as the "lost person"): the help alert arrived over radio and guidance worked. Status went stale and the distance froze off-path. Seven fixes are built; the retest is next.</li>
+<li><strong>Field test 5</strong> (one person, three places: Oakland hills, Alameda shoreline, Lake Merritt): Jean found safe ground for each place's hazard and routed to it by road, offline. 6 problems found; 5 were fixed and built the same afternoon, and 1 is open.</li>
+</ul>
+<p>These are small, early tests run by the builders. They show the parts work end to end without a network. They do not yet show how often Jean is right, how far the radios reach, or how long the batteries last.</p>
+</section>
+
+<section class="report-part" id="why-we-re-building-this">
+<h2>Why we're building this</h2>
+<p>The moments when people most need help are often the moments the network is gone: a trail past the last bar of signal, a wildfire that takes down towers, an earthquake, a flood. Most phone apps go quiet just when they're needed.</p>
+<p>Project Henson is mYa Solutions' answer. It builds Jean, our AI companion, into a phone that keeps working with nothing behind it. Jean knows where you are, the shape of the ground, what is around you and where your people are. She does all of it on the device, and she reaches your team over radio when cell and internet are down.</p>
+<p>Henson is also the ground floor of something larger:</p>
+<ul>
+<li><strong>Operation Chappie.</strong> The same on-device brain coordinates search drones and ground robots, with each machine sharing what it has searched with its neighbors. Today that runs as a live simulation on the phone, alongside real people.</li>
+<li><strong>One Jean, many bodies.</strong> The Jean on the phone is the same Jean as on the Mac and in the classroom, so what she learns in the field carries over.</li>
+<li><strong>Trust you can check.</strong> Every safety decision goes into a tamper-evident, signed record that anyone can verify, so nobody has to take our word for it.</li>
+</ul>
+<p>We test in public because a safety tool earns trust through its record, not its claims.</p>
+</section>
+
+<section class="report-part" id="the-system-under-test">
+<h2>The system under test</h2>
+<p>Jean Edge is an iPhone and iPad app built in Rust and Tauri. Everything in the field tests ran on the device, with off-the-shelf radios as the only extra hardware.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>What it does in the field</th>
+<th>Needs a network?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Offline maps and terrain</td>
+<td>Streets, trails, places, 3D ground and heights, stored on the phone</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Trail and get-me-back</td>
+<td>Records where you walked and guides you back turn by turn</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Help</td>
+<td>One button: your location and time, Call 911, text your location, alert your team, plus first-aid steps for when no one is coming</td>
+<td>No, except to place the call</td>
+</tr>
+<tr>
+<td>Eyes</td>
+<td>The LiDAR camera warns about drop-offs, steep ground and things in the way</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Look</td>
+<td>Names what's around you with Apple's on-device vision</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Team</td>
+<td>Teammates' positions, messages, shared pins and help alerts, sent over the radio</td>
+<td>No: LoRa radio (Seeed T1000-E running Meshtastic, US 915 MHz)</td>
+</tr>
+<tr>
+<td>Jean Link packets</td>
+<td>Every team packet is sealed with the team's key, so the radios carry messages they cannot read</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Heart rate</td>
+<td>Reads a Garmin watch or chest strap over Bluetooth</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Pocket beacon</td>
+<td>Keeps sending your position with the screen locked; every 30 s when you've asked for help</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Chappie</td>
+<td>A live simulation of search drones and ground robots on the phone, working alongside real teammates</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Black box</td>
+<td>A signed record of every safety decision, chained so it can't be changed after the fact</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Ready (hazard reasoning)</td>
+<td>Reads the ground where you stand, names what could happen there, finds safe ground for each hazard, routes to it by road and times the way out</td>
+<td>No; live alerts, wind and fire feeds add to it when there's signal</td>
+</tr>
+</tbody>
+</table></div>
+<p>Setting up a team takes a network connection once, to share the key. After that, everything runs with the phone in Airplane Mode and Bluetooth on.</p>
+</section>
+
+<section class="report-part" id="method">
+<h2>Method</h2>
+<p>Every test follows the same loop: a written plan before, recordings during, a scored report after, and fixes that feed the next test's checklist.</p>
+<ol>
+<li><strong>Plan.</strong> A checklist names each capability and what a pass looks like, written before we go out. Example: "a message sent with no radio goes out by itself once the radio connects."</li>
+<li><strong>Cut the network.</strong> The phone goes into Airplane Mode with Bluetooth on. Anything that needs a network has to show that it works without one, or says plainly that it can't.</li>
+<li><strong>Go somewhere unfamiliar.</strong> Tests 1–4 ran in the Oakland hills: unmarked trails, steep ground, woods, and at least one test at night. Test 5 added the Alameda shoreline and Lake Merritt, so the same app faced fire country, a tsunami zone and filled land in one morning.</li>
+<li><strong>Record everything.</strong> Each device records its own screen with the microphone on. Afterwards, frames are pulled every 12–45 s and laid out as contact sheets, so every result can be traced to a timestamp.</li>
+<li><strong>Score each capability</strong> as Pass, Partial or Fail, with the timestamp as evidence. Partial means it worked, but not the way a person under stress needs it to.</li>
+<li><strong>Find the cause, then fix it.</strong> Each defect is written up as what we saw, why it happened and the fix. Fixes ship as small numbered steps, and each step has to pass its automated tests before it goes on a phone.</li>
+<li><strong>Retest in the field.</strong> A fix isn't counted as done until it passes outside. The next test's checklist opens with the last test's fixes.</li>
+<li><strong>Keep the black box.</strong> From test 4 on, each device exports its signed record, and the report cites it next to the video.</li>
+</ol>
+<p>Scoring is done by the team that built the system, against video. There is no independent observer yet and no measured ground truth (see Limits).</p>
+</section>
+
+<section class="report-part" id="field-tests-1-5">
+<h2>Field tests 1–5</h2>
+<p>Each test went one step further than the last: one person, then two, then two over radio only, then a search for a phone nobody was holding, then three places with three different dangers.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Setup</th>
+<th>Result</th>
+<th>What it taught us</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5 · 12 Dec</td>
+<td>One person, three places in one morning: the Oakland hills (wildfire), the Alameda shoreline (tsunami) and Lake Merritt (earthquake on filled land). Phone in Airplane Mode; a fire marked by hand in the hills</td>
+<td>Each place got a different answer, routed by road: built-up ground away from the fire, high ground (94 ft) for a tsunami, firm ground by the lake. Eyes warned of real edges and a moving fence. 6 problems found</td>
+<td>A fire you marked must stay local. A deadline hours away isn't a clock time. The reason shown must be the reason for the choice. Offline questions need an answer in seconds, not minutes</td>
+</tr>
+<tr>
+<td>4 · 10 Dec, night</td>
+<td>A second phone ("Henson") left outside as the lost person, asking for help. The searcher had an iPhone and radio, with drones dispatched in the simulation</td>
+<td>Help alert arrived over radio; guidance and Eyes worked; searcher reached 19 ft from the phone. 8 problems found</td>
+<td>A locked phone has to keep calling for help. Close in, you need an arrow, not a route. The map has to stay visible</td>
+</tr>
+<tr>
+<td>3 · 9 Dec</td>
+<td>Two people about 600 ft apart: an iPhone in Airplane Mode and an iPad, each with a LoRa radio</td>
+<td>7 of 9 passed, 2 partial, 0 failed. Team, messages, shared pins, help alert and search all worked over radio alone</td>
+<td>Radios drop and must reconnect by themselves. Messages must wait and send later. "Take me to [a teammate's name]" must mean a person, not a place</td>
+</tr>
+<tr>
+<td>2 · Dec</td>
+<td>The same pair's first try at meeting up over the team link</td>
+<td>Froze as they walked toward each other</td>
+<td>Positions every 3 min is too slow to meet up. Go has to follow a moving person. A locked screen sent nothing</td>
+</tr>
+<tr>
+<td>1 · 8 Dec</td>
+<td>One person on unmarked trails, never visited before, phone in Airplane Mode. Two walks, about 25 min</td>
+<td>11 of 15 passed, 3 partial, 1 failed. Guided back to the start: "You've arrived"</td>
+<td>A grassy slope isn't a drop-off. Thresholds tuned at a desk are wrong on a trail. Labels must use plain words</td>
+</tr>
+</tbody>
+</table></div>
+<p>The team part only worked on a device for the first time on 9 Dec. That morning, a missing entry in the phone's key store stopped every device from joining. Nine build-day defects were fixed before test 3 could run.</p>
+<p><strong>From test 4, in the searcher's words:</strong> the drone panel covered the screen as he got close, and the distance froze once he left the path. Fixes for both were built that night. The test still worked: the alert crossed the radio and Jean warned him about a drop-off in the dark.</p>
+<p>Two more searches ran on those fixes before midnight (8:57 and 9:28 pm). The black box shows the drone-search entries that test 4 had lost, and the new "find Project Henson" command sending the simulated drones to the phone's last spot; a simulated scout confirmed the person 14 s and 37 s after the command. The locked-phone beacon and the close-in arrow still need a scored retest with a second person.</p>
+</section>
+
+<section class="report-part" id="how-jean-reasons-about-a-hazard">
+<h2>How Jean reasons about a hazard</h2>
+<p>Jean decides where to go the way an emergency planner would, starting from the ground under you, and she does it on the phone with no network. The person always decides: Jean explains, ranks and times the options, and nothing moves until someone taps Go.</p>
+<ol>
+<li><strong>Read the place.</strong> Height, slope, which way is uphill, whether you're in a hollow, how far the shore is, and the official hazard zones stored on the phone (4,575 flood, liquefaction, fire-hazard and tsunami zones for the Bay Area).</li>
+<li><strong>Name what could happen there.</strong> Ten hazards are weighed for that spot and month, from wildfire and earthquake to tsunami, flooding, landslide and tornado.</li>
+<li><strong>Find safe ground for each one.</strong> About 144 spots around you are read. For a tsunami she looks for ground at least 50 ft up and outside the zone, nearest first. For a fire, built-up land with little to burn, away from the fire. For an earthquake, open, firm ground off filled land. For a landslide, flat ground with nothing steep above.</li>
+<li><strong>Route by road and judge every option.</strong> Each place is scored against each hazard, weighted by how likely that hazard is, and against how far and how hard it is to reach. The reasons are written in plain words.</li>
+<li><strong>Time the way out.</strong> For a fire or a flood she works out the point of no return (the last moment the way stays open) and the best time to leave. She uses the wind forecast hour by hour, trusts where the fire has actually been seen over the model, and runs 200 versions of the event. The point of no return is where fewer than 9 in 10 of those versions still get you through.</li>
+<li><strong>Keep watching.</strong> While you move she re-plans, offers a change of plan with one tap, and says how long you can safely stay where you are.</li>
+<li><strong>Learn.</strong> Each drill and each real event adjusts what she assumes about your travel times and how fast fire moves.</li>
+</ol>
+<p>One decision gets extra care: going back for someone. Jean weighs the lives likely saved against the lives put at risk and says so plainly, but the person can always override her.</p>
+<p>The chart below comes from the scenario tests in her code, not from the field. It shows why live data matters: the deadline can move by hours once the real wind or the real fire is known.</p>
+<figure class="rfig"><img src="../media/henson/report-chart-deadline.jpg" alt="jean-hazard scenario tests (forecast.rs), 12 Dec 2026 · Oakland hills setting, 200 runs each · not field measurements" loading="lazy"><figcaption>jean-hazard scenario tests (forecast.rs), 12 Dec 2026 · Oakland hills setting, 200 runs each · not field measurements</figcaption></figure>
+</section>
+
+<section class="report-part" id="field-test-5-in-pictures">
+<h2>Field test 5 in pictures</h2>
+<p>Field test 5 ran on 12 Dec with the phone in Airplane Mode the whole time. The same app, the same person and the same morning gave three different plans, because the three places carry three different dangers.</p>
+<p><strong>Oakland hills: wildfire.</strong> A fire was marked by hand 0.6 mi northwest. Jean sent the alert to the team, ranked Fire Station #25, 1.1 mi west, as a good choice, and gave a leave-by time 8 minutes out and a point of no return 12 minutes out. She then guided the route turn by turn.</p>
+<figure class="rfig"><img src="../media/henson/report-hills.jpg" alt="Oakland hills: a marked fire, the alert sent to the team, and the route to Fire Station #25" loading="lazy"></figure>
+
+<p><strong>Alameda shoreline: tsunami.</strong> By the old Naval Air Station, Jean named tsunami, earthquake and flooding as the big risks. She found high ground herself, 94 ft above sea level and 4.6 mi away (about 11 minutes by car), and routed to it by road through Oakland. Eyes called out a moving fence and rocks at the seawall.</p>
+<figure class="rfig"><img src="../media/henson/report-alameda.jpg" alt="Alameda: the road route to high ground at 94 ft, and Eyes calling out a moving fence at the seawall" loading="lazy"></figure>
+
+<p><strong>Lake Merritt: filled land.</strong> Asked what could happen there, Jean named the Hayward Fault and the old bay fill around the lake that can liquefy in strong shaking. She found high ground at 161 ft, 1.2 mi away, and routed to it.</p>
+<figure class="rfig"><img src="../media/henson/report-merritt.jpg" alt="Lake Merritt: Jean&#x27;s answer on the Hayward Fault and filled land, and the route to high ground at 161 ft" loading="lazy"></figure>
+
+<p>The pictures also caught what went wrong. In Alameda, the fire marked earlier in the hills, 12 mi away, was still setting the clock, with a "point of no return" of 6:27 AM the next day. At Lake Merritt, a spot Jean had found herself was labelled "a known place to meet". Offline, a typed question took about two minutes to answer. All six problems are in the table below.</p>
+<figure class="rfig"><img src="../media/henson/report-wrong.jpg" alt="What went wrong: a fire 12 mi away setting a 6:27 AM deadline in Alameda, and a found spot labelled &quot;a known place to meet&quot;" loading="lazy"></figure>
+</section>
+
+<section class="report-part" id="what-we-changed-because-of-it">
+<h2>What we changed because of it</h2>
+<p>Every defect becomes a numbered fix, and the next test opens by retesting it. Examples from the five tests:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Seen in the field</th>
+<th>Why it happened</th>
+<th>Fix</th>
+<th>Retested?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A grassy slope announced as a "drop-off" (test 1)</td>
+<td>Any ground lower than your feet counted</td>
+<td>A drop-off is now a step of more than 0.45 m within 0.5 m. Slopes are measured in degrees and spoken only above 30°</td>
+<td>Test 4: correct drop-off warning at night</td>
+</tr>
+<tr>
+<td>"Back" never appeared on a short walk (test 1)</td>
+<td>Thresholds of 300 m and 150 m</td>
+<td>Back appears at 30 m and is offered at 60 m, and Jean says which way back is better</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Froze walking toward each other (test 2)</td>
+<td>Status every 3 min, Go aimed at a fixed spot, nothing sent while locked</td>
+<td>Meet-up mode: updates every 30 s, Go follows the person, sends in the background</td>
+<td>Test 3: pass</td>
+</tr>
+<tr>
+<td>Radio dropped and needed a tap (test 3)</td>
+<td>No reconnect</td>
+<td>The radio reconnects by itself every 30 s</td>
+<td>Next team test</td>
+</tr>
+<tr>
+<td>Messages stuck at "waiting" (test 3)</td>
+<td>Not resent once the radio came back</td>
+<td>Waiting messages from the last 2 h go out on their own</td>
+<td>Next team test</td>
+</tr>
+<tr>
+<td>A locked, "lost" phone stopped asking for help (test 4)</td>
+<td>The background beacon only said "OK"</td>
+<td>A phone asking for help beacons every 30 s while locked</td>
+<td>Next team test</td>
+</tr>
+<tr>
+<td>"242 ft to go" froze off the path (test 4)</td>
+<td>Route guidance needs a path</td>
+<td>Within 90 m, a big arrow and a live distance replace the route</td>
+<td>Next team test</td>
+</tr>
+<tr>
+<td>Drone panel and labels covered the map (test 4)</td>
+<td>Too much on screen</td>
+<td>The panel folds to a slim bar; markers show as dots, with names only where there's room</td>
+<td>Next team test</td>
+</tr>
+<tr>
+<td>A fire marked in the hills set the clock 12 mi away in Alameda (test 5)</td>
+<td>A marked fire counted everywhere until someone put it out</td>
+<td>A marked fire counts only within 15 km; farther away, Ready says so and offers "It's out"</td>
+<td>Built same day; field retest next</td>
+</tr>
+<tr>
+<td>"Point of no return 6:27 AM" the next day (test 5)</td>
+<td>A clock time was printed however far off the deadline was</td>
+<td>Past three hours: "no deadline in the next few hours"; times count from when the plan was made</td>
+<td>Built same day; field retest next</td>
+</tr>
+<tr>
+<td>A spot Jean found was called "a known place to meet"; during a fire a station's first reason was earthquakes (test 5)</td>
+<td>Reasons came from the biggest hazard of the place, not from why the option was chosen</td>
+<td>What is happening leads the reasons; a found spot says why she found it</td>
+<td>Automated test passes; field retest next</td>
+</tr>
+<tr>
+<td>Offline, "What could happen here?" took about 2 min and once described the wrong area (test 5)</td>
+<td>The question went to the on-device language model, which leaned on earlier chat</td>
+<td>Answered from the ground reading at your live position, in seconds</td>
+<td>Built same day; field retest next</td>
+</tr>
+<tr>
+<td>Place names piled on top of each other by the lake (test 5)</td>
+<td>Every option drew its full name</td>
+<td>Colored, lettered pins (green good, amber possible, red risky, blue your plan); names only on the top choice and the one you tap</td>
+<td>Built same day; field retest next</td>
+</tr>
+<tr>
+<td>An evacuation route used an unpaved service road (test 5)</td>
+<td>Street routing allows service roads</td>
+<td>Open: routes out should stay on paved roads</td>
+<td>Open</td>
+</tr>
+</tbody>
+</table></div>
+<p>Still open: Apple's raw vision labels ("wood natural") need a plain-word map.</p>
+</section>
+
+<section class="report-part" id="evidence-the-black-box">
+<h2>Evidence: the black box</h2>
+<p>Each device keeps a black box: a log of every safety decision Jean makes, such as a help alert, a route and why it was chosen, an Eyes warning, a team alert, or a drone run. The person turns it on, chooses what it keeps, and decides when to share it.</p>
+<p>It is built so it can't be quietly edited:</p>
+<ul>
+<li><strong>Chained.</strong> Each entry carries a SHA-256 hash of the entry before it. Changing or deleting any entry breaks every link after it.</li>
+<li><strong>Signed.</strong> An export is signed with an Ed25519 key that lives on the device. The export carries the public key, the newest hash, the entry count and the signing time, so anyone can check the signature.</li>
+<li><strong>Checked on export.</strong> The phone walks the whole chain before it signs, and the export says whether the chain is intact.</li>
+<li><strong>Private by default.</strong> It stays on the device until the owner exports it, and each export is logged in the chain itself.</li>
+</ul>
+<p>Test 4's black box had 52 entries. The export after test 5 holds every entry from 9 to 12 Dec, 141 in all, and its chain is intact and its signature valid. The chart shows what those entries record.</p>
+<figure class="rfig"><img src="../media/henson/report-chart-blackbox.jpg" alt="Jean black box export, 12 Dec 2026 (141 entries, verified with verify.py) · counts by day, Pacific time" loading="lazy"><figcaption>Jean black box export, 12 Dec 2026 (141 entries, verified with verify.py) · counts by day, Pacific time</figcaption></figure>
+
+<p><strong>Open verification.</strong> The format and an open-source checker are built: one Python file, no installs, MIT licensed. It recomputes every hash, checks every link and checks the Ed25519 signature. Both real exports from these tests verify as intact and signed, and an edited or deleted entry is caught and named. A redaction tool hides any entry that names a place or person while keeping its hashes, so a public sample still verifies. It's public at <a href="https://github.com/mYa-Solutions-Inc/jean-blackbox">github.com/mYa-Solutions-Inc/jean-blackbox</a>, where <code>python3 demo.py</code> runs the tamper test in one command.</p>
+</section>
+
+<section class="report-part" id="limits-and-what-s-next">
+<h2>Limits and what's next</h2>
+<p>These tests show that the pieces work end to end without a network. They do not show how well they work, and we won't claim more than the evidence supports.</p>
+<ul>
+<li><strong>Small and builder-run.</strong> Two people, four short tests in one area, scored by the team that built the system.</li>
+<li><strong>No ground truth.</strong> Slope, drop-off and object calls were judged by eye against video, not measured.</li>
+<li><strong>Short range only.</strong> Radio tests ran under 600 ft with clear sky. Range, relay through a third radio, and battery life over an hour are untested.</li>
+<li><strong>No real emergency calls.</strong> Call 911 and texting your location were opened, not sent.</li>
+<li><strong>First aid is fixed text</strong> from standard lay guidance. It has not been reviewed by a clinician.</li>
+<li><strong>The drones are simulated.</strong> Chappie shows that the coordination logic runs on a phone alongside real people. No aircraft flew.</li>
+<li><strong>Terrain detail is about 15 m</strong> in the test area. Choices about flat ground and routes off the path are only as good as that grid.</li>
+<li><strong>Hazard timing is a model.</strong> Fire spread, wind and arrival times come from simple models, checked in scenario tests and by eye in the field. No real fire, flood or tsunami was involved, and the odds are only as good as those models.</li>
+<li><strong>Hazard zones are as current as the files on the phone.</strong> The Bay Area pack holds 4,575 official zones; other areas need their own pack.</li>
+</ul>
+<p><strong>Next tests</strong></p>
+<ol>
+<li><strong>Next team test:</strong> score the test-4 and test-5 fixes with two people (locked-phone beacon, close-in arrow, a fire marked far away, colored pins, how long you can stay).</li>
+<li><strong>Range and battery:</strong> walk apart until messages stop, add a relay radio, and log battery over an hour.</li>
+<li><strong>Operation Chappie:</strong> with Henson complete, the drone and ground-robot work becomes its own application. First comes weather in the simulation (wind, rain, darkness and cold acting on battery, speed and sight), then real aircraft.</li>
+<li><strong>Measured accuracy:</strong> surveyed drop-offs and slopes to score Eyes against.</li>
+<li><strong>Outside eyes:</strong> an independent observer at a test. The black-box checker is already public, so anyone can verify our exports.</li>
+</ol>
+<p>We'll publish each round, including what failed.</p>
+</section>
+  </article>
+</main>
+<div data-site-footer></div>
+</body>
+</html>

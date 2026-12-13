@@ -1,7 +1,7 @@
 {
  "version": 1,
  "site": "https://myasolutions.org",
- "generated": "2026-12-01T21:16:08Z",
+ "generated": "2026-12-13T20:37:04Z",
  "pages": [
   {
    "path": "index.html",
@@ -107,6 +107,21 @@
    "path": "login.html",
    "title": "Sign In — mYa Solutions",
    "description": "Sign in to access Jean, your personal Partner Intelligence."
+  },
+  {
+   "path": "evidence/project-henson.html",
+   "title": "Project Henson — Jean, off the grid",
+   "description": "Jean on an ordinary phone, with no signal: five field tests, shown as they happened."
+  },
+  {
+   "path": "evidence/project-henson-report.html",
+   "title": "Project Henson: How we field-test Jean — methodology",
+   "description": "How Jean Edge was field-tested with no signal, 8–12 December 2026: method, results, failures, evidence and limits."
+  },
+  {
+   "path": "henson/index.html",
+   "title": "Project Henson — Jean, off the grid",
+   "description": "Jean on an ordinary phone, with no signal: five field tests, shown as they happened."
   }
  ],
  "sections": [
@@ -1461,6 +1476,294 @@
    "heading": "Welcome back.",
    "summary": "Partner Intelligence  Your Atelier is waiting. Open Jean → Sign in with the email address you registered with.",
    "text": "Partner Intelligence\nWelcome back.\nYour Atelier is waiting.\nOpen Jean →\nSign in with the email address you registered with.\nForgot your password?\nReset your password\nEnter your email and we'll send a reset link from noreply@myasolutions.org — check spam if it doesn't arrive.\nEmail address\nSend reset link\nDon't have access yet?\nRequest access\nJean is available to founding members and pilot participants.\nEmail ir@myasolutions.org\nAbout your Jean access\nPrivate by design — your data never leaves your session\nYour voice — Jean learns how you communicate, not a generic AI tone\nAlways improving — each session helps Jean understand you better\nPartner Intelligence — built to work with you, not around you"
+  },
+  {
+   "id": "arrival",
+   "path": "evidence/project-henson.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "Jean, off the grid.",
+   "summary": "Project Henson · Jean, off the grid. Jean on an ordinary iPhone with no signal: five field tests in December 2026, shown as they happened.",
+   "text": "mYa Solutions\nProject Henson · Field tests, December 2026\nJean, off the grid."
+  },
+  {
+   "id": "named-for",
+   "path": "evidence/project-henson.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "Named for Matthew Henson.",
+   "summary": "The name  Matthew Alexander Henson (1866–1955) was the navigator of Robert Peary’s 1909 expedition to the North Pole. He learned the Inuit language, built the sledges and found the way across ice that no map could show, and for decades his…",
+   "text": "The name\nNamed for Matthew Henson.\nMatthew Alexander Henson (1866–1955) was the navigator of Robert Peary’s 1909 expedition to the North Pole. He learned the Inuit language, built the sledges and found the way across ice that no map could show, and for decades his part went unrecognized. Jean is built for the same work: finding the way where there is no map and no signal, and getting people home."
+  },
+  {
+   "id": "watch",
+   "path": "evidence/project-henson.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "No signal. Still thinking.",
+   "summary": "Recorded on the phone  Tap a clip to play it. Turn the sound on to hear Jean.",
+   "text": "Recorded on the phone\nNo signal. Still thinking.\nTap a clip to play it. Turn the sound on to hear Jean.\nEyes on the trail Hold the phone up and the camera becomes Jean’s eyes: a drop-off 11 ft ahead, the slope of the ground, a shrub in the way.\nThe way back Lost on unmarked trails, no signal: Jean walks you back the way you came, counting down to the start. Sped up 4×.\nFirst aid, offline After a fall: one step at a time, how to splint an arm or leg, then the camera looks for what could make a splint.\nA fire in the hills One tap marks a fire and tells the team. Jean ranks the ways out, says when to leave, and guides the route.\nTsunami on the shoreline In Alameda, Jean reads the ground for miles and finds high ground herself, 94 ft up, then routes to it by road.\nAt the seawall Water, a moving fence, rocks below: what the camera sees at the edge, said out loud.\nFilled land at Lake Merritt Asked what could happen here, Jean names the Hayward Fault and the bay fill that can liquefy, then plans the way off it."
+  },
+  {
+   "id": "numbers",
+   "path": "evidence/project-henson.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "Each test went one step further.",
+   "summary": "Five field tests in five days  5 field tests, 8–12 December 2026, all in Airplane Mode 19 ft from a “lost” phone at night, guided over radio alone 3 places in one morning, each with its own danger and its own plan 28 problems found, each w…",
+   "text": "Five field tests in five days\nEach test went one step further.\n5\nfield tests, 8–12 December 2026, all in Airplane Mode\n19 ft\nfrom a “lost” phone at night, guided over radio alone\n3\nplaces in one morning, each with its own danger and its own plan\n28\nproblems found, each written up with its cause and its fix"
+  },
+  {
+   "id": "how-she-decides",
+   "path": "evidence/project-henson.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "Like an emergency planner, from the ground up.",
+   "summary": "How Jean decides  For each place she weighs ten hazards, from wildfire and earthquake to tsunami and flooding, against the ground under you and the official hazard maps stored on the phone. Then she finds safe ground, routes to it by road …",
+   "text": "How Jean decides\nLike an emergency planner, from the ground up.\nFor each place she weighs ten hazards, from wildfire and earthquake to tsunami and flooding, against the ground under you and the official hazard maps stored on the phone. Then she finds safe ground, routes to it by road and times the way out. The person always decides: nothing moves until someone taps Go.\nRead the place\nHeight, slope, the shore, hazard zones.\nFind safe ground\nThe best spot for each danger, found from the ground.\nTime the way out\nWhen to leave, and the point of no return.\nKeep watching\nA change of plan in one tap; she learns from every drill."
+  },
+  {
+   "id": "check-the-work",
+   "path": "evidence/project-henson.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "Every safety decision goes in a black box anyone can verify.",
+   "summary": "Trust you can check  Each entry is chained to the one before it and every export is signed on the phone. Change or delete one entry and the chain breaks.",
+   "text": "Trust you can check\nEvery safety decision goes in a black box anyone can verify.\nEach entry is chained to the one before it and every export is signed on the phone. Change or delete one entry and the chain breaks. The checker is open source, and the full report says what worked, what failed and what these tests do not show yet.\nRead the methodology\nVerify the black box\nSmall, early tests run by the builders. The drones in these tests were simulated."
+  },
+  {
+   "id": "next",
+   "path": "evidence/project-henson.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "Henson is complete. Next: Operation Chappie.",
+   "summary": "What comes next  The same Jean coordinates search drones and ground robots, sharing what each has searched. It runs today as a live simulation beside real people.",
+   "text": "What comes next\nHenson is complete. Next: Operation Chappie.\nThe same Jean coordinates search drones and ground robots, sharing what each has searched. It runs today as a live simulation beside real people.\nTalk to us\nMore evidence"
+  },
+  {
+   "id": "full-report",
+   "path": "evidence/project-henson-report.html",
+   "page": "Project Henson: How we field-test Jean — methodology",
+   "heading": "Summary",
+   "summary": "In five field tests over five days (8–12 Dec 2026), Jean Edge ran with no cell signal and no internet. On ordinary iPhones and an iPad it guided a person back to their start, connected two people over long-range radio, and led a searcher t…",
+   "text": "Summary\nIn five field tests over five days (8–12 Dec 2026), Jean Edge ran with no cell signal and no internet. On ordinary iPhones and an iPad it guided a person back to their start, connected two people over long-range radio, and led a searcher to within 19 ft of a \"lost\" phone left outside at night. In the last test it read three very different places and chose where to go for the danger each one holds. Every test also turned up failures, 28 in all. Most were fixed in code the same day, and each fix goes back into the next test. This report covers how we test, what held up, what didn't, and where the evidence is.\nField test 1 (one person, offline): 11 of 15 capabilities passed, 3 partly, 1 failed.\nField tests 2–3 (two people over LoRa radio): test 2 froze when the two walked toward each other. After the fixes, test 3 passed 7 of 9, with 2 partial and no failures.\nField test 4 (a phone left outside as the \"lost person\"): the help alert arrived over radio and guidance worked. Status went stale and the distance froze off-path. Seven fixes are built; the retest is next.\nField test 5 (one person, three places: Oakland hills, Alameda shoreline, Lake Merritt): Jean found safe ground for each place's hazard and routed to it by road, offline. 6 problems found; 5 were fixed and built the same afternoon, and 1 is open.\nThese are small, early tests run by the builders. They show the parts work end to end without a network. They do not yet show how often Jean is right, how far the radios reach, or how long the batteries last.\nWhy we're building this\nThe moments when people most need help are often the moments the network is gone: a trail past the last bar of signal, a wildfire that takes down towers, an earthquake, a flood. Most phone apps go quiet just when they're needed.\nProject Henson is mYa Solutions' answer. It builds Jean, our AI companion, into a phone that keeps working with nothing behind it. Jean knows where you are, the shape of the ground, what is around you and where your people are. She does all of it on the device, and she reaches your team over radio when cell and internet are down.\nHenson is also the ground floor of something larger:\nOperation Chappie. The same on-device brain coordinates search drones and ground robots, with each machine sharing what it has searched with its neighbors. Today that runs as a live simulation on the phone, alongside real people.\nOne Jean, many bodies. The Jean on the phone is the same Jean as on the Mac and in the classroom, so what she learns in the field carries over.\nTrust you can check. Every safety decision goes into a tamper-evident, signed record that anyone can verify, so nobody has to take our word for it.\nWe test in public because a safety tool earns trust through its record, not its claims.\nThe system under test\nJean Edge is an iPhone and iPad app built in Rust and Tauri. Everything in the field tests ran on the device, with off-the-shelf radios as the only extra hardware.\nPart\nWhat it does in the field\nNeeds a network?\nOffline maps and terrain\nStreets, trails, places, 3D ground and heights, stored on the phone\nNo\nTrail and get-me-back\nRecords where you walked and guides you back turn by turn\nNo\nHelp\nOne button: your location and time, Call 911, text your location, alert your team, plus first-aid steps for when no one is coming\nNo, except to place the call\nEyes\nThe LiDAR camera warns about drop-offs, steep ground and things in the way\nNo\nLook\nNames what's around you with Apple's on-device vision\nNo\nTeam\nTeammates' positions, messages, shared pins and help alerts, sent over the radio\nNo: LoRa radio (Seeed T1000-E running Meshtastic, US 915 MHz)\nJean Link packets\nEvery team packet is sealed with the team's key, so the radios carry messages they cannot read\nNo\nHeart rate\nReads a Garmin watch or chest strap over Bluetooth\nNo\nPocket beacon\nKeeps sending your position with the screen locked; every 30 s when you've asked for help\nNo\nChappie\nA live simulation of search drones and ground"
+  },
+  {
+   "id": "summary",
+   "path": "evidence/project-henson-report.html",
+   "page": "Project Henson: How we field-test Jean — methodology",
+   "heading": "Summary",
+   "summary": "In five field tests over five days (8–12 Dec 2026), Jean Edge ran with no cell signal and no internet. On ordinary iPhones and an iPad it guided a person back to their start, connected two people over long-range radio, and led a searcher t…",
+   "text": "Summary\nIn five field tests over five days (8–12 Dec 2026), Jean Edge ran with no cell signal and no internet. On ordinary iPhones and an iPad it guided a person back to their start, connected two people over long-range radio, and led a searcher to within 19 ft of a \"lost\" phone left outside at night. In the last test it read three very different places and chose where to go for the danger each one holds. Every test also turned up failures, 28 in all. Most were fixed in code the same day, and each fix goes back into the next test. This report covers how we test, what held up, what didn't, and where the evidence is.\nField test 1 (one person, offline): 11 of 15 capabilities passed, 3 partly, 1 failed.\nField tests 2–3 (two people over LoRa radio): test 2 froze when the two walked toward each other. After the fixes, test 3 passed 7 of 9, with 2 partial and no failures.\nField test 4 (a phone left outside as the \"lost person\"): the help alert arrived over radio and guidance worked. Status went stale and the distance froze off-path. Seven fixes are built; the retest is next.\nField test 5 (one person, three places: Oakland hills, Alameda shoreline, Lake Merritt): Jean found safe ground for each place's hazard and routed to it by road, offline. 6 problems found; 5 were fixed and built the same afternoon, and 1 is open.\nThese are small, early tests run by the builders. They show the parts work end to end without a network. They do not yet show how often Jean is right, how far the radios reach, or how long the batteries last."
+  },
+  {
+   "id": "why-we-re-building-this",
+   "path": "evidence/project-henson-report.html",
+   "page": "Project Henson: How we field-test Jean — methodology",
+   "heading": "Why we're building this",
+   "summary": "The moments when people most need help are often the moments the network is gone: a trail past the last bar of signal, a wildfire that takes down towers, an earthquake, a flood. Most phone apps go quiet just when they're needed.",
+   "text": "Why we're building this\nThe moments when people most need help are often the moments the network is gone: a trail past the last bar of signal, a wildfire that takes down towers, an earthquake, a flood. Most phone apps go quiet just when they're needed.\nProject Henson is mYa Solutions' answer. It builds Jean, our AI companion, into a phone that keeps working with nothing behind it. Jean knows where you are, the shape of the ground, what is around you and where your people are. She does all of it on the device, and she reaches your team over radio when cell and internet are down.\nHenson is also the ground floor of something larger:\nOperation Chappie. The same on-device brain coordinates search drones and ground robots, with each machine sharing what it has searched with its neighbors. Today that runs as a live simulation on the phone, alongside real people.\nOne Jean, many bodies. The Jean on the phone is the same Jean as on the Mac and in the classroom, so what she learns in the field carries over.\nTrust you can check. Every safety decision goes into a tamper-evident, signed record that anyone can verify, so nobody has to take our word for it.\nWe test in public because a safety tool earns trust through its record, not its claims."
+  },
+  {
+   "id": "the-system-under-test",
+   "path": "evidence/project-henson-report.html",
+   "page": "Project Henson: How we field-test Jean — methodology",
+   "heading": "The system under test",
+   "summary": "Jean Edge is an iPhone and iPad app built in Rust and Tauri. Everything in the field tests ran on the device, with off-the-shelf radios as the only extra hardware.",
+   "text": "The system under test\nJean Edge is an iPhone and iPad app built in Rust and Tauri. Everything in the field tests ran on the device, with off-the-shelf radios as the only extra hardware.\nPart\nWhat it does in the field\nNeeds a network?\nOffline maps and terrain\nStreets, trails, places, 3D ground and heights, stored on the phone\nNo\nTrail and get-me-back\nRecords where you walked and guides you back turn by turn\nNo\nHelp\nOne button: your location and time, Call 911, text your location, alert your team, plus first-aid steps for when no one is coming\nNo, except to place the call\nEyes\nThe LiDAR camera warns about drop-offs, steep ground and things in the way\nNo\nLook\nNames what's around you with Apple's on-device vision\nNo\nTeam\nTeammates' positions, messages, shared pins and help alerts, sent over the radio\nNo: LoRa radio (Seeed T1000-E running Meshtastic, US 915 MHz)\nJean Link packets\nEvery team packet is sealed with the team's key, so the radios carry messages they cannot read\nNo\nHeart rate\nReads a Garmin watch or chest strap over Bluetooth\nNo\nPocket beacon\nKeeps sending your position with the screen locked; every 30 s when you've asked for help\nNo\nChappie\nA live simulation of search drones and ground robots on the phone, working alongside real teammates\nNo\nBlack box\nA signed record of every safety decision, chained so it can't be changed after the fact\nNo\nReady (hazard reasoning)\nReads the ground where you stand, names what could happen there, finds safe ground for each hazard, routes to it by road and times the way out\nNo; live alerts, wind and fire feeds add to it when there's signal\nSetting up a team takes a network connection once, to share the key. After that, everything runs with the phone in Airplane Mode and Bluetooth on."
+  },
+  {
+   "id": "method",
+   "path": "evidence/project-henson-report.html",
+   "page": "Project Henson: How we field-test Jean — methodology",
+   "heading": "Method",
+   "summary": "Every test follows the same loop: a written plan before, recordings during, a scored report after, and fixes that feed the next test's checklist. Plan.",
+   "text": "Method\nEvery test follows the same loop: a written plan before, recordings during, a scored report after, and fixes that feed the next test's checklist.\nPlan. A checklist names each capability and what a pass looks like, written before we go out. Example: \"a message sent with no radio goes out by itself once the radio connects.\"\nCut the network. The phone goes into Airplane Mode with Bluetooth on. Anything that needs a network has to show that it works without one, or says plainly that it can't.\nGo somewhere unfamiliar. Tests 1–4 ran in the Oakland hills: unmarked trails, steep ground, woods, and at least one test at night. Test 5 added the Alameda shoreline and Lake Merritt, so the same app faced fire country, a tsunami zone and filled land in one morning.\nRecord everything. Each device records its own screen with the microphone on. Afterwards, frames are pulled every 12–45 s and laid out as contact sheets, so every result can be traced to a timestamp.\nScore each capability as Pass, Partial or Fail, with the timestamp as evidence. Partial means it worked, but not the way a person under stress needs it to.\nFind the cause, then fix it. Each defect is written up as what we saw, why it happened and the fix. Fixes ship as small numbered steps, and each step has to pass its automated tests before it goes on a phone.\nRetest in the field. A fix isn't counted as done until it passes outside. The next test's checklist opens with the last test's fixes.\nKeep the black box. From test 4 on, each device exports its signed record, and the report cites it next to the video.\nScoring is done by the team that built the system, against video. There is no independent observer yet and no measured ground truth (see Limits)."
+  },
+  {
+   "id": "field-tests-1-5",
+   "path": "evidence/project-henson-report.html",
+   "page": "Project Henson: How we field-test Jean — methodology",
+   "heading": "Field tests 1–5",
+   "summary": "Each test went one step further than the last: one person, then two, then two over radio only, then a search for a phone nobody was holding, then three places with three different dangers. Test Setup Result What it taught us 5 · 12 Dec One…",
+   "text": "Field tests 1–5\nEach test went one step further than the last: one person, then two, then two over radio only, then a search for a phone nobody was holding, then three places with three different dangers.\nTest\nSetup\nResult\nWhat it taught us\n5 · 12 Dec\nOne person, three places in one morning: the Oakland hills (wildfire), the Alameda shoreline (tsunami) and Lake Merritt (earthquake on filled land). Phone in Airplane Mode; a fire marked by hand in the hills\nEach place got a different answer, routed by road: built-up ground away from the fire, high ground (94 ft) for a tsunami, firm ground by the lake. Eyes warned of real edges and a moving fence. 6 problems found\nA fire you marked must stay local. A deadline hours away isn't a clock time. The reason shown must be the reason for the choice. Offline questions need an answer in seconds, not minutes\n4 · 10 Dec, night\nA second phone (\"Henson\") left outside as the lost person, asking for help. The searcher had an iPhone and radio, with drones dispatched in the simulation\nHelp alert arrived over radio; guidance and Eyes worked; searcher reached 19 ft from the phone. 8 problems found\nA locked phone has to keep calling for help. Close in, you need an arrow, not a route. The map has to stay visible\n3 · 9 Dec\nTwo people about 600 ft apart: an iPhone in Airplane Mode and an iPad, each with a LoRa radio\n7 of 9 passed, 2 partial, 0 failed. Team, messages, shared pins, help alert and search all worked over radio alone\nRadios drop and must reconnect by themselves. Messages must wait and send later. \"Take me to [a teammate's name]\" must mean a person, not a place\n2 · Dec\nThe same pair's first try at meeting up over the team link\nFroze as they walked toward each other\nPositions every 3 min is too slow to meet up. Go has to follow a moving person. A locked screen sent nothing\n1 · 8 Dec\nOne person on unmarked trails, never visited before, phone in Airplane Mode. Two walks, about 25 min\n11 of 15 passed, 3 partial, 1 failed. Guided back to the start: \"You've arrived\"\nA grassy slope isn't a drop-off. Thresholds tuned at a desk are wrong on a trail. Labels must use plain words\nThe team part only worked on a device for the first time on 9 Dec. That morning, a missing entry in the phone's key store stopped every device from joining. Nine build-day defects were fixed before test 3 could run.\nFrom test 4, in the searcher's words: the drone panel covered the screen as he got close, and the distance froze once he left the path. Fixes for both were built that night. The test still worked: the alert crossed the radio and Jean warned him about a drop-off in the dark.\nTwo more searches ran on those fixes before midnight (8:57 and 9:28 pm). The black box shows the drone-search entries that test 4 had lost, and the new \"find Project Henson\" command sending the simulated drones to the phone's last spot; a simulated scout confirmed the person 14 s and 37 s after the command. The locked-phone beacon and the close-in arrow still need a scored retest with a second person."
+  },
+  {
+   "id": "how-jean-reasons-about-a-hazard",
+   "path": "evidence/project-henson-report.html",
+   "page": "Project Henson: How we field-test Jean — methodology",
+   "heading": "How Jean reasons about a hazard",
+   "summary": "Jean decides where to go the way an emergency planner would, starting from the ground under you, and she does it on the phone with no network. The person always decides: Jean explains, ranks and times the options, and nothing moves until s…",
+   "text": "How Jean reasons about a hazard\nJean decides where to go the way an emergency planner would, starting from the ground under you, and she does it on the phone with no network. The person always decides: Jean explains, ranks and times the options, and nothing moves until someone taps Go.\nRead the place. Height, slope, which way is uphill, whether you're in a hollow, how far the shore is, and the official hazard zones stored on the phone (4,575 flood, liquefaction, fire-hazard and tsunami zones for the Bay Area).\nName what could happen there. Ten hazards are weighed for that spot and month, from wildfire and earthquake to tsunami, flooding, landslide and tornado.\nFind safe ground for each one. About 144 spots around you are read. For a tsunami she looks for ground at least 50 ft up and outside the zone, nearest first. For a fire, built-up land with little to burn, away from the fire. For an earthquake, open, firm ground off filled land. For a landslide, flat ground with nothing steep above.\nRoute by road and judge every option. Each place is scored against each hazard, weighted by how likely that hazard is, and against how far and how hard it is to reach. The reasons are written in plain words.\nTime the way out. For a fire or a flood she works out the point of no return (the last moment the way stays open) and the best time to leave. She uses the wind forecast hour by hour, trusts where the fire has actually been seen over the model, and runs 200 versions of the event. The point of no return is where fewer than 9 in 10 of those versions still get you through.\nKeep watching. While you move she re-plans, offers a change of plan with one tap, and says how long you can safely stay where you are.\nLearn. Each drill and each real event adjusts what she assumes about your travel times and how fast fire moves.\nOne decision gets extra care: going back for someone. Jean weighs the lives likely saved against the lives put at risk and says so plainly, but the person can always override her.\nThe chart below comes from the scenario tests in her code, not from the field. It shows why live data matters: the deadline can move by hours once the real wind or the real fire is known.\njean-hazard scenario tests (forecast.rs), 12 Dec 2026 · Oakland hills setting, 200 runs each · not field measurements\njean-hazard scenario tests (forecast.rs), 12 Dec 2026 · Oakland hills setting, 200 runs each · not field measurements"
+  },
+  {
+   "id": "field-test-5-in-pictures",
+   "path": "evidence/project-henson-report.html",
+   "page": "Project Henson: How we field-test Jean — methodology",
+   "heading": "Field test 5 in pictures",
+   "summary": "Field test 5 ran on 12 Dec with the phone in Airplane Mode the whole time. The same app, the same person and the same morning gave three different plans, because the three places carry three different dangers.",
+   "text": "Field test 5 in pictures\nField test 5 ran on 12 Dec with the phone in Airplane Mode the whole time. The same app, the same person and the same morning gave three different plans, because the three places carry three different dangers.\nOakland hills: wildfire. A fire was marked by hand 0.6 mi northwest. Jean sent the alert to the team, ranked Fire Station #25, 1.1 mi west, as a good choice, and gave a leave-by time 8 minutes out and a point of no return 12 minutes out. She then guided the route turn by turn.\nOakland hills: a marked fire, the alert sent to the team, and the route to Fire Station #25\nAlameda shoreline: tsunami. By the old Naval Air Station, Jean named tsunami, earthquake and flooding as the big risks. She found high ground herself, 94 ft above sea level and 4.6 mi away (about 11 minutes by car), and routed to it by road through Oakland. Eyes called out a moving fence and rocks at the seawall.\nAlameda: the road route to high ground at 94 ft, and Eyes calling out a moving fence at the seawall\nLake Merritt: filled land. Asked what could happen there, Jean named the Hayward Fault and the old bay fill around the lake that can liquefy in strong shaking. She found high ground at 161 ft, 1.2 mi away, and routed to it.\nLake Merritt: Jean's answer on the Hayward Fault and filled land, and the route to high ground at 161 ft\nThe pictures also caught what went wrong. In Alameda, the fire marked earlier in the hills, 12 mi away, was still setting the clock, with a \"point of no return\" of 6:27 AM the next day. At Lake Merritt, a spot Jean had found herself was labelled \"a known place to meet\". Offline, a typed question took about two minutes to answer. All six problems are in the table below.\nWhat went wrong: a fire 12 mi away setting a 6:27 AM deadline in Alameda, and a found spot labelled \"a known place to meet\""
+  },
+  {
+   "id": "what-we-changed-because-of-it",
+   "path": "evidence/project-henson-report.html",
+   "page": "Project Henson: How we field-test Jean — methodology",
+   "heading": "What we changed because of it",
+   "summary": "Every defect becomes a numbered fix, and the next test opens by retesting it. Examples from the five tests: Seen in the field Why it happened Fix Retested?",
+   "text": "What we changed because of it\nEvery defect becomes a numbered fix, and the next test opens by retesting it. Examples from the five tests:\nSeen in the field\nWhy it happened\nFix\nRetested?\nA grassy slope announced as a \"drop-off\" (test 1)\nAny ground lower than your feet counted\nA drop-off is now a step of more than 0.45 m within 0.5 m. Slopes are measured in degrees and spoken only above 30°\nTest 4: correct drop-off warning at night\n\"Back\" never appeared on a short walk (test 1)\nThresholds of 300 m and 150 m\nBack appears at 30 m and is offered at 60 m, and Jean says which way back is better\nYes\nFroze walking toward each other (test 2)\nStatus every 3 min, Go aimed at a fixed spot, nothing sent while locked\nMeet-up mode: updates every 30 s, Go follows the person, sends in the background\nTest 3: pass\nRadio dropped and needed a tap (test 3)\nNo reconnect\nThe radio reconnects by itself every 30 s\nNext team test\nMessages stuck at \"waiting\" (test 3)\nNot resent once the radio came back\nWaiting messages from the last 2 h go out on their own\nNext team test\nA locked, \"lost\" phone stopped asking for help (test 4)\nThe background beacon only said \"OK\"\nA phone asking for help beacons every 30 s while locked\nNext team test\n\"242 ft to go\" froze off the path (test 4)\nRoute guidance needs a path\nWithin 90 m, a big arrow and a live distance replace the route\nNext team test\nDrone panel and labels covered the map (test 4)\nToo much on screen\nThe panel folds to a slim bar; markers show as dots, with names only where there's room\nNext team test\nA fire marked in the hills set the clock 12 mi away in Alameda (test 5)\nA marked fire counted everywhere until someone put it out\nA marked fire counts only within 15 km; farther away, Ready says so and offers \"It's out\"\nBuilt same day; field retest next\n\"Point of no return 6:27 AM\" the next day (test 5)\nA clock time was printed however far off the deadline was\nPast three hours: \"no deadline in the next few hours\"; times count from when the plan was made\nBuilt same day; field retest next\nA spot Jean found was called \"a known place to meet\"; during a fire a station's first reason was earthquakes (test 5)\nReasons came from the biggest hazard of the place, not from why the option was chosen\nWhat is happening leads the reasons; a found spot says why she found it\nAutomated test passes; field retest next\nOffline, \"What could happen here?\" took about 2 min and once described the wrong area (test 5)\nThe question went to the on-device language model, which leaned on earlier chat\nAnswered from the ground reading at your live position, in seconds\nBuilt same day; field retest next\nPlace names piled on top of each other by the lake (test 5)\nEvery option drew its full name\nColored, lettered pins (green good, amber possible, red risky, blue your plan); names only on the top choice and the one you tap\nBuilt same day; field retest next\nAn evacuation route used an unpaved service road (test 5)\nStreet routing allows service roads\nOpen: routes out should stay on paved roads\nOpen\nStill open: Apple's raw vision labels (\"wood natural\") need a plain-word map."
+  },
+  {
+   "id": "evidence-the-black-box",
+   "path": "evidence/project-henson-report.html",
+   "page": "Project Henson: How we field-test Jean — methodology",
+   "heading": "Evidence: the black box",
+   "summary": "Each device keeps a black box: a log of every safety decision Jean makes, such as a help alert, a route and why it was chosen, an Eyes warning, a team alert, or a drone run. The person turns it on, chooses what it keeps, and decides when t…",
+   "text": "Evidence: the black box\nEach device keeps a black box: a log of every safety decision Jean makes, such as a help alert, a route and why it was chosen, an Eyes warning, a team alert, or a drone run. The person turns it on, chooses what it keeps, and decides when to share it.\nIt is built so it can't be quietly edited:\nChained. Each entry carries a SHA-256 hash of the entry before it. Changing or deleting any entry breaks every link after it.\nSigned. An export is signed with an Ed25519 key that lives on the device. The export carries the public key, the newest hash, the entry count and the signing time, so anyone can check the signature.\nChecked on export. The phone walks the whole chain before it signs, and the export says whether the chain is intact.\nPrivate by default. It stays on the device until the owner exports it, and each export is logged in the chain itself.\nTest 4's black box had 52 entries. The export after test 5 holds every entry from 9 to 12 Dec, 141 in all, and its chain is intact and its signature valid. The chart shows what those entries record.\nJean black box export, 12 Dec 2026 (141 entries, verified with verify.py) · counts by day, Pacific time\nJean black box export, 12 Dec 2026 (141 entries, verified with verify.py) · counts by day, Pacific time\nOpen verification. The format and an open-source checker are built: one Python file, no installs, MIT licensed. It recomputes every hash, checks every link and checks the Ed25519 signature. Both real exports from these tests verify as intact and signed, and an edited or deleted entry is caught and named. A redaction tool hides any entry that names a place or person while keeping its hashes, so a public sample still verifies. It's public at\ngithub.com/mYa-Solutions-Inc/jean-blackbox\n, where python3 demo.py runs the tamper test in one command."
+  },
+  {
+   "id": "limits-and-what-s-next",
+   "path": "evidence/project-henson-report.html",
+   "page": "Project Henson: How we field-test Jean — methodology",
+   "heading": "Limits and what's next",
+   "summary": "These tests show that the pieces work end to end without a network. They do not show how well they work, and we won't claim more than the evidence supports.",
+   "text": "Limits and what's next\nThese tests show that the pieces work end to end without a network. They do not show how well they work, and we won't claim more than the evidence supports.\nSmall and builder-run. Two people, four short tests in one area, scored by the team that built the system.\nNo ground truth. Slope, drop-off and object calls were judged by eye against video, not measured.\nShort range only. Radio tests ran under 600 ft with clear sky. Range, relay through a third radio, and battery life over an hour are untested.\nNo real emergency calls. Call 911 and texting your location were opened, not sent.\nFirst aid is fixed text from standard lay guidance. It has not been reviewed by a clinician.\nThe drones are simulated. Chappie shows that the coordination logic runs on a phone alongside real people. No aircraft flew.\nTerrain detail is about 15 m in the test area. Choices about flat ground and routes off the path are only as good as that grid.\nHazard timing is a model. Fire spread, wind and arrival times come from simple models, checked in scenario tests and by eye in the field. No real fire, flood or tsunami was involved, and the odds are only as good as those models.\nHazard zones are as current as the files on the phone. The Bay Area pack holds 4,575 official zones; other areas need their own pack.\nNext tests\nNext team test: score the test-4 and test-5 fixes with two people (locked-phone beacon, close-in arrow, a fire marked far away, colored pins, how long you can stay).\nRange and battery: walk apart until messages stop, add a relay radio, and log battery over an hour.\nOperation Chappie: with Henson complete, the drone and ground-robot work becomes its own application. First comes weather in the simulation (wind, rain, darkness and cold acting on battery, speed and sight), then real aircraft.\nMeasured accuracy: surveyed drop-offs and slopes to score Eyes against.\nOutside eyes: an independent observer at a test. The black-box checker is already public, so anyone can verify our exports.\nWe'll publish each round, including what failed."
+  },
+  {
+   "id": "jean-off-the-grid",
+   "path": "henson/index.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "Jean, off the grid.",
+   "summary": "mYa Solutions Project Henson · mYa Solutions  An AI companion that keeps thinking when the network is gone. Five field tests, 8–12 December 2026, recorded on the phone in Airplane Mode.",
+   "text": "mYa Solutions\nProject Henson · mYa Solutions\nJean, off the grid.\nAn AI companion that keeps thinking when the network is gone. Five field tests, 8–12 December 2026, recorded on the phone in Airplane Mode.\nUse the arrows, your keyboard, or swipe.\nWatch the clips with sound at\nmyasolutions.org/henson"
+  },
+  {
+   "id": "the-problem",
+   "path": "henson/index.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "When the network goes, most apps go quiet.",
+   "summary": "The problem  A trail past the last bar of signal. A wildfire that takes down the towers.",
+   "text": "The problem\nWhen the network goes, most apps go quiet.\nA trail past the last bar of signal. A wildfire that takes down the towers. An earthquake. The moments people most need help are often the moments the phone loses its link."
+  },
+  {
+   "id": "the-name",
+   "path": "henson/index.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "Named for Matthew Henson.",
+   "summary": "The name  Matthew Alexander Henson (1866–1955) was the navigator of Robert Peary’s 1909 expedition to the North Pole. He learned the Inuit language, built the sledges and found the way across ice that no map could show, and for decades his…",
+   "text": "The name\nNamed for Matthew Henson.\nMatthew Alexander Henson (1866–1955) was the navigator of Robert Peary’s 1909 expedition to the North Pole. He learned the Inuit language, built the sledges and found the way across ice that no map could show, and for decades his part went unrecognized.\nJean is built for the same work: finding the way where there is no map and no signal, and getting people home."
+  },
+  {
+   "id": "what-henson-is",
+   "path": "henson/index.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "Jean on a phone, with nothing behind it.",
+   "summary": "What Henson is  Everything runs on the device. Off-the-shelf long-range radios are the only extra hardware.",
+   "text": "What Henson is\nJean on a phone, with nothing behind it.\nEverything runs on the device. Off-the-shelf long-range radios are the only extra hardware.\nMaps and ground\nStreets, trails, places and 3D terrain stored on the phone.\nEyes\nThe camera warns of drop-offs, slopes and things in the way.\nTeam by radio\nPositions, messages and help alerts, sealed with the team’s key.\nReady\nReads the place, finds safe ground and times the way out.\nBlack box\nA signed record of every safety decision, open to check."
+  },
+  {
+   "id": "five-field-tests",
+   "path": "henson/index.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "Each test went one step further.",
+   "summary": "Five field tests in five days  TEST 1 · 8 DEC Alone, offline Unmarked trails, never walked before. Guided back to the start.",
+   "text": "Five field tests in five days\nEach test went one step further.\nTEST 1 · 8 DEC\nAlone, offline\nUnmarked trails, never walked before. Guided back to the start.\nTEST 2\nTwo people\nFirst try at meeting up. It froze; the fixes made test 3 work.\nTEST 3 · 9 DEC\nRadio only\nTeam, messages, pins and help over radio: 7 of 9 passed, none failed.\nTEST 4 · 10 DEC\nA lost phone\nA phone left outside called for help; the searcher was led to it.\nTEST 5 · 12 DEC\nThree dangers\nHills, shoreline, lake: a different plan for each place.\nEvery test: a written plan, Airplane Mode, screen recordings, a scored report and fixes that open the next test."
+  },
+  {
+   "id": "test-1-on-video",
+   "path": "henson/index.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "Lost on a trail, then hurt, with no signal.",
+   "summary": "Test 1 · on video  Left: Jean walks you back the way you came, counting down the feet to the start (sped up 4×). Right: a fall, offline.",
+   "text": "Test 1 · on video\nLost on a trail, then hurt, with no signal.\nLeft: Jean walks you back the way you came, counting down the feet to the start (sped up 4×).\nRight: a fall, offline. First aid one step at a time, then her camera looks around for what could make a splint.\nSound on"
+  },
+  {
+   "id": "19-ft",
+   "path": "henson/index.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "19 ft",
+   "summary": "from a “lost” phone, at night, guided over radio alone. Field test 4 A second phone was left outside, asking for help.",
+   "text": "19 ft\nfrom a “lost” phone, at night, guided over radio alone.\nField test 4\nA second phone was left outside, asking for help. Its alert crossed the radio with no cell signal. Jean led the searcher in and warned him about a drop-off in the dark.\nIt also showed what wasn’t ready: a locked phone stopped asking for help, and the distance froze off the path. Both were fixed the same night."
+  },
+  {
+   "id": "three-places",
+   "path": "henson/index.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "One morning, three places, three different plans.",
+   "summary": "Field test 5 · 12 December  Oakland hills: a fire marked, and the way out Oakland hills Wildfire. Built-up ground away from the fire, with a time to leave.",
+   "text": "Field test 5 · 12 December\nOne morning, three places, three different plans.\nOakland hills: a fire marked, and the way out\nOakland hills\nWildfire. Built-up ground away from the fire, with a time to leave.\nAlameda: the route to high ground\nAlameda shoreline\nTsunami. High ground she found herself, 94 ft up.\nLake Merritt: Jean explains the Hayward Fault and filled land\nLake Merritt\nEarthquake on filled land. Off the fill, to higher ground."
+  },
+  {
+   "id": "oakland-hills",
+   "path": "henson/index.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "Mark the fire. Jean does the rest.",
+   "summary": "Oakland hills · wildfire  One tap marked a fire 0.6 mi away and sent it to the team. Jean ranked the ways out and named a fire station 1.1 mi west as the best choice.",
+   "text": "Oakland hills · wildfire\nMark the fire. Jean does the rest.\nOne tap marked a fire 0.6 mi away and sent it to the team. Jean ranked the ways out and named a fire station 1.1 mi west as the best choice.\nLeave within 8 minutes; the way closes in about 12. Then she guided the route, turn by turn."
+  },
+  {
+   "id": "eyes",
+   "path": "henson/index.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "Walking with Jean watching the ground.",
+   "summary": "Sound on Eyes · Oakland hills  Hold the phone up and the camera becomes her eyes. On an unmarked slope she called out a drop-off 11 ft ahead, the angle of the slope, a shrub in the way, and what was moving beside the path.",
+   "text": "Sound on\nEyes · Oakland hills\nWalking with Jean watching the ground.\nHold the phone up and the camera becomes her eyes. On an unmarked slope she called out a drop-off 11 ft ahead, the angle of the slope, a shrub in the way, and what was moving beside the path.\nTap Sound on to hear her."
+  },
+  {
+   "id": "alameda",
+   "path": "henson/index.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "Not the nearest shelter: higher ground.",
+   "summary": "Alameda shoreline · tsunami  By the old Naval Air Station, Jean named tsunami, earthquake and flooding as the risks. She read the ground for miles around and found a spot 94 ft above sea level, 11 minutes away by road.",
+   "text": "Alameda shoreline · tsunami\nNot the nearest shelter: higher ground.\nBy the old Naval Air Station, Jean named tsunami, earthquake and flooding as the risks. She read the ground for miles around and found a spot 94 ft above sea level, 11 minutes away by road.\nAt the seawall, her camera called out the water, a moving fence and the rocks below.\nSound on"
+  },
+  {
+   "id": "lake-merritt",
+   "path": "henson/index.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "She knows what the land is made of.",
+   "summary": "Lake Merritt · earthquake  Asked what could happen here, Jean named the Hayward Fault and the old bay fill around the lake, which can liquefy in strong shaking. Her plan led off the filled land to high ground, 161 ft up and 1.2 mi away.",
+   "text": "Lake Merritt · earthquake\nShe knows what the land is made of.\nAsked what could happen here, Jean named the Hayward Fault and the old bay fill around the lake, which can liquefy in strong shaking.\nHer plan led off the filled land to high ground, 161 ft up and 1.2 mi away."
+  },
+  {
+   "id": "how-jean-decides",
+   "path": "henson/index.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "Like an emergency planner, from the ground up.",
+   "summary": "How Jean decides  1 Read the place Height, slope, shore, official hazard zones. 2 Name the dangers Ten hazards, weighed for this spot and month.",
+   "text": "How Jean decides\nLike an emergency planner, from the ground up.\n1\nRead the place\nHeight, slope, shore, official hazard zones.\n2\nName the dangers\nTen hazards, weighed for this spot and month.\n3\nFind safe ground\nAbout 144 spots read, the best kept per hazard.\n4\nRoute and judge\nBy road, pros and cons in plain words.\n5\nTime the way out\nWhen to leave, and the point of no return.\n6\nKeep watching\nA change of plan in one tap.\n7\nLearn\nEvery drill sharpens the next plan.\nYou decide. Jean explains, ranks and times; nothing moves until someone taps Go."
+  },
+  {
+   "id": "live-data",
+   "path": "henson/index.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "The deadline can move by hours once the real wind or fire is known.",
+   "summary": "Why live data matters  135 → 39 min Time until the way out closes when the wind is forecast to turn toward you. 190 → 18 min The same, once the fire has been seen moving your way.",
+   "text": "Why live data matters\nThe deadline can move by hours once the real wind or fire is known.\n135 → 39 min\nTime until the way out closes when the wind is forecast to turn toward you.\n190 → 18 min\nThe same, once the fire has been seen moving your way.\nScenario tests in Jean’s code, 200 runs each; not field measurements."
+  },
+  {
+   "id": "the-honest-record",
+   "path": "henson/index.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "problems found in five tests.",
+   "summary": "The honest record 28  Each one is written up as what we saw, why it happened and the fix. Most were fixed the same day.",
+   "text": "The honest record\n28\nproblems found in five tests.\nEach one is written up as what we saw, why it happened and the fix. Most were fixed the same day. In test 5, a fire marked 12 miles away was still setting a deadline in Alameda: now a marked fire counts only near you.\nTwo screens from test 5: a deadline set by a far-away fire, and a found spot mislabelled as a known meeting place"
+  },
+  {
+   "id": "trust-you-can-check",
+   "path": "henson/index.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "Every safety decision goes in a black box anyone can verify.",
+   "summary": "Trust you can check  141 entries from four days of testing. Chain intact, signature valid.",
+   "text": "Trust you can check\nEvery safety decision goes in a black box anyone can verify.\n141\nentries from four days of testing. Chain intact, signature valid.\nEach entry is chained to the one before it, and each export is signed with a key that never leaves the phone. Change or delete one entry and every link after it breaks.\nThe checker is open source: github.com/mYa-Solutions-Inc/jean-blackbox\nVerify the black box"
+  },
+  {
+   "id": "limits",
+   "path": "henson/index.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "Early tests, run by the builders.",
+   "summary": "What this does not show yet  Small One or two people, five short tests, scored by the team that built it, against video. Models, not events Fire, wind and arrival times come from simple models.",
+   "text": "What this does not show yet\nEarly tests, run by the builders.\nSmall\nOne or two people, five short tests, scored by the team that built it, against video.\nModels, not events\nFire, wind and arrival times come from simple models. No real fire, flood or tsunami was involved.\nShort range\nRadio tests ran under 600 ft. Range, relays and battery life over an hour are still to test.\nWe publish each round, including what failed."
+  },
+  {
+   "id": "what-comes-next",
+   "path": "henson/index.html",
+   "page": "Project Henson — Jean, off the grid",
+   "heading": "Henson is complete. Next: Operation Chappie.",
+   "summary": "What comes next  The same on-device Jean coordinates search drones and ground robots, sharing what each has searched. It runs today as a live simulation beside real people; next come weather in the simulation, then real aircraft.",
+   "text": "What comes next\nHenson is complete. Next: Operation Chappie.\nThe same on-device Jean coordinates search drones and ground robots, sharing what each has searched. It runs today as a live simulation beside real people; next come weather in the simulation, then real aircraft.\nYou’re talking with the website version of Jean. She answers only from what we’ve published about Project Henson and mYa Solutions, so she won’t know everything. To try the real thing, request a working demo.\nRequest a working demo\nRead the methodology\nDownload this as a PDF\nTalk to us\nThe full story\nmYa Solutions · Oakland, California · myasolutions.org"
   }
  ]
 }

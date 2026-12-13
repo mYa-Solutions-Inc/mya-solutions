@@ -11,6 +11,8 @@
     Merritt. Side to side on a computer (arrows, keys, swipe); top to bottom on
     a phone. Clips play muted when their slide is on screen; tap for sound.
     Links the methodology report (PDF) and the open black-box checker.
+    Jean (the website guide, answering only from the site's pages) is on every
+    slide via Ask Jean, and on the last slide with a Request a demo button.
   AUTHOR: Ayinde Rudolph, Ed.D. | mYa Solutions | arudolph@myasolutions.org
 -->
 <html lang="en">
@@ -130,6 +132,89 @@
     .fig { max-height: 46vh; }
     .logo { width: 48px; height: 48px; }
   }
+  /* Jean (the website guide): styles copied from assets/css/base.css */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  min-height: 3rem; padding: 0 1.5rem; border: 1px solid transparent; border-radius: 999px;
+  font: 500 1.0625rem/1.2 var(--sans); text-decoration: none; cursor: pointer; text-align: center;
+  transition: background 0.2s, filter 0.2s, border-color 0.2s, color 0.2s;
+}
+.btn--primary { background: var(--sea); color: var(--sea-ink); font-weight: 600; }
+.btn--primary:hover { filter: brightness(1.06); color: var(--sea-ink); }
+.btn--line { border-color: var(--line); color: var(--ink); background: transparent; }
+.btn--line:hover { background: var(--frame); color: var(--ink); border-color: color-mix(in oklch, var(--ink) 30%, transparent); }
+.btn--on-dark { border-color: oklch(97% 0.01 90 / 0.4); color: var(--on-window); background: transparent; }
+.btn--on-dark:hover { background: oklch(97% 0.01 90 / 0.1); color: var(--on-window); }
+.btn--block { width: 100%; }
+.btn[aria-disabled="true"] { opacity: 0.5; cursor: default; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.jean-bar { display: flex; gap: 0.5rem; align-items: center; max-width: 42rem; padding: 0.375rem 0.375rem 0.375rem 1.375rem; border-radius: 999px; }
+.jean-bar input { flex: 1; min-width: 0; min-height: 3.25rem; border: 0; background: transparent; font: inherit; font-size: 1.125rem; color: inherit; outline-offset: 6px; }
+.jean-bar button[type="submit"] { min-height: 3.25rem; padding: 0 1.75rem; border-radius: 999px; border: 0; background: var(--sea); color: var(--sea-ink); font: inherit; font-weight: 600; font-size: 1.0625rem; cursor: pointer; }
+.jean-bar button[type="submit"]:hover { filter: brightness(1.06); }
+.jean-bar button[disabled] { opacity: 0.6; cursor: progress; }
+/* on glass, inside a window */
+.jean-bar--glass { background: oklch(98% 0.008 85 / 0.14); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); box-shadow: inset 0 0 0 1px oklch(98% 0.008 85 / 0.3); color: var(--on-window); }
+.jean-bar--glass input::placeholder { color: oklch(98% 0.008 85 / 0.72); }
+/* on the page */
+.jean-bar--page { background: var(--frame); box-shadow: 0 0 0 1px var(--line), 0 20px 40px -28px var(--shadow); color: var(--ink); }
+.jean-bar--page input::placeholder { color: var(--ink-soft); }
+.jean-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.875rem; }
+.jean-chip { min-height: 2.75rem; padding: 0 1rem; border-radius: 999px; font: inherit; font-size: 0.9375rem; cursor: pointer; border: 1px solid var(--line); background: transparent; color: var(--ink); }
+.jean-chip:hover { background: var(--bg-2); }
+.window .jean-chip { border-color: oklch(98% 0.008 85 / 0.35); background: oklch(14% 0.03 240 / 0.25); color: var(--on-window); }
+.window .jean-chip:hover { background: oklch(98% 0.008 85 / 0.14); }
+
+.jean-answer { margin: 1.5rem auto 0; max-width: 46rem; padding: 1.5rem 1.75rem; border-radius: 1.25rem; background: var(--frame); box-shadow: 0 0 0 1px var(--line), 0 24px 48px -28px var(--shadow); color: var(--ink); text-align: left; }
+.jean-answer .jean-asked { margin: 0; font-size: 0.9375rem; color: var(--ink-soft); }
+.jean-answer .jean-text { margin: 0.5rem 0 0; font-family: var(--serif); font-size: 1.375rem; line-height: 1.45; white-space: pre-line; }
+.jean-answer .jean-text.is-thinking { color: var(--ink-soft); font-style: italic; }
+.jean-answer .jean-sources { margin: 0.875rem 0 0; font-size: 0.9375rem; color: var(--ink-soft); }
+.jean-answer .jean-sources a { margin-right: 0.75rem; }
+.jean-answer .actions { margin-top: 1rem; gap: 0.5rem; }
+.jean-answer .jean-note { margin: 1rem 0 0; font-size: 0.875rem; color: var(--ink-soft); }
+.jean-answer .jean-offline { display: inline-block; margin-bottom: 0.25rem; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; color: var(--accent); }
+
+.jean-launch {
+  position: fixed; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); z-index: 60;
+  display: inline-flex; align-items: center; gap: 0.5rem; min-height: 3.25rem; padding: 0 1.25rem 0 1rem; border-radius: 999px; border: 0;
+  background: var(--ink); color: var(--bg); font: 600 1rem/1 var(--sans); cursor: pointer; box-shadow: 0 20px 40px -16px oklch(20% 0.04 240 / 0.55);
+  transition: transform 0.3s cubic-bezier(.2,.7,.1,1), opacity 0.3s;
+}
+.jean-launch .dot { width: 0.625rem; height: 0.625rem; border-radius: 50%; background: var(--sea); box-shadow: 0 0 0 4px oklch(80% 0.12 192 / 0.25); }
+.jean-launch[hidden] { display: none; }
+.jean-launch.is-tucked { transform: translateY(150%); opacity: 0; pointer-events: none; }
+.jean-panel {
+  position: fixed; z-index: 90; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom));
+  width: min(26rem, calc(100vw - 2rem)); max-height: min(40rem, calc(100vh - 2rem)); display: flex; flex-direction: column;
+  background: var(--bg); border-radius: 1.5rem; box-shadow: 0 0 0 1px var(--line), 0 40px 80px -30px var(--shadow);
+  overflow: hidden;
+}
+.jean-panel[hidden] { display: none; }
+.jean-panel-head { display: flex; align-items: center; justify-content: space-between; padding: 1rem 1rem 0.75rem 1.25rem; border-bottom: 1px solid var(--line); }
+.jean-panel-head h2 { font-size: 1.375rem; }
+.jean-panel-head p { margin: 0; font-size: 0.8125rem; color: var(--ink-soft); }
+.jean-panel-close { width: 2.75rem; height: 2.75rem; border: 0; background: none; color: var(--ink); font-size: 1.5rem; cursor: pointer; border-radius: 50%; }
+.jean-panel-close:hover { background: var(--bg-2); }
+.jean-log { flex: 1; overflow-y: auto; padding: 1rem 1.25rem; }
+.jean-log .jean-answer { margin: 0 0 1rem; padding: 1rem 1.125rem; box-shadow: 0 0 0 1px var(--line); }
+.jean-log .jean-answer .jean-text { font-size: 1.125rem; }
+.jean-log .jean-empty { color: var(--ink-soft); font-size: 1rem; }
+.jean-panel form { margin: 0 1rem 1rem; }
+.jean-panel .jean-chips { margin: 0 1.25rem 0.75rem; }
+@media (max-width: 720px) {
+  .jean-panel { right: 0; left: 0; bottom: 0; width: 100%; max-height: 85vh; border-radius: 1.5rem 1.5rem 0 0; }
+}
+
+/* Jean's highlight: the answer lights up, the rest steps back */
+  .jean-launch { bottom: max(5rem, env(safe-area-inset-bottom)); }
+  .ask { margin-top: 2rem; max-width: 42rem; }
+  .ask .jean-bar { background: oklch(98% 0.008 85 / .14); }
+  .ask .jean-chip { color: var(--on); border-color: oklch(98% 0.008 85 / .35); background: transparent; }
+  .jean-version { font-size: .85rem; opacity: .8; margin-top: .9rem; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .btns .btn { border: 1.5px solid currentColor; padding: .85rem 1.3rem; }
+  .btns .btn.primary { border-color: var(--sea); background: var(--sea); color: var(--deep); }
 </style>
 </head>
 <body>
@@ -138,12 +223,12 @@
   <a class="pill" href="../evidence/project-henson.html">mYa · <span class="long">Project </span>Henson</a>
   <span class="sp"></span>
   <a class="pill" href="../evidence/reports/project-henson-phone.pdf" download>Download PDF</a>
-  <a class="pill meth" href="../evidence/reports/project-henson-field-tests-2026-12.pdf" target="_blank" rel="noopener">Methodology (PDF)</a>
+  <a class="pill meth" href="../evidence/project-henson-report.html">Methodology</a>
 </div>
 
 <main class="deck" id="deck">
 
-  <section class="slide dark" data-title="Jean, off the grid">
+  <section id="jean-off-the-grid" class="slide dark" data-title="Jean, off the grid">
     <div class="in split">
       <div>
         <img class="logo" src="../assets/logo.jpg" alt="mYa Solutions">
@@ -157,7 +242,7 @@
     </div>
   </section>
 
-  <section class="slide sea" data-title="The problem">
+  <section id="the-problem" class="slide sea" data-title="The problem">
     <div class="in">
       <p class="eyebrow">The problem</p>
       <h1 style="max-width:16ch">When the network goes, most apps go quiet.</h1>
@@ -165,7 +250,7 @@
     </div>
   </section>
 
-  <section class="slide" data-title="The name">
+  <section id="the-name" class="slide" data-title="The name">
     <div class="in" style="max-width:50rem;text-align:center">
       <p class="eyebrow">The name</p>
       <h2>Named for <span class="em">Matthew Henson.</span></h2>
@@ -174,7 +259,7 @@
     </div>
   </section>
 
-  <section class="slide sand2" data-title="What Henson is">
+  <section id="what-henson-is" class="slide sand2" data-title="What Henson is">
     <div class="in">
       <p class="eyebrow">What Henson is</p>
       <h2>Jean on a phone, <span class="em">with nothing behind it.</span></h2>
@@ -189,7 +274,7 @@
     </div>
   </section>
 
-  <section class="slide" data-title="Five field tests">
+  <section id="five-field-tests" class="slide" data-title="Five field tests">
     <div class="in">
       <p class="eyebrow">Five field tests in five days</p>
       <h2>Each test went <span class="em">one step further.</span></h2>
@@ -204,7 +289,7 @@
     </div>
   </section>
 
-  <section class="slide sand2" data-title="Test 1 on video">
+  <section id="test-1-on-video" class="slide sand2" data-title="Test 1 on video">
     <div class="in split">
       <div>
         <p class="eyebrow">Test 1 · on video</p>
@@ -219,7 +304,7 @@
     </div>
   </section>
 
-  <section class="slide dark" data-title="19 ft">
+  <section id="19-ft" class="slide dark" data-title="19 ft">
     <div class="in split" style="grid-template-columns:auto 1fr">
       <div><p class="big">19 ft</p><p class="lede" style="max-width:20rem">from a “lost” phone, at night, guided over radio alone.</p></div>
       <div>
@@ -230,7 +315,7 @@
     </div>
   </section>
 
-  <section class="slide" data-title="Three places">
+  <section id="three-places" class="slide" data-title="Three places">
     <div class="in">
       <p class="eyebrow">Field test 5 · 12 December</p>
       <h2>One morning, three places, <span class="em">three different plans.</span></h2>
@@ -242,7 +327,7 @@
     </div>
   </section>
 
-  <section class="slide sand2" data-title="Oakland hills">
+  <section id="oakland-hills" class="slide sand2" data-title="Oakland hills">
     <div class="in split rev">
       <div class="phones"><div class="phone"><video src="../media/henson/fire_route.mp4" poster="../media/henson/fire_route.jpg" muted loop playsinline preload="metadata" aria-label="Marking a fire, the alert to the team, and the route to the fire station"></video></div></div>
       <div>
@@ -254,7 +339,7 @@
     </div>
   </section>
 
-  <section class="slide dark" data-title="Eyes">
+  <section id="eyes" class="slide dark" data-title="Eyes">
     <div class="in split rev">
       <div class="phones"><div class="phone"><video src="../media/henson/eyes_hills.mp4" poster="../media/henson/eyes_hills.jpg" muted loop playsinline preload="metadata" aria-label="Walking the hills with Eyes on: a drop-off, the slope, a shrub in the way"></video><button class="sound" type="button">Sound on</button></div></div>
       <div>
@@ -266,7 +351,7 @@
     </div>
   </section>
 
-  <section class="slide" data-title="Alameda">
+  <section id="alameda" class="slide" data-title="Alameda">
     <div class="in split">
       <div>
         <p class="eyebrow">Alameda shoreline · tsunami</p>
@@ -281,7 +366,7 @@
     </div>
   </section>
 
-  <section class="slide sand2" data-title="Lake Merritt">
+  <section id="lake-merritt" class="slide sand2" data-title="Lake Merritt">
     <div class="in split rev">
       <div class="phones"><div class="phone"><video src="../media/henson/merritt.mp4" poster="../media/henson/merritt.jpg" muted loop playsinline preload="metadata" aria-label="Jean explains Lake Merritt's risks and plans the way off the filled land"></video></div></div>
       <div>
@@ -293,7 +378,7 @@
     </div>
   </section>
 
-  <section class="slide" data-title="How Jean decides">
+  <section id="how-jean-decides" class="slide" data-title="How Jean decides">
     <div class="in">
       <p class="eyebrow">How Jean decides</p>
       <h2>Like an emergency planner, <span class="em">from the ground up.</span></h2>
@@ -310,7 +395,7 @@
     </div>
   </section>
 
-  <section class="slide dark" data-title="Live data">
+  <section id="live-data" class="slide dark" data-title="Live data">
     <div class="in">
       <p class="eyebrow">Why live data matters</p>
       <h2>The deadline can move by hours <span class="em">once the real wind or fire is known.</span></h2>
@@ -322,7 +407,7 @@
     </div>
   </section>
 
-  <section class="slide sand2" data-title="The honest record">
+  <section id="the-honest-record" class="slide sand2" data-title="The honest record">
     <div class="in split">
       <div>
         <p class="eyebrow">The honest record</p>
@@ -334,7 +419,7 @@
     </div>
   </section>
 
-  <section class="slide dark" data-title="Trust you can check">
+  <section id="trust-you-can-check" class="slide dark" data-title="Trust you can check">
     <div class="in">
       <p class="eyebrow">Trust you can check</p>
       <h2>Every safety decision goes in <span class="em">a black box anyone can verify.</span></h2>
@@ -349,7 +434,7 @@
     </div>
   </section>
 
-  <section class="slide" data-title="Limits">
+  <section id="limits" class="slide" data-title="Limits">
     <div class="in">
       <p class="eyebrow">What this does not show yet</p>
       <h2>Early tests, <span class="em">run by the builders.</span></h2>
@@ -362,13 +447,18 @@
     </div>
   </section>
 
-  <section class="slide sea" data-title="What comes next">
+  <section id="what-comes-next" class="slide sea" data-title="What comes next">
     <div class="in">
       <p class="eyebrow">What comes next</p>
       <h1 style="max-width:18ch">Henson is complete. <span class="em">Next: Operation Chappie.</span></h1>
       <p class="lede" style="max-width:46rem">The same on-device Jean coordinates search drones and ground robots, sharing what each has searched. It runs today as a live simulation beside real people; next come weather in the simulation, then real aircraft.</p>
+      <div class="ask">
+        <div class="jean-mount" data-jean-ask data-jean-style="glass" data-jean-suggest="Does it really work with no signal?|What failed in the tests?|How do I get a working demo?"></div>
+        <p class="jean-version">You’re talking with the website version of Jean. She answers only from what we’ve published about Project Henson and mYa Solutions, so she won’t know everything. To try the real thing, request a working demo.</p>
+      </div>
       <div class="btns">
-        <a class="btn primary" href="../evidence/reports/project-henson-field-tests-2026-12.pdf" target="_blank" rel="noopener">Read the methodology</a>
+        <a class="btn primary" href="mailto:ir@myasolutions.org?subject=Project%20Henson%20%E2%80%94%20request%20a%20working%20demo&amp;body=Hi%2C%0A%0AI%27d%20like%20a%20working%20demo%20of%20Project%20Henson.%0A%0AName%3A%20%0AOrganization%3A%20%0AWhat%20I%27d%20use%20it%20for%3A%20%0ABest%20way%20to%20reach%20me%3A%20%0A">Request a working demo</a>
+        <a class="btn" href="../evidence/project-henson-report.html">Read the methodology</a>
         <a class="btn" href="../evidence/reports/project-henson-phone.pdf" download>Download this as a PDF</a>
         <a class="btn" href="mailto:contactus@myasolutions.org?subject=Project%20Henson">Talk to us</a>
         <a class="btn" href="../evidence/project-henson.html">The full story</a>
@@ -444,5 +534,7 @@
   if (start > 1 && start <= slides.length) setTimeout(function () { slides[start - 1].scrollIntoView({ block: "start", inline: "start" }); }, 50);
 })();
 </script>
+<script src="../assets/js/jean-config.js"></script>
+<script src="../assets/js/jean.js" defer></script>
 </body>
 </html>
