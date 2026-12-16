@@ -1,7 +1,7 @@
 {
  "version": 1,
  "site": "https://myasolutions.org",
- "generated": "2026-12-16T18:29:23Z",
+ "generated": "2026-12-16T18:36:29Z",
  "pages": [
   {
    "path": "index.html",
@@ -1791,8 +1791,8 @@
    "path": "jeanos/index.html",
    "page": "JeanOS — Pre-seed",
    "heading": "One Rust engine for any body.",
-   "summary": "Solution  About 591,000 lines of Rust: perception, planning and LoRa team coordination, fully on the device. More detail JeanOS is one engine for any body: about 591,000 lines of Rust (about 461,000 of them code), with 8,906 tests passing.",
-   "text": "Solution\nOne Rust engine for any body.\nAbout 591,000 lines of Rust: perception, planning and LoRa team coordination, fully on the device.\nMore detail\nJeanOS is one engine for any body: about 591,000 lines of Rust (about 461,000 of them code), with 8,906 tests passing. It runs perception, planning and team coordination entirely on the device. No cloud is required.\nDevices running Jean share what matters with each other over LoRa radio. JeanOS sends the decision, not the data: messages are small (at most 228 bytes), sealed with AES-256-GCM under a shared team key, so radios that relay them can't read them.\nJean has run on a Universal Robots UR12e arm, on an iPhone, and on a simulated underwater vehicle (ROV). Drone support runs in simulation today."
+   "summary": "Solution  About 830,000 lines of Rust: perception, planning and LoRa team coordination, fully on the device. More detail JeanOS is one engine for any body: about 830,000 lines of Rust (about 617,000 of them code) across 1,837 files, checke…",
+   "text": "Solution\nOne Rust engine for any body.\nAbout 830,000 lines of Rust: perception, planning and LoRa team coordination, fully on the device.\nMore detail\nJeanOS is one engine for any body: about 830,000 lines of Rust (about 617,000 of them code) across 1,837 files, checked by more than 12,700 automated tests. It runs perception, planning and team coordination entirely on the device. No cloud is required.\nDevices running Jean share what matters with each other over LoRa radio. JeanOS sends the decision, not the data: messages are small (at most 228 bytes), sealed with AES-256-GCM under a shared team key, so radios that relay them can't read them.\nJean has run on a Universal Robots UR12e arm, on an iPhone, and on a simulated underwater vehicle (ROV). Drone support runs in simulation today."
   },
   {
    "id": "proof-robots",
