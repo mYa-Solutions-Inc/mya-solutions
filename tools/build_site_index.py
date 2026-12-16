@@ -40,6 +40,8 @@ PAGES = [
     "investor.html", "login.html",
     # Project Henson (unlisted pages, but Jean may answer from them)
     "evidence/project-henson.html", "evidence/project-henson-report.html", "henson/index.html",
+    # JeanOS investor slide show (unlisted, but Jean may answer from it)
+    "jeanos/index.html",
 ]
 
 SKIP_TAGS = {"script", "style", "noscript", "svg", "template"}
