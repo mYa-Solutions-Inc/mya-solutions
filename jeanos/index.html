@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<!--
+  FILE: jeanos/index.html
+  ROOT: myasolutions.org/jeanos/
+  DESCRIPTION: The JeanOS pre-seed deck as a slide show on the web, at its own
+    short address myasolutions.org/jeanos/ (unlisted: noindex, not in the
+    sitemap or the nav; reached by link or QR code). Same build as the Project
+    Henson slide show (henson/index.html): side to side on a computer (arrows,
+    keys, swipe), top to bottom on a phone, clips play muted when their slide
+    is on screen, tap for sound. The four proof clips (ROV simulation, UR12e
+    arm, wildfire run, walking with Eyes) play in place.
+    Every slide has a "More detail" drawer holding the talk track. Jean (the
+    website guide) answers only from the site's pages, so these drawers are
+    what she can talk about. Ask Jean is on every slide (the launcher) and on
+    the last slide, with a Request a meeting button.
+    Listed in tools/build_site_index.py so Jean's site index includes it.
+  AUTHOR: Ayinde Rudolph, Ed.D. | mYa Solutions | arudolph@myasolutions.org
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JeanOS — Pre-seed | mYa Solutions</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="JeanOS: an offline AI operating system for robots, drones and the devices teams already carry. Pre-seed deck with the proof clips.">
+<link rel="canonical" href="https://myasolutions.org/jeanos/">
+<meta property="og:title" content="JeanOS — Pre-seed">
+<meta property="og:description" content="Offline AI for robots, drones and the devices teams already carry. Physical proof, zero cloud.">
+<meta property="og:image" content="https://myasolutions.org/media/jeanos/arm.jpg">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<style>
+  :root { --night: oklch(20% 0.04 240); --night-b: oklch(27% 0.06 225); --sand: oklch(98.8% 0.007 85); --sand-2: oklch(95.5% 0.018 85);
+          --deep: oklch(24% 0.035 240); --soft: oklch(40% 0.04 235); --reef: oklch(46% 0.09 215); --sea: oklch(80% 0.12 192);
+          --on: oklch(98% 0.008 85); --on-soft: oklch(88% 0.025 200); --coral: oklch(68% 0.13 35); }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--night); color: var(--deep); font-family: var(--sans, "Hanken Grotesk", system-ui, sans-serif); }
+  body { overflow: hidden; }
+  .deck { display: flex; height: 100svh; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; }
+  .deck::-webkit-scrollbar { display: none; }
+  .slide { flex: 0 0 100vw; height: 100svh; scroll-snap-align: start; display: flex; align-items: center; padding: 5.5rem clamp(1.25rem, 5vw, 5rem) 5.5rem; background: var(--sand); position: relative; overflow: hidden; }
+  .slide.dark { background: radial-gradient(ellipse 60% 70% at 50% 115%, oklch(80% 0.12 192 / .28), transparent 70%), linear-gradient(to bottom, var(--night), var(--night-b)); color: var(--on); }
+  .slide.sand2 { background: var(--sand-2); }
+  .slide.coral { background: linear-gradient(135deg, oklch(70% 0.13 38), oklch(62% 0.14 30)); color: var(--on); }
+  .slide.sea { background: linear-gradient(135deg, oklch(42% 0.08 205), oklch(32% 0.07 220)); color: var(--on); }
+  .in { width: 100%; max-width: 78rem; margin: 0 auto; }
+  .eyebrow { font-size: .8rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--reef); margin: 0 0 1rem; }
+  .dark .eyebrow, .sea .eyebrow, .coral .eyebrow { color: var(--sea); }
+  .coral .eyebrow { color: oklch(96% 0.03 60); }
+  h1, h2 { font-family: var(--serif, "Newsreader", Georgia, serif); font-weight: 400; line-height: 1.04; margin: 0 0 1.1rem; letter-spacing: -.01em; }
+  h1 { font-size: clamp(2.8rem, 7vw, 6.2rem); }
+  h2 { font-size: clamp(2rem, 4.2vw, 3.6rem); }
+  .em { font-style: italic; color: var(--reef); }
+  .dark .em, .sea .em { color: var(--sea); }
+  h3 { font-size: 1.15rem; font-weight: 600; margin: 0 0 .4rem; }
+  p { font-size: clamp(1rem, 1.35vw, 1.2rem); line-height: 1.55; margin: 0 0 1rem; color: var(--soft); }
+  .dark p, .sea p, .coral p { color: var(--on-soft); }
+  .coral p { color: oklch(97% 0.02 60); }
+  .lede { font-size: clamp(1.15rem, 1.8vw, 1.55rem); line-height: 1.45; }
+  .split { display: grid; grid-template-columns: 1fr auto; gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+  .clips { display: flex; gap: clamp(.8rem, 2vw, 1.6rem); justify-content: center; align-items: flex-start; flex-wrap: nowrap; margin-top: 1.4rem; }
+  .clip { margin: 0; flex: none; }
+  .frame { position: relative; overflow: hidden; background: #0f2a3a; box-shadow: 0 18px 44px oklch(10% 0.04 240 / .35); }
+  .frame.phone { height: min(58svh, 36rem); aspect-ratio: 608 / 1080; border-radius: 1.6rem; }
+  .frame.screen { width: min(40vw, 38rem); aspect-ratio: 16 / 9; border-radius: 1rem; }
+  .frame video { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .clip figcaption { margin-top: .8rem; font-size: .98rem; line-height: 1.4; color: var(--soft); max-width: 38rem; }
+  .dark .clip figcaption { color: var(--on-soft); }
+  .clip figcaption b { color: var(--deep); }
+  .dark .clip figcaption b { color: var(--on); }
+  .sound { position: absolute; left: 50%; bottom: .9rem; transform: translateX(-50%); border: 0; border-radius: 99px; padding: .5rem .9rem; font: 600 .85rem/1 var(--sans, sans-serif); background: oklch(98% 0.008 85 / .92); color: var(--deep); cursor: pointer; box-shadow: 0 4px 14px rgb(0 0 0 / .25); white-space: nowrap; }
+  .cards { display: grid; gap: 1rem; grid-template-columns: repeat(var(--n, 3), 1fr); margin-top: 1.5rem; }
+  .card { background: var(--sand-2); border-radius: 1.1rem; padding: 1.3rem; }
+  .sand2 .card { background: var(--sand); }
+  .dark .card { background: oklch(30% 0.05 230); }
+  .card p { font-size: .98rem; margin: 0; }
+  .big { font-family: var(--serif, Georgia, serif); font-size: clamp(3rem, 7vw, 6rem); line-height: 1; color: var(--reef); margin: 0 0 .5rem; }
+  .dark .big { color: var(--sea); }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 2rem; }
+  .stat p { margin: 0; }
+  .when { font-size: .75rem !important; font-weight: 700; letter-spacing: .1em; color: var(--reef) !important; margin: 0 0 .5rem !important; }
+  .dark .when { color: var(--sea) !important; }
+  /* market circles */
+  .rings { position: relative; width: min(34rem, 80vw); aspect-ratio: 1; margin: 0 auto; }
+  .ring { position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; text-align: center; }
+  .ring b { font-family: var(--serif, Georgia, serif); font-weight: 400; display: block; line-height: 1; }
+  .ring span { font-size: .85rem; line-height: 1.3; max-width: 14rem; }
+  .ring.t { width: 100%; height: 100%; background: oklch(93% 0.03 200); padding-top: 9%; }
+  .ring.t b { font-size: clamp(2rem, 4vw, 3.2rem); color: var(--reef); }
+  .ring.s { width: 58%; height: 58%; background: oklch(78% 0.08 205); padding-top: 10%; }
+  .ring.s b { font-size: clamp(1.6rem, 3vw, 2.4rem); color: var(--deep); }
+  .ring.o { width: 26%; height: 26%; background: var(--deep); color: var(--on); justify-content: center; }
+  .ring.o b { font-size: clamp(1.2rem, 2.2vw, 1.8rem); color: var(--sea); }
+  .ring.o span { font-size: .7rem; color: var(--on-soft); }
+  /* 2x2 */
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: .6rem; height: min(52svh, 30rem); margin-top: 1rem; }
+  .q { border-radius: 1rem; background: var(--sand-2); padding: 1.2rem; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 1.05rem; color: var(--soft); }
+  .q.us { background: var(--deep); color: var(--on); font-weight: 700; font-size: 1.4rem; }
+  .axes { display: flex; justify-content: space-between; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--reef); margin-top: .6rem; }
+  /* plan */
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; margin-top: 1.6rem; }
+  .step { border-top: 4px solid var(--sea); padding-top: .9rem; }
+  .step b { display: block; color: var(--sea); margin-bottom: .4rem; }
+  .step p { font-size: 1rem; }
+  /* financial bars */
+  .bars { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.2rem; align-items: end; height: min(40svh, 22rem); margin-top: 1.5rem; }
+  .yr { display: flex; flex-direction: column; justify-content: flex-end; height: 100%; text-align: center; }
+  .yr .col { display: flex; gap: .3rem; align-items: flex-end; justify-content: center; height: 100%; }
+  .yr .r { width: 42%; background: var(--reef); border-radius: .4rem .4rem 0 0; }
+  .yr .e { width: 42%; background: var(--sea); border-radius: .4rem .4rem 0 0; }
+  .yr .e.neg { background: var(--coral); }
+  .yr small { display: block; margin-top: .5rem; font-weight: 600; color: var(--deep); }
+  .yr em { display: block; font-style: normal; font-size: .82rem; color: var(--soft); }
+  .key { display: flex; gap: 1.4rem; font-size: .9rem; color: var(--soft); margin-top: 1rem; }
+  .key i { display: inline-block; width: .8rem; height: .8rem; border-radius: .2rem; margin-right: .4rem; vertical-align: -1px; }
+  .team { display: grid; grid-template-columns: 1.3fr 1fr; gap: 2rem; margin-top: 1.5rem; }
+  .btns { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.6rem; }
+  .logo { width: 64px; height: 64px; border-radius: 14px; margin-bottom: 1.2rem; box-shadow: 0 8px 24px rgb(0 0 0 / .3); }
+  .fine { font-size: .85rem; opacity: .75; }
+  /* the talk track: what Jean can answer from */
+  details.more { margin-top: 1.4rem; max-width: 50rem; }
+  details.more summary { cursor: pointer; font-size: .9rem; font-weight: 600; color: var(--reef); list-style: none; display: inline-flex; align-items: center; gap: .4rem; }
+  details.more summary::-webkit-details-marker { display: none; }
+  details.more summary::before { content: "+"; font-size: 1.1rem; line-height: 1; }
+  details.more[open] summary::before { content: "−"; }
+  .dark details.more summary, .sea details.more summary { color: var(--sea); }
+  .coral details.more summary { color: var(--on); }
+  details.more .body { margin-top: .7rem; padding: 1rem 1.2rem; border-radius: 1rem; background: oklch(98% 0.008 85 / .7); max-height: 34svh; overflow-y: auto; }
+  .dark details.more .body, .sea details.more .body, .coral details.more .body { background: oklch(20% 0.04 240 / .55); }
+  details.more .body p { font-size: 1rem; margin: 0 0 .6rem; }
+  details.more .body p:last-child { margin: 0; }
+  /* chrome */
+  .bar { position: fixed; inset: 0 0 auto 0; display: flex; align-items: center; gap: 1rem; padding: .9rem clamp(1rem, 3vw, 2rem); z-index: 5; color: var(--on); pointer-events: none; }
+  .bar > * { pointer-events: auto; }
+  .bar a { color: inherit; text-decoration: none; font-weight: 600; font-size: .9rem; }
+  .pill { background: oklch(20% 0.04 240 / .72); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-radius: 99px; padding: .5rem .9rem; }
+  .bar .sp { flex: 1; }
+  .nav { position: fixed; left: 50%; bottom: 1.1rem; transform: translateX(-50%); display: flex; align-items: center; gap: .6rem; z-index: 5; background: oklch(20% 0.04 240 / .72); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); padding: .4rem .5rem; border-radius: 99px; color: var(--on); }
+  .nav button { border: 0; background: transparent; color: inherit; font-size: 1.2rem; width: 2.4rem; height: 2.4rem; border-radius: 99px; cursor: pointer; }
+  .nav button:hover { background: oklch(98% 0.008 85 / .12); }
+  .count { font-size: .85rem; font-weight: 600; min-width: 4.2rem; text-align: center; font-variant-numeric: tabular-nums; }
+  .progress { position: fixed; left: 0; top: 0; height: 3px; background: var(--sea); z-index: 6; transition: width .3s; }
+  @media (prefers-reduced-motion: no-preference) { .slide .in > * { transition: opacity .6s, transform .6s; } .slide:not(.on) .in > * { opacity: 0; transform: translateY(14px); } }
+  /* phones and tall screens: top to bottom */
+  @media (max-width: 860px), (max-aspect-ratio: 4/5) {
+    body { overflow: auto; }
+    .deck { display: block; height: auto; overflow: visible; scroll-snap-type: none; }
+    .slide { height: auto; min-height: 100svh; padding: 5rem 1.25rem 6rem; }
+    .split, .team { grid-template-columns: 1fr !important; }
+    .clips { flex-wrap: wrap; }
+    .frame.screen { width: calc(100vw - 2.5rem); }
+    .frame.phone { height: auto; width: calc((100vw - 3.5rem) / 2); max-width: 15rem; }
+    .clip figcaption { max-width: calc((100vw - 3.5rem) / 2); font-size: .88rem; }
+    .clips.screens .clip figcaption { max-width: none; }
+    .cards, .stats { grid-template-columns: 1fr; }
+    .steps { grid-template-columns: 1fr 1fr; }
+    .bars { gap: .5rem; }
+    .grid2 { height: 22rem; }
+    .nav button.arrow { display: none; }
+    details.more .body { max-height: none; }
+    .slide:not(.on) .in > * { opacity: 1; transform: none; }
+  }
+  /* Jean (the website guide): styles copied from assets/css/base.css, as on henson/ */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 3rem; padding: 0 1.5rem; border: 1.5px solid currentColor; border-radius: 999px; font: 500 1.0625rem/1.2 var(--sans); text-decoration: none; cursor: pointer; text-align: center; color: inherit; transition: background 0.2s, filter 0.2s; }
+.btn.primary, .btn--primary { background: var(--sea); color: var(--deep); border-color: var(--sea); font-weight: 600; }
+.btn--line { border-color: var(--line); color: var(--ink); background: transparent; }
+.btn--on-dark { border-color: oklch(97% 0.01 90 / 0.4); color: var(--on-window); background: transparent; }
+.btn--block { width: 100%; }
+.btn[aria-disabled="true"] { opacity: 0.5; cursor: default; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.jean-bar { display: flex; gap: 0.5rem; align-items: center; max-width: 42rem; padding: 0.375rem 0.375rem 0.375rem 1.375rem; border-radius: 999px; }
+.jean-bar input { flex: 1; min-width: 0; min-height: 3.25rem; border: 0; background: transparent; font: inherit; font-size: 1.125rem; color: inherit; outline-offset: 6px; }
+.jean-bar button[type="submit"] { min-height: 3.25rem; padding: 0 1.75rem; border-radius: 999px; border: 0; background: var(--sea); color: var(--sea-ink); font: inherit; font-weight: 600; font-size: 1.0625rem; cursor: pointer; }
+.jean-bar button[disabled] { opacity: 0.6; cursor: progress; }
+.jean-bar--glass { background: oklch(98% 0.008 85 / 0.14); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); box-shadow: inset 0 0 0 1px oklch(98% 0.008 85 / 0.3); color: var(--on-window); }
+.jean-bar--glass input::placeholder { color: oklch(98% 0.008 85 / 0.72); }
+.jean-bar--page { background: var(--frame); box-shadow: 0 0 0 1px var(--line), 0 20px 40px -28px var(--shadow); color: var(--ink); }
+.jean-bar--page input::placeholder { color: var(--ink-soft); }
+.jean-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.875rem; }
+.jean-chip { min-height: 2.75rem; padding: 0 1rem; border-radius: 999px; font: inherit; font-size: 0.9375rem; cursor: pointer; border: 1px solid var(--line); background: transparent; color: var(--ink); }
+.jean-chip:hover { background: var(--bg-2); }
+.jean-answer { margin: 1.5rem auto 0; max-width: 46rem; padding: 1.5rem 1.75rem; border-radius: 1.25rem; background: var(--frame); box-shadow: 0 0 0 1px var(--line), 0 24px 48px -28px var(--shadow); color: var(--ink); text-align: left; }
+.jean-answer .jean-asked { margin: 0; font-size: 0.9375rem; color: var(--ink-soft); }
+.jean-answer .jean-text { margin: 0.5rem 0 0; font-family: var(--serif); font-size: 1.375rem; line-height: 1.45; white-space: pre-line; }
+.jean-answer .jean-text.is-thinking { color: var(--ink-soft); font-style: italic; }
+.jean-answer .jean-sources { margin: 0.875rem 0 0; font-size: 0.9375rem; color: var(--ink-soft); }
+.jean-answer .jean-sources a { margin-right: 0.75rem; }
+.jean-answer .actions { margin-top: 1rem; gap: 0.5rem; }
+.jean-answer .jean-note { margin: 1rem 0 0; font-size: 0.875rem; color: var(--ink-soft); }
+.jean-answer .jean-offline { display: inline-block; margin-bottom: 0.25rem; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; color: var(--accent); }
+.jean-launch { position: fixed; right: max(1rem, env(safe-area-inset-right)); bottom: max(5rem, env(safe-area-inset-bottom)); z-index: 60; display: inline-flex; align-items: center; gap: 0.5rem; min-height: 3.25rem; padding: 0 1.25rem 0 1rem; border-radius: 999px; border: 0; background: var(--ink); color: var(--bg); font: 600 1rem/1 var(--sans); cursor: pointer; box-shadow: 0 20px 40px -16px oklch(20% 0.04 240 / 0.55); transition: transform 0.3s cubic-bezier(.2,.7,.1,1), opacity 0.3s; }
+.jean-launch .dot { width: 0.625rem; height: 0.625rem; border-radius: 50%; background: var(--sea); box-shadow: 0 0 0 4px oklch(80% 0.12 192 / 0.25); }
+.jean-launch[hidden] { display: none; }
+.jean-launch.is-tucked { transform: translateY(150%); opacity: 0; pointer-events: none; }
+.jean-panel { position: fixed; z-index: 90; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); width: min(26rem, calc(100vw - 2rem)); max-height: min(40rem, calc(100vh - 2rem)); display: flex; flex-direction: column; background: var(--bg); border-radius: 1.5rem; box-shadow: 0 0 0 1px var(--line), 0 40px 80px -30px var(--shadow); overflow: hidden; }
+.jean-panel[hidden] { display: none; }
+.jean-panel-head { display: flex; align-items: center; justify-content: space-between; padding: 1rem 1rem 0.75rem 1.25rem; border-bottom: 1px solid var(--line); }
+.jean-panel-head h2 { font-size: 1.375rem; margin: 0; }
+.jean-panel-head p { margin: 0; font-size: 0.8125rem; color: var(--ink-soft); }
+.jean-panel-close { width: 2.75rem; height: 2.75rem; border: 0; background: none; color: var(--ink); font-size: 1.5rem; cursor: pointer; border-radius: 50%; }
+.jean-log { flex: 1; overflow-y: auto; padding: 1rem 1.25rem; }
+.jean-log .jean-answer { margin: 0 0 1rem; padding: 1rem 1.125rem; box-shadow: 0 0 0 1px var(--line); }
+.jean-log .jean-answer .jean-text { font-size: 1.125rem; }
+.jean-log .jean-empty { color: var(--ink-soft); font-size: 1rem; }
+.jean-panel form { margin: 0 1rem 1rem; }
+.jean-panel .jean-chips { margin: 0 1.25rem 0.75rem; }
+@media (max-width: 720px) { .jean-panel { right: 0; left: 0; bottom: 0; width: 100%; max-height: 85vh; border-radius: 1.5rem 1.5rem 0 0; } }
+  .ask { margin-top: 2rem; max-width: 42rem; }
+  .ask .jean-chip { color: var(--on); border-color: oklch(98% 0.008 85 / .35); background: transparent; }
+  .jean-version { font-size: .85rem; opacity: .8; margin-top: .9rem; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="bar">
+  <a class="pill" href="../index.html">mYa · JeanOS</a>
+  <span class="sp"></span>
+  <a class="pill" href="../henson/">Project Henson</a>
+</div>
+
+<main class="deck" id="deck">
+
+  <section id="jeanos" class="slide dark" data-title="JeanOS">
+    <div class="in">
+      <img class="logo" src="../assets/logo.jpg" alt="mYa Solutions">
+      <p class="eyebrow">Pre-seed · mYa Solutions</p>
+      <h1>JeanOS</h1>
+      <p class="lede" style="max-width:44rem">Offline AI operating system for robots, drones and the devices teams already carry.</p>
+      <p class="fine">Ayinde Rudolph, Ed.D. · Oakland, CA · Use the arrows, your keyboard, or swipe.</p>
+      <details class="more"><summary>More detail</summary><div class="body">
+        <p>JeanOS is built by mYa Solutions, founded by Ayinde Rudolph, Ed.D., in Oakland, California. It is an AI operating system that runs entirely on the device: on robots, drones, underwater vehicles and the phones and radios teams already carry. It does not need the cloud or an internet connection to see, plan, decide or coordinate.</p>
+        <p>The idea in one line: run AI on the devices you already own, rather than renting it from the cloud.</p>
+      </div></details>
+    </div>
+  </section>
+
+  <section id="problem" class="slide sea" data-title="Problem">
+    <div class="in">
+      <p class="eyebrow">Problem</p>
+      <h1 style="max-width:16ch">Machines break when the cloud drops.</h1>
+      <p class="lede" style="max-width:46rem">Every robot needs a custom team to integrate, and fails when internet or GPS goes dark.</p>
+      <details class="more"><summary>More detail</summary><div class="body">
+        <p>Every robot and drone needs its own custom team to integrate it, and most fail the moment internet or GPS goes dark. That is true for an underwater vehicle, a drone in a canyon and a search team on a mountain.</p>
+        <p>Three problems sit underneath. Nothing talks to each other: people, programs and machines sit in silos, so every decision waits in line. Cloud AI quits when the signal does, and when it works it takes your data and hands back answers you can't check. And it isn't built to be safe in the physical world, where a wrong guess at a robot arm or in a wildfire hurts someone.</p>
+      </div></details>
+    </div>
+  </section>
+
+  <section id="solution" class="slide" data-title="Solution">
+    <div class="in">
+      <p class="eyebrow">Solution</p>
+      <h1 style="max-width:16ch">One Rust engine for <span class="em">any body.</span></h1>
+      <p class="lede" style="max-width:46rem">About 591,000 lines of Rust: perception, planning and LoRa team coordination, fully on the device.</p>
+      <details class="more"><summary>More detail</summary><div class="body">
+        <p>JeanOS is one engine for any body: about 591,000 lines of Rust (about 461,000 of them code), with 8,906 tests passing. It runs perception, planning and team coordination entirely on the device. No cloud is required.</p>
+        <p>Devices running Jean share what matters with each other over LoRa radio. JeanOS sends the decision, not the data: messages are small (at most 228 bytes), sealed with AES-256-GCM under a shared team key, so radios that relay them can't read them.</p>
+        <p>Jean has run on a Universal Robots UR12e arm, on an iPhone, and on a simulated underwater vehicle (ROV). Drone support runs in simulation today.</p>
+      </div></details>
+    </div>
+  </section>
+
+  <section id="proof-robots" class="slide sand2" data-title="Proof: robots">
+    <div class="in">
+      <p class="eyebrow">Proof · robots</p>
+      <h2>Physical proof. <span class="em">Zero cloud.</span></h2>
+      <div class="clips screens">
+        <figure class="clip"><div class="frame screen"><video src="../media/jeanos/rov.mp4" poster="../media/jeanos/rov.jpg" muted loop playsinline preload="metadata" aria-label="Underwater vehicle simulation holding station against the tide"></video></div>
+          <figcaption><b>ROV (simulation):</b> 356.8 s station hold.</figcaption></figure>
+        <figure class="clip"><div class="frame screen"><video src="../media/jeanos/arm.mp4" poster="../media/jeanos/arm.jpg" muted loop playsinline preload="metadata" aria-label="Jean moving a UR12e robot arm"></video></div>
+          <figcaption><b>UR12e arm:</b> 45+ moves, 0 collisions.</figcaption></figure>
+      </div>
+      <details class="more"><summary>More detail</summary><div class="body">
+        <p>Underwater vehicle: in a software-in-the-loop simulation of a subsea ROV, Jean held station for 356.8 seconds with a median drift of 0.042 m, compensating for tide forces up to 25 N. This is a simulation; the real vehicle trial is part of the pre-seed plan with our subsea partner, with whom we have a signed letter of intent.</p>
+        <p>Robot arm: Jean has driven a real Universal Robots UR12e through more than 45 moves with zero collisions, on the device, with no cloud.</p>
+      </div></details>
+    </div>
+  </section>
+
+  <section id="proof-phones" class="slide dark" data-title="Proof: phones">
+    <div class="in">
+      <p class="eyebrow">Proof · the phone in your pocket</p>
+      <h2>No signal. <span class="em">Still thinking.</span></h2>
+      <div class="clips">
+        <figure class="clip"><div class="frame phone"><video src="../media/jeanos/wildfire.mp4" poster="../media/jeanos/wildfire.jpg" muted loop playsinline preload="metadata" aria-label="Wildfire field test on an iPhone: a teammate found over LoRa"></video><button class="sound" type="button">Sound on</button></div>
+          <figcaption><b>iPhone:</b> 41-min wildfire run, teammate found over LoRa.</figcaption></figure>
+        <figure class="clip"><div class="frame phone"><video src="../media/jeanos/walking.mp4" poster="../media/jeanos/walking.jpg" muted loop playsinline preload="metadata" aria-label="Walking with Jean's camera: a shrub 17 feet, then 13 feet ahead"></video></div>
+          <figcaption><b>iPhone walking:</b> Jean sees a shrub 17 ft, then 13 ft ahead.</figcaption></figure>
+      </div>
+      <details class="more"><summary>More detail</summary><div class="body">
+        <p>Wildfire run: a 41-minute field test across Oakland on an ordinary iPhone. In the field, the phone ran in Airplane Mode with no cell or internet, and Jean found a teammate over a LoRa radio link. Every action was written to a signed black box.</p>
+        <p>Walking: Jean uses the phone's camera to see what's ahead and how far away it is, for example a shrub at 17 feet, then 13 feet, and the slope of the ground, then marks a fire and plans a route to the nearest fire station, all on the phone.</p>
+        <p>These are two of seven offline field tests. More are on the Project Henson page.</p>
+      </div></details>
+    </div>
+  </section>
+
+  <section id="safety" class="slide" data-title="Safety">
+    <div class="in">
+      <p class="eyebrow">Safety</p>
+      <h1 style="max-width:18ch">Verifiable safety on <span class="em">pocket hardware.</span></h1>
+      <p class="lede" style="max-width:46rem">Gates refuse when unsure. Every action sealed in a signed black box: 197 entries, chain intact.</p>
+      <details class="more"><summary>More detail</summary><div class="body">
+        <p>Before Jean acts, safety gates check the action. When she isn't sure, she refuses rather than guesses.</p>
+        <p>Every action is written to a black box: a signed, hash-chained log, so anyone can check afterwards that nothing was changed or removed. In the sixth field test the black box held 197 entries with the chain intact.</p>
+        <p>Built-in cybersecurity (AIDR, called BETHANY) watches for attacks. It runs today on the Mac; moving it onto every device is part of the plan.</p>
+      </div></details>
+    </div>
+  </section>
+
+  <section id="traction" class="slide sand2" data-title="Traction">
+    <div class="in">
+      <p class="eyebrow">Traction</p>
+      <h2>Built before a seed round.</h2>
+      <div class="stats">
+        <div class="stat"><p class="big">38</p><p>days to a signed LOI</p></div>
+        <div class="stat"><p class="big">7</p><p>offline field tests</p></div>
+        <div class="stat"><p class="big">CES</p><p>competing at xTech|Live 2027</p></div>
+      </div>
+      <details class="more"><summary>More detail</summary><div class="body">
+        <p>A subsea robotics company signed a letter of intent 38 days after first contact. Jean has completed seven offline field tests. JeanOS is competing at xTech|Live at CES 2027.</p>
+        <p>The company has been built on $250,000 so far: $140,000 of the founder's own money and a $110,000 angel round.</p>
+      </div></details>
+    </div>
+  </section>
+
+  <section id="market" class="slide" data-title="Market">
+    <div class="in split">
+      <div>
+        <p class="eyebrow">Market</p>
+        <h2>A large market, <span class="em">a focused start.</span></h2>
+        <p><b>TAM</b> $56.8B: edge AI by 2030.<br><b>SAM</b> $881M: off-grid teams, drones and robots (US).<br><b>SOM</b> $17M: year-5 recurring revenue.</p>
+        <p class="fine">Circles not to scale.</p>
+        <details class="more"><summary>More detail</summary><div class="body">
+          <p>Total market: edge AI, about $56.8 billion by 2030. Serviceable market: about $881 million a year in the US across off-grid teams (search and rescue, fire, outdoor and emergency crews), drone operators and robotics companies. Obtainable: about $17 million of recurring revenue by year five, built bottom-up from people, drones and robots at our prices.</p>
+        </div></details>
+      </div>
+      <div class="rings" aria-hidden="true">
+        <div class="ring t"><b>$56.8B</b><span>TAM · edge AI by 2030</span></div>
+        <div class="ring s"><b>$881M</b><span>SAM · off-grid teams, drones, robots (US)</span></div>
+        <div class="ring o"><b>$17M</b><span>SOM · yr-5</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="business-model" class="slide sand2" data-title="Business model">
+    <div class="in">
+      <p class="eyebrow">Business model</p>
+      <h2>Install, then <span class="em">license per body.</span></h2>
+      <div class="stats">
+        <div class="stat"><p class="big">$200</p><p>per person a year</p></div>
+        <div class="stat"><p class="big">$1,200</p><p>per drone a year</p></div>
+        <div class="stat"><p class="big">$28K</p><p>per robot a year</p></div>
+      </div>
+      <p style="margin-top:1.4rem">Plus an install fee per device.</p>
+      <details class="more"><summary>More detail</summary><div class="body">
+        <p>JeanOS is licensed per body each year: $200 per person, $1,200 per drone and $28,000 per managed robot or underwater vehicle. Each device also has a one-time install or setup fee, for example $35,000 to install on a robot or ROV.</p>
+        <p>Because Jean runs on hardware customers already own, there is no cloud compute bill behind each license.</p>
+      </div></details>
+    </div>
+  </section>
+
+  <section id="competition" class="slide" data-title="Competition">
+    <div class="in">
+      <p class="eyebrow">Competition</p>
+      <h2>Where JeanOS sits.</h2>
+      <div class="grid2">
+        <div class="q">Palantir · Anduril · Viam</div>
+        <div class="q us">JeanOS</div>
+        <div class="q">Garmin inReach · goTenna · Life360</div>
+        <div class="q">TAK</div>
+      </div>
+      <div class="axes"><span>Needs their servers or hardware</span><span>On the device you own</span></div>
+      <p class="fine" style="margin-top:.4rem">Top row: AI + autonomy · Bottom row: maps + messages</p>
+      <details class="more"><summary>More detail</summary><div class="body">
+        <p>Top row: AI and autonomy. Bottom row: maps and messages. Left: needs the vendor's servers or hardware. Right: runs on the device you already own.</p>
+        <p>Palantir, Anduril and Viam bring AI and autonomy but depend on their own servers or hardware. Garmin inReach, goTenna and Life360 move messages and locations. TAK shares maps on your own devices but doesn't reason. JeanOS brings AI and autonomy to the devices you already own, offline.</p>
+      </div></details>
+    </div>
+  </section>
+
+  <section id="financials" class="slide sand2" data-title="Financials">
+    <div class="in">
+      <p class="eyebrow">Financial model · projections</p>
+      <h2>Profitable in 2028.</h2>
+      <div class="bars" aria-hidden="true">
+        <div class="yr"><div class="col"><div class="r" style="height:1.6%"></div><div class="e neg" style="height:4.1%"></div></div><small>2027</small><em>$0.33M</em></div>
+        <div class="yr"><div class="col"><div class="r" style="height:9%"></div><div class="e" style="height:1.9%"></div></div><small>2028</small><em>$1.81M</em></div>
+        <div class="yr"><div class="col"><div class="r" style="height:27.9%"></div><div class="e" style="height:18.4%"></div></div><small>2029</small><em>$5.59M</em></div>
+        <div class="yr"><div class="col"><div class="r" style="height:60.2%"></div><div class="e" style="height:42.7%"></div></div><small>2030</small><em>$12.07M</em></div>
+        <div class="yr"><div class="col"><div class="r" style="height:100%"></div><div class="e" style="height:73.9%"></div></div><small>2031</small><em>$20.06M</em></div>
+      </div>
+      <div class="key"><span><i style="background:var(--reef)"></i>Revenue</span><span><i style="background:var(--sea)"></i>EBITDA</span><span><i style="background:var(--coral)"></i>EBITDA loss</span></div>
+      <details class="more"><summary>More detail</summary><div class="body">
+        <p>From the JeanOS five-year financial model (projections, not results). Revenue: $0.33M in 2027, $1.81M in 2028, $5.59M in 2029, $12.07M in 2030 and $20.06M in 2031. EBITDA: a loss of $0.83M in 2027, then $0.39M in 2028, $3.70M in 2029, $8.56M in 2030 and $14.82M in 2031.</p>
+        <p>The model reaches EBITDA profitability in 2028 and projects about a 6x return on the pre-seed at exit.</p>
+      </div></details>
+    </div>
+  </section>
+
+  <section id="team" class="slide" data-title="Team">
+    <div class="in">
+      <p class="eyebrow">Team</p>
+      <h2>Built from <span class="em">operational scar tissue.</span></h2>
+      <div class="team">
+        <div class="card"><h3>Ayinde Rudolph, Ed.D.</h3><p>Founder &amp; architect. Ran an 800-staff school system and its 7,500+ devices.</p></div>
+        <div class="card"><h3>Advisors</h3><p>Earic Bonner, MD (lead investor) · Johnathan King (equity advisor)</p></div>
+      </div>
+      <details class="more"><summary>More detail</summary><div class="body">
+        <p>Ayinde Rudolph, Ed.D., is the founder and architect of JeanOS. Before mYa Solutions he ran a school system with 800 staff, about 5,000 students and more than 7,500 devices, the kind of operation where systems that don't talk to each other cost people time every day. He designed and built Jean.</p>
+        <p>Advisors: Earic Bonner, MD, lead investor; Johnathan King, equity advisor.</p>
+      </div></details>
+    </div>
+  </section>
+
+  <section id="the-plan" class="slide dark" data-title="The plan">
+    <div class="in">
+      <p class="eyebrow">What $1.5M gets us</p>
+      <h2>Four milestones. <span class="em">24 months.</span></h2>
+      <div class="steps">
+        <div class="step"><b>0–6 months</b><p>Drone flies on Jean · humanoid runs in simulation · first two engineers</p></div>
+        <div class="step"><b>6–12 months</b><p>Subsea LOI becomes a paid deployment · first arm partner</p></div>
+        <div class="step"><b>12–18 months</b><p>Henson field kit launches · three paid deployments</p></div>
+        <div class="step"><b>18–24 months</b><p>~$1.4M recurring revenue · Series A ready</p></div>
+      </div>
+      <p style="margin-top:1.4rem">Engineers 39% · Product 23% · Ops &amp; legal 20% · Hardware &amp; field time 18%</p>
+      <details class="more"><summary>More detail</summary><div class="body">
+        <p>Use of funds: engineers 39%, product 23%, operations and legal 20%, hardware and field time 18%.</p>
+        <p>In the first six months, Jean flies a drone, a humanoid runs Jean in simulation, and the first two engineers join. By month twelve, the subsea letter of intent becomes a paid deployment and the first robot-arm partner signs. By month eighteen, the Henson field kit launches with three paid deployments. By month twenty-four, about $1.4 million of recurring revenue and readiness for a Series A.</p>
+      </div></details>
+    </div>
+  </section>
+
+  <section id="the-ask" class="slide coral" data-title="The ask">
+    <div class="in">
+      <p class="eyebrow">The ask</p>
+      <h1>$1.5M pre-seed</h1>
+      <p class="lede" style="max-width:46rem">24 months: engineers, drone and humanoid proof, first paid deployments. Profitable in 2028.</p>
+      <div class="ask">
+        <div class="jean-mount" data-jean-ask data-jean-style="glass" data-jean-suggest="What has Jean actually done offline?|How does JeanOS make money?|What does the $1.5M pay for?"></div>
+        <p class="jean-version">You’re talking with the website version of Jean. She answers only from what we’ve published about JeanOS and mYa Solutions, so she won’t know everything. For anything else, request a meeting.</p>
+      </div>
+      <div class="btns">
+        <a class="btn primary" href="mailto:ir@myasolutions.org?subject=JeanOS%20pre-seed%20%E2%80%94%20request%20a%20meeting&amp;body=Hi%20Ayinde%2C%0A%0AI%27d%20like%20to%20talk%20about%20the%20JeanOS%20pre-seed.%0A%0AName%3A%20%0AFirm%3A%20%0ABest%20way%20to%20reach%20me%3A%20%0A">Request a meeting</a>
+        <a class="btn" href="../henson/">See Project Henson</a>
+      </div>
+      <details class="more"><summary>More detail</summary><div class="body">
+        <p>mYa Solutions is raising a $1.5 million pre-seed to fund 24 months: engineers, drone and humanoid proof, and the first paid deployments. The financial model reaches profitability in 2028. Investor questions go to ir@myasolutions.org.</p>
+      </div></details>
+      <p class="fine" style="margin-top:2rem">mYa Solutions · Oakland, California · myasolutions.org</p>
+    </div>
+  </section>
+
+</main>
+
+<nav class="nav" aria-label="Slides">
+  <button class="arrow" type="button" id="prev" aria-label="Previous slide">←</button>
+  <span class="count" id="count">1 / 14</span>
+  <button class="arrow" type="button" id="next" aria-label="Next slide">→</button>
+</nav>
+
+<script>
+(function () {
+  var deck = document.getElementById("deck");
+  var slides = Array.prototype.slice.call(deck.querySelectorAll(".slide"));
+  var count = document.getElementById("count"), bar = document.getElementById("progress");
+  var current = 0;
+  var stacked = function () { return matchMedia("(max-width: 860px), (max-aspect-ratio: 4/5)").matches; };
+  function go(i) { i = Math.max(0, Math.min(slides.length - 1, i)); slides[i].scrollIntoView({ behavior: "smooth", block: "start", inline: "start" }); }
+  function show(i) {
+    current = i;
+    count.textContent = (i + 1) + " / " + slides.length;
+    bar.style.width = ((i + 1) / slides.length * 100) + "%";
+    if (!stacked() && history.replaceState) history.replaceState(null, "", "#" + (i + 1));
+  }
+  // play the clips on the slide that is showing; pause the rest
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      var s = e.target, on = e.intersectionRatio >= 0.55;
+      s.classList.toggle("on", on);
+      s.querySelectorAll("video").forEach(function (v) { if (on) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } else v.pause(); });
+      if (on) show(slides.indexOf(s));
+    });
+  }, { threshold: [0, 0.55, 1] });
+  slides.forEach(function (s) { io.observe(s); });
+  document.getElementById("prev").onclick = function () { go(current - 1); };
+  document.getElementById("next").onclick = function () { go(current + 1); };
+  document.addEventListener("keydown", function (e) {
+    if (e.target && /INPUT|TEXTAREA|SUMMARY/.test(e.target.tagName)) return;
+    if (e.key === "ArrowRight" || e.key === "PageDown" || (e.key === " " && !stacked())) { e.preventDefault(); go(current + 1); }
+    if (e.key === "ArrowLeft" || e.key === "PageUp") { e.preventDefault(); go(current - 1); }
+    if (e.key === "Home") go(0);
+    if (e.key === "End") go(slides.length - 1);
+  });
+  // a mouse wheel moves one slide at a time, except inside an open detail drawer
+  var wheelLock = 0;
+  deck.addEventListener("wheel", function (e) {
+    if (stacked() || Math.abs(e.deltaY) < Math.abs(e.deltaX)) return;
+    if (e.target.closest && e.target.closest("details.more .body")) return;
+    e.preventDefault();
+    if (Date.now() - wheelLock < 650 || Math.abs(e.deltaY) < 8) return;
+    wheelLock = Date.now();
+    go(current + (e.deltaY > 0 ? 1 : -1));
+  }, { passive: false });
+  // "Sound on": unmute that clip, play it from the start, keep the others quiet
+  document.querySelectorAll(".sound").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var v = b.parentNode.querySelector("video"), turnOn = v.muted;
+      document.querySelectorAll("video").forEach(function (o) { o.muted = true; });
+      document.querySelectorAll(".sound").forEach(function (o) { o.textContent = "Sound on"; });
+      if (turnOn) { v.muted = false; v.currentTime = 0; v.play(); b.textContent = "Sound off"; }
+    });
+  });
+  var start = parseInt((location.hash || "").slice(1), 10);
+  if (start > 1 && start <= slides.length) setTimeout(function () { slides[start - 1].scrollIntoView({ block: "start", inline: "start" }); }, 50);
+})();
+</script>
+<script src="../assets/js/jean-config.js"></script>
+<script src="../assets/js/jean.js" defer></script>
+</body>
+</html>
