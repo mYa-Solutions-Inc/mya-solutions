@@ -1,7 +1,7 @@
 {
  "version": 1,
  "site": "https://myasolutions.org",
- "generated": "2026-12-13T20:37:04Z",
+ "generated": "2026-12-16T18:29:23Z",
  "pages": [
   {
    "path": "index.html",
@@ -122,6 +122,11 @@
    "path": "henson/index.html",
    "title": "Project Henson — Jean, off the grid",
    "description": "Jean on an ordinary phone, with no signal: five field tests, shown as they happened."
+  },
+  {
+   "path": "jeanos/index.html",
+   "title": "JeanOS — Pre-seed",
+   "description": "JeanOS: an offline AI operating system for robots, drones and the devices teams already carry. Pre-seed deck with the proof clips."
   }
  ],
  "sections": [
@@ -1764,6 +1769,118 @@
    "heading": "Henson is complete. Next: Operation Chappie.",
    "summary": "What comes next  The same on-device Jean coordinates search drones and ground robots, sharing what each has searched. It runs today as a live simulation beside real people; next come weather in the simulation, then real aircraft.",
    "text": "What comes next\nHenson is complete. Next: Operation Chappie.\nThe same on-device Jean coordinates search drones and ground robots, sharing what each has searched. It runs today as a live simulation beside real people; next come weather in the simulation, then real aircraft.\nYou’re talking with the website version of Jean. She answers only from what we’ve published about Project Henson and mYa Solutions, so she won’t know everything. To try the real thing, request a working demo.\nRequest a working demo\nRead the methodology\nDownload this as a PDF\nTalk to us\nThe full story\nmYa Solutions · Oakland, California · myasolutions.org"
+  },
+  {
+   "id": "jeanos",
+   "path": "jeanos/index.html",
+   "page": "JeanOS — Pre-seed",
+   "heading": "JeanOS",
+   "summary": "mYa Solutions Pre-seed · mYa Solutions  Offline AI operating system for robots, drones and the devices teams already carry. Ayinde Rudolph, Ed.D.",
+   "text": "mYa Solutions\nPre-seed · mYa Solutions\nJeanOS\nOffline AI operating system for robots, drones and the devices teams already carry.\nAyinde Rudolph, Ed.D. · Oakland, CA · Use the arrows, your keyboard, or swipe.\nMore detail\nJeanOS is built by mYa Solutions, founded by Ayinde Rudolph, Ed.D., in Oakland, California. It is an AI operating system that runs entirely on the device: on robots, drones, underwater vehicles and the phones and radios teams already carry. It does not need the cloud or an internet connection to see, plan, decide or coordinate.\nThe idea in one line: run AI on the devices you already own, rather than renting it from the cloud."
+  },
+  {
+   "id": "problem",
+   "path": "jeanos/index.html",
+   "page": "JeanOS — Pre-seed",
+   "heading": "Machines break when the cloud drops.",
+   "summary": "Problem  Every robot needs a custom team to integrate, and fails when internet or GPS goes dark. More detail Every robot and drone needs its own custom team to integrate it, and most fail the moment internet or GPS goes dark.",
+   "text": "Problem\nMachines break when the cloud drops.\nEvery robot needs a custom team to integrate, and fails when internet or GPS goes dark.\nMore detail\nEvery robot and drone needs its own custom team to integrate it, and most fail the moment internet or GPS goes dark. That is true for an underwater vehicle, a drone in a canyon and a search team on a mountain.\nThree problems sit underneath. Nothing talks to each other: people, programs and machines sit in silos, so every decision waits in line. Cloud AI quits when the signal does, and when it works it takes your data and hands back answers you can't check. And it isn't built to be safe in the physical world, where a wrong guess at a robot arm or in a wildfire hurts someone."
+  },
+  {
+   "id": "solution",
+   "path": "jeanos/index.html",
+   "page": "JeanOS — Pre-seed",
+   "heading": "One Rust engine for any body.",
+   "summary": "Solution  About 591,000 lines of Rust: perception, planning and LoRa team coordination, fully on the device. More detail JeanOS is one engine for any body: about 591,000 lines of Rust (about 461,000 of them code), with 8,906 tests passing.",
+   "text": "Solution\nOne Rust engine for any body.\nAbout 591,000 lines of Rust: perception, planning and LoRa team coordination, fully on the device.\nMore detail\nJeanOS is one engine for any body: about 591,000 lines of Rust (about 461,000 of them code), with 8,906 tests passing. It runs perception, planning and team coordination entirely on the device. No cloud is required.\nDevices running Jean share what matters with each other over LoRa radio. JeanOS sends the decision, not the data: messages are small (at most 228 bytes), sealed with AES-256-GCM under a shared team key, so radios that relay them can't read them.\nJean has run on a Universal Robots UR12e arm, on an iPhone, and on a simulated underwater vehicle (ROV). Drone support runs in simulation today."
+  },
+  {
+   "id": "proof-robots",
+   "path": "jeanos/index.html",
+   "page": "JeanOS — Pre-seed",
+   "heading": "Physical proof. Zero cloud.",
+   "summary": "Proof · robots  ROV (simulation): 356.8 s station hold. UR12e arm: 45+ moves, 0 collisions.",
+   "text": "Proof · robots\nPhysical proof. Zero cloud.\nROV (simulation): 356.8 s station hold.\nUR12e arm: 45+ moves, 0 collisions.\nMore detail\nUnderwater vehicle: in a software-in-the-loop simulation of a subsea ROV, Jean held station for 356.8 seconds with a median drift of 0.042 m, compensating for tide forces up to 25 N. This is a simulation; the real vehicle trial is part of the pre-seed plan with our subsea partner, with whom we have a signed letter of intent.\nRobot arm: Jean has driven a real Universal Robots UR12e through more than 45 moves with zero collisions, on the device, with no cloud."
+  },
+  {
+   "id": "proof-phones",
+   "path": "jeanos/index.html",
+   "page": "JeanOS — Pre-seed",
+   "heading": "No signal. Still thinking.",
+   "summary": "Proof · the phone in your pocket  Sound on iPhone: 41-min wildfire run, teammate found over LoRa. iPhone walking: Jean sees a shrub 17 ft, then 13 ft ahead.",
+   "text": "Proof · the phone in your pocket\nNo signal. Still thinking.\nSound on\niPhone: 41-min wildfire run, teammate found over LoRa.\niPhone walking: Jean sees a shrub 17 ft, then 13 ft ahead.\nMore detail\nWildfire run: a 41-minute field test across Oakland on an ordinary iPhone. In the field, the phone ran in Airplane Mode with no cell or internet, and Jean found a teammate over a LoRa radio link. Every action was written to a signed black box.\nWalking: Jean uses the phone's camera to see what's ahead and how far away it is, for example a shrub at 17 feet, then 13 feet, and the slope of the ground, then marks a fire and plans a route to the nearest fire station, all on the phone.\nThese are two of seven offline field tests. More are on the Project Henson page."
+  },
+  {
+   "id": "safety",
+   "path": "jeanos/index.html",
+   "page": "JeanOS — Pre-seed",
+   "heading": "Verifiable safety on pocket hardware.",
+   "summary": "Safety  Gates refuse when unsure. Every action sealed in a signed black box: 197 entries, chain intact.",
+   "text": "Safety\nVerifiable safety on pocket hardware.\nGates refuse when unsure. Every action sealed in a signed black box: 197 entries, chain intact.\nMore detail\nBefore Jean acts, safety gates check the action. When she isn't sure, she refuses rather than guesses.\nEvery action is written to a black box: a signed, hash-chained log, so anyone can check afterwards that nothing was changed or removed. In the sixth field test the black box held 197 entries with the chain intact.\nBuilt-in cybersecurity (AIDR, called BETHANY) watches for attacks. It runs today on the Mac; moving it onto every device is part of the plan."
+  },
+  {
+   "id": "traction",
+   "path": "jeanos/index.html",
+   "page": "JeanOS — Pre-seed",
+   "heading": "Built before a seed round.",
+   "summary": "Traction  38 days to a signed LOI 7 offline field tests CES competing at xTech|Live 2027 More detail A subsea robotics company signed a letter of intent 38 days after first contact. Jean has completed seven offline field tests.",
+   "text": "Traction\nBuilt before a seed round.\n38\ndays to a signed LOI\n7\noffline field tests\nCES\ncompeting at xTech|Live 2027\nMore detail\nA subsea robotics company signed a letter of intent 38 days after first contact. Jean has completed seven offline field tests. JeanOS is competing at xTech|Live at CES 2027.\nThe company has been built on $250,000 so far: $140,000 of the founder's own money and a $110,000 angel round."
+  },
+  {
+   "id": "market",
+   "path": "jeanos/index.html",
+   "page": "JeanOS — Pre-seed",
+   "heading": "A large market, a focused start.",
+   "summary": "Market  TAM $56.8B: edge AI by 2030. SAM $881M: off-grid teams, drones and robots (US).",
+   "text": "Market\nA large market, a focused start.\nTAM $56.8B: edge AI by 2030. SAM $881M: off-grid teams, drones and robots (US). SOM $17M: year-5 recurring revenue.\nCircles not to scale.\nMore detail\nTotal market: edge AI, about $56.8 billion by 2030. Serviceable market: about $881 million a year in the US across off-grid teams (search and rescue, fire, outdoor and emergency crews), drone operators and robotics companies. Obtainable: about $17 million of recurring revenue by year five, built bottom-up from people, drones and robots at our prices.\n$56.8B TAM · edge AI by 2030\n$881M SAM · off-grid teams, drones, robots (US)\n$17M SOM · yr-5"
+  },
+  {
+   "id": "business-model",
+   "path": "jeanos/index.html",
+   "page": "JeanOS — Pre-seed",
+   "heading": "Install, then license per body.",
+   "summary": "Business model  $200 per person a year $1,200 per drone a year $28K per robot a year Plus an install fee per device. More detail JeanOS is licensed per body each year: $200 per person, $1,200 per drone and $28,000 per managed robot or unde…",
+   "text": "Business model\nInstall, then license per body.\n$200\nper person a year\n$1,200\nper drone a year\n$28K\nper robot a year\nPlus an install fee per device.\nMore detail\nJeanOS is licensed per body each year: $200 per person, $1,200 per drone and $28,000 per managed robot or underwater vehicle. Each device also has a one-time install or setup fee, for example $35,000 to install on a robot or ROV.\nBecause Jean runs on hardware customers already own, there is no cloud compute bill behind each license."
+  },
+  {
+   "id": "competition",
+   "path": "jeanos/index.html",
+   "page": "JeanOS — Pre-seed",
+   "heading": "Where JeanOS sits.",
+   "summary": "Competition  Palantir · Anduril · Viam JeanOS Garmin inReach · goTenna · Life360 TAK Needs their servers or hardware On the device you own Top row: AI + autonomy · Bottom row: maps + messages More detail Top row: AI and autonomy. Bottom ro…",
+   "text": "Competition\nWhere JeanOS sits.\nPalantir · Anduril · Viam\nJeanOS\nGarmin inReach · goTenna · Life360\nTAK\nNeeds their servers or hardware On the device you own\nTop row: AI + autonomy · Bottom row: maps + messages\nMore detail\nTop row: AI and autonomy. Bottom row: maps and messages. Left: needs the vendor's servers or hardware. Right: runs on the device you already own.\nPalantir, Anduril and Viam bring AI and autonomy but depend on their own servers or hardware. Garmin inReach, goTenna and Life360 move messages and locations. TAK shares maps on your own devices but doesn't reason. JeanOS brings AI and autonomy to the devices you already own, offline."
+  },
+  {
+   "id": "financials",
+   "path": "jeanos/index.html",
+   "page": "JeanOS — Pre-seed",
+   "heading": "Profitable in 2028.",
+   "summary": "Financial model · projections  2027$0.33M 2028$1.81M 2029$5.59M 2030$12.07M 2031$20.06M Revenue EBITDA EBITDA loss More detail From the JeanOS five-year financial model (projections, not results). Revenue: $0.33M in 2027, $1.81M in 2028, $…",
+   "text": "Financial model · projections\nProfitable in 2028.\n2027$0.33M\n2028$1.81M\n2029$5.59M\n2030$12.07M\n2031$20.06M\nRevenue EBITDA EBITDA loss\nMore detail\nFrom the JeanOS five-year financial model (projections, not results). Revenue: $0.33M in 2027, $1.81M in 2028, $5.59M in 2029, $12.07M in 2030 and $20.06M in 2031. EBITDA: a loss of $0.83M in 2027, then $0.39M in 2028, $3.70M in 2029, $8.56M in 2030 and $14.82M in 2031.\nThe model reaches EBITDA profitability in 2028 and projects about a 6x return on the pre-seed at exit."
+  },
+  {
+   "id": "team",
+   "path": "jeanos/index.html",
+   "page": "JeanOS — Pre-seed",
+   "heading": "Built from operational scar tissue.",
+   "summary": "Team  Ayinde Rudolph, Ed.D. Founder & architect.",
+   "text": "Team\nBuilt from operational scar tissue.\nAyinde Rudolph, Ed.D.\nFounder & architect. Ran an 800-staff school system and its 7,500+ devices.\nAdvisors\nEaric Bonner, MD (lead investor) · Johnathan King (equity advisor)\nMore detail\nAyinde Rudolph, Ed.D., is the founder and architect of JeanOS. Before mYa Solutions he ran a school system with 800 staff, about 5,000 students and more than 7,500 devices, the kind of operation where systems that don't talk to each other cost people time every day. He designed and built Jean.\nAdvisors: Earic Bonner, MD, lead investor; Johnathan King, equity advisor."
+  },
+  {
+   "id": "the-plan",
+   "path": "jeanos/index.html",
+   "page": "JeanOS — Pre-seed",
+   "heading": "Four milestones. 24 months.",
+   "summary": "What $1.5M gets us  0–6 months Drone flies on Jean · humanoid runs in simulation · first two engineers 6–12 months Subsea LOI becomes a paid deployment · first arm partner 12–18 months Henson field kit launches · three paid deployments 18–…",
+   "text": "What $1.5M gets us\nFour milestones. 24 months.\n0–6 months\nDrone flies on Jean · humanoid runs in simulation · first two engineers\n6–12 months\nSubsea LOI becomes a paid deployment · first arm partner\n12–18 months\nHenson field kit launches · three paid deployments\n18–24 months\n~$1.4M recurring revenue · Series A ready\nEngineers 39% · Product 23% · Ops & legal 20% · Hardware & field time 18%\nMore detail\nUse of funds: engineers 39%, product 23%, operations and legal 20%, hardware and field time 18%.\nIn the first six months, Jean flies a drone, a humanoid runs Jean in simulation, and the first two engineers join. By month twelve, the subsea letter of intent becomes a paid deployment and the first robot-arm partner signs. By month eighteen, the Henson field kit launches with three paid deployments. By month twenty-four, about $1.4 million of recurring revenue and readiness for a Series A."
+  },
+  {
+   "id": "the-ask",
+   "path": "jeanos/index.html",
+   "page": "JeanOS — Pre-seed",
+   "heading": "$1.5M pre-seed",
+   "summary": "The ask  24 months: engineers, drone and humanoid proof, first paid deployments. Profitable in 2028.",
+   "text": "The ask\n$1.5M pre-seed\n24 months: engineers, drone and humanoid proof, first paid deployments. Profitable in 2028.\nYou’re talking with the website version of Jean. She answers only from what we’ve published about JeanOS and mYa Solutions, so she won’t know everything. For anything else, request a meeting.\nRequest a meeting\nSee Project Henson\nMore detail\nmYa Solutions is raising a $1.5 million pre-seed to fund 24 months: engineers, drone and humanoid proof, and the first paid deployments. The financial model reaches profitability in 2028. Investor questions go to ir@myasolutions.org.\nmYa Solutions · Oakland, California · myasolutions.org"
   }
  ]
 }
