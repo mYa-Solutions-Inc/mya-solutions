@@ -114,6 +114,14 @@
   .yr em { display: block; font-style: normal; font-size: .82rem; color: var(--soft); }
   .key { display: flex; gap: 1.4rem; font-size: .9rem; color: var(--soft); margin-top: 1rem; }
   .key i { display: inline-block; width: .8rem; height: .8rem; border-radius: .2rem; margin-right: .4rem; vertical-align: -1px; }
+  .checks { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(4, auto); grid-auto-flow: column; gap: .8rem 3rem; margin-top: 1.2rem; }
+  .ck b { display: block; font-size: .72rem; font-weight: 700; letter-spacing: .08em; color: var(--coral); margin-bottom: .1rem; }
+  .ck { display: flex; gap: .9rem; align-items: flex-start; }
+  .ck i { flex: none; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--reef); color: var(--on); font-style: normal; font-weight: 700; display: flex; align-items: center; justify-content: center; font-size: 1rem; margin-top: .15rem; }
+  .ck h3 { margin: 0 0 .15rem; font-size: 1.08rem; color: var(--deep); }
+  .ck p { margin: 0; font-size: .95rem; }
+  .ck.next { margin-top: 1.2rem; border: 2px dashed var(--coral); border-radius: 1rem; padding: .9rem 1.1rem; }
+  .ck.next i { background: var(--coral); }
   .team { display: grid; grid-template-columns: 1.3fr 1fr; gap: 2rem; margin-top: 1.5rem; }
   .btns { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.6rem; }
   .logo { width: 64px; height: 64px; border-radius: 14px; margin-bottom: 1.2rem; box-shadow: 0 8px 24px rgb(0 0 0 / .3); }
@@ -153,7 +161,7 @@
     .frame.phone { height: auto; width: calc((100vw - 3.5rem) / 2); max-width: 15rem; }
     .clip figcaption { max-width: calc((100vw - 3.5rem) / 2); font-size: .88rem; }
     .clips.screens .clip figcaption { max-width: none; }
-    .cards, .stats { grid-template-columns: 1fr; }
+    .cards, .stats, .checks { grid-template-columns: 1fr; grid-auto-flow: row; }
     .steps { grid-template-columns: 1fr 1fr; }
     .bars { gap: .5rem; }
     .grid2 { height: 22rem; }
@@ -311,16 +319,24 @@
 
   <section id="traction" class="slide sand2" data-title="Traction">
     <div class="in">
-      <p class="eyebrow">Traction</p>
-      <h2>Built before a seed round.</h2>
-      <div class="stats">
-        <div class="stat"><p class="big">38</p><p>days to a signed LOI</p></div>
-        <div class="stat"><p class="big">7</p><p>offline field tests</p></div>
-        <div class="stat"><p class="big">CES</p><p>competing at xTech|Live 2027</p></div>
+      <p class="eyebrow">Traction · de-risking, in order</p>
+      <h2>Every test <span class="em">retired a risk.</span></h2>
+      <div class="checks">
+        <div class="ck"><i>✓</i><div><b>May 2026</b><h3>Defends itself?</h3><p>Built-in AIDR blocked over 90% of CALDERA attack simulations.</p></div></div>
+        <div class="ck"><i>✓</i><div><b>Jun 2026</b><h3>Thinks without the cloud?</h3><p>Robotics simulation: every decision made on the machine.</p></div></div>
+        <div class="ck"><i>✓</i><div><b>Aug 2026</b><h3>Will someone pay?</h3><p>Subsea operator signed an LOI in 38 days.</p></div></div>
+        <div class="ck"><i>✓</i><div><b>Aug–Sep 2026</b><h3>Controls a body?</h3><p>ROV simulation: 356.8 s station hold.</p></div></div>
+        <div class="ck"><i>✓</i><div><b>Oct–Nov 2026</b><h3>Sees, understands and acts?</h3><p>UR12e arm takes plain-English orders: 45+ moves, 0 collisions.</p></div></div>
+        <div class="ck"><i>✓</i><div><b>Nov 2026</b><h3>Runs on any device?</h3><p>Mac, workstation, iPad. iPhone app live in the App Store.</p></div></div>
+        <div class="ck"><i>✓</i><div><b>Dec 2026</b><h3>Works where signal is denied?</h3><p>Airplane Mode and LoRa radio, Oakland hills, at night.</p></div></div>
+        <div class="ck"><i>✓</i><div><b>Dec 2026</b><h3>Private, safe and auditable?</h3><p>Sealed messages. Refuses when unsure. Signed black box.</p></div></div>
       </div>
+      <div class="ck next"><i>→</i><div><b>2027 · this round</b><h3>Next: coordinated movement in the field</h3><p>One person directing drones and robots together, offline. That's what the $1.5M proves.</p></div></div>
       <details class="more"><summary>More detail</summary><div class="body">
-        <p>A subsea robotics company signed a letter of intent 38 days after first contact. Jean has completed seven offline field tests. JeanOS is competing at xTech|Live at CES 2027.</p>
-        <p>The company has been built on $250,000 so far: $140,000 of the founder's own money and a $110,000 angel round.</p>
+        <p>Why the tests look so different: JeanOS is one engine, and each test was chosen to answer the next question an investor or buyer asks, from the lab to the field. Each one retired a risk, in this order: cyber defense in May 2026; thinking without the cloud in a robotics simulation in June 2026; a signed letter of intent from a subsea operator in August 2026; controlling a simulated underwater vehicle in August and September 2026; seeing, understanding and acting with a real UR12e arm in October and November 2026; running on the iPad and iPhone in November 2026; and working offline, privately and auditably in the field in December 2026. Next, in 2027 with this round: coordinated movement in the field.</p>
+        <p>Without the cloud: every test ran on the device, with no cloud AI behind it. Cyber defense: the built-in cybersecurity layer (AIDR, called BETHANY) blocked over 90% of attacks in MITRE CALDERA simulations of known attacker playbooks (APT29, APT28 and FIN7). It runs on the Mac today. Controlling a body: in a simulation of a subsea ROV, Jean held station for 356.8 seconds with 0.042 m median drift. Seeing, understanding and acting: Jean drives a real Universal Robots UR12e industrial arm from plain-English instructions, with more than 45 moves and zero collisions.</p>
+        <p>Any device: Jean runs on a Mac, on a workstation driving the arm, on an iPad, and on the iPhone, where the Jean Edge app is live in the App Store. Denied environments: in Project Henson, December 2026, the phone ran in Airplane Mode in the Oakland hills at night and coordinated with a teammate over LoRa radio. Private, safe and auditable: messages between devices are sealed with AES-256-GCM, safety gates refuse when Jean is unsure, and every decision goes into a black box that is SHA-256 hash-chained and exported with an Ed25519 signature (197 entries, chain intact, in the December 14 export). Someone will pay: a subsea operator signed a letter of intent 38 days after first contact.</p>
+        <p>What is left is coordinated movement in the field: one person directing drones and robots together, offline. Physical movement and talking to a machine are already proven with the arm; the pre-seed proves them together in the field. mYa Solutions is also competing at Army xTech|Live at CES 2027.</p>
       </div></details>
     </div>
   </section>
