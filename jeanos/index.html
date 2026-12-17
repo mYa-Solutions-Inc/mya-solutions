@@ -214,7 +214,16 @@
 .jean-panel form { margin: 0 1rem 1rem; }
 .jean-panel .jean-chips { margin: 0 1.25rem 0.75rem; }
 @media (max-width: 720px) { .jean-panel { right: 0; left: 0; bottom: 0; width: 100%; max-height: 85vh; border-radius: 1.5rem 1.5rem 0 0; } }
-  .ask { margin-top: 2rem; max-width: 42rem; }
+  /* Jean's answer card is light: keep its text dark on any slide colour */
+  .slide .jean-answer p, .slide .jean-answer .jean-text { color: var(--ink); }
+  .slide .jean-answer .jean-asked, .slide .jean-answer .jean-sources, .slide .jean-answer .jean-note { color: var(--ink-soft); }
+  .slide .jean-answer .jean-text.is-thinking { color: var(--ink-soft); }
+  .slide .jean-answer a { color: var(--accent); }
+  /* the ask slide: an answer never pushes the headline off screen */
+  #the-ask h1 { font-size: clamp(2.4rem, 5vw, 4.4rem); margin-bottom: .6rem; }
+  #the-ask .in > .fine { display: none; }
+  .ask .jean-answer { max-height: 36svh; overflow-y: auto; margin-top: 1rem; }
+  .ask { margin-top: 1.4rem; max-width: 46rem; }
   .ask .jean-chip { color: var(--on); border-color: oklch(98% 0.008 85 / .35); background: transparent; }
   .jean-version { font-size: .85rem; opacity: .8; margin-top: .9rem; }
   .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -450,7 +459,7 @@
     </div>
   </section>
 
-  <section id="the-ask" class="slide coral" data-title="The ask">
+  <section id="the-ask" class="slide sea" data-title="The ask">
     <div class="in">
       <p class="eyebrow">The ask</p>
       <h1>$1.5M pre-seed</h1>
@@ -515,7 +524,7 @@
   var wheelLock = 0;
   deck.addEventListener("wheel", function (e) {
     if (stacked() || Math.abs(e.deltaY) < Math.abs(e.deltaX)) return;
-    if (e.target.closest && e.target.closest("details.more .body")) return;
+    if (e.target.closest && e.target.closest("details.more .body, .jean-answer, .jean-panel")) return;
     e.preventDefault();
     if (Date.now() - wheelLock < 650 || Math.abs(e.deltaY) < 8) return;
     wheelLock = Date.now();
