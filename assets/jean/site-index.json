@@ -1,7 +1,7 @@
 {
  "version": 1,
  "site": "https://myasolutions.org",
- "generated": "2026-12-17T18:50:29Z",
+ "generated": "2026-12-25T21:22:59Z",
  "pages": [
   {
    "path": "index.html",
@@ -57,6 +57,11 @@
    "path": "evidence/reports.html",
    "title": "Methodology reports — Evidence",
    "description": "Every methodology report, recorded case and public repository behind mYa Solutions' claims — cybersecurity, education, robotics, marine, medicine and navigation — in one place, with how to reproduce or request the raw data."
+  },
+  {
+   "path": "evidence/proof.html",
+   "title": "Proof, on video — Evidence",
+   "description": "Every test of Jean, on camera and in date order: cyber defense, robotic and underwater simulations, an industrial arm, a drone in a forest she had never seen, and phones that keep working with no signal. Each with its limits and where to check it."
   },
   {
    "path": "evidence/become-a-believer.html",
@@ -187,6 +192,38 @@
    "text": "Don't take our word for it.\nEvery number on this site is documented, reproducible and published. Run the tests yourself.\n92.3%\nAPT-class attacks blocked — APT28 5/5, APT29 4/5, FIN7 3/3\n0\nfalse positives across 110 benign requests\n~1.07ns\nper safety check, on-device — about three clock cycles\n8,906\ntests passing in the public repo — run every one yourself\nRead the methodology\nRun the tests yourself"
   },
   {
+   "id": "proof-on-video",
+   "path": "index.html",
+   "page": "mYa Solutions — Private, local intelligence",
+   "heading": "Proof, on video",
+   "summary": "Proof, on video: every test of Jean in date order, from cyber defense and simulations to a real industrial arm, phones that work with no signal, and a simulated drone flying a forest it had never seen, each with its limits.",
+   "text": "Proof, on video\nEvery test, in order\nJean moving a UR12e industrial arm\nPhysical · Oct–Nov 2026\nA real industrial arm.\nPlain-English orders, a person in the cell, refusals with reasons.\nWatch →\nProject Henson in the Oakland hills\nField · Dec 2026\nJean to Jean, no signal.\nPhones in Airplane Mode, LoRa radio, a signed black box.\nWatch →\nJean flying a simulated drone through a forest\nAir · simulated · Dec 2026\nA forest she'd never seen.\nOne depth camera, no map, 66 m in 1:05, nothing touched.\nWatch →"
+  },
+  {
+   "id": "a-real-industrial-arm",
+   "path": "index.html",
+   "page": "mYa Solutions — Private, local intelligence",
+   "heading": "A real industrial arm.",
+   "summary": "Jean moving a UR12e industrial arm Physical · Oct–Nov 2026  Plain-English orders, a person in the cell, refusals with reasons. Watch →",
+   "text": "Jean moving a UR12e industrial arm\nPhysical · Oct–Nov 2026\nA real industrial arm.\nPlain-English orders, a person in the cell, refusals with reasons.\nWatch →"
+  },
+  {
+   "id": "jean-to-jean-no-signal",
+   "path": "index.html",
+   "page": "mYa Solutions — Private, local intelligence",
+   "heading": "Jean to Jean, no signal.",
+   "summary": "Project Henson in the Oakland hills Field · Dec 2026  Phones in Airplane Mode, LoRa radio, a signed black box. Watch →",
+   "text": "Project Henson in the Oakland hills\nField · Dec 2026\nJean to Jean, no signal.\nPhones in Airplane Mode, LoRa radio, a signed black box.\nWatch →"
+  },
+  {
+   "id": "a-forest-she-d-never-seen",
+   "path": "index.html",
+   "page": "mYa Solutions — Private, local intelligence",
+   "heading": "A forest she'd never seen.",
+   "summary": "Jean flying a simulated drone through a forest Air · simulated · Dec 2026  One depth camera, no map, 66 m in 1:05, nothing touched. Watch →",
+   "text": "Jean flying a simulated drone through a forest\nAir · simulated · Dec 2026\nA forest she'd never seen.\nOne depth camera, no map, 66 m in 1:05, nothing touched.\nWatch →"
+  },
+  {
    "id": "impact",
    "path": "index.html",
    "page": "mYa Solutions — Private, local intelligence",
@@ -265,6 +302,14 @@
    "heading": "BethanyShell, in motion.",
    "summary": "See it work  A walkthrough of the engine — how it reads a threat, reasons about it, and responds, all on the box, in real time. Walkthrough video coming soon",
    "text": "See it work\nBethanyShell, in motion.\nA walkthrough of the engine — how it reads a threat, reasons about it, and responds, all on the box, in real time.\nWalkthrough video coming soon"
+  },
+  {
+   "id": "security-in-the-field",
+   "path": "products/bethanyshell.html",
+   "page": "BethanyShell — Security that never leaves your building",
+   "heading": "Security that travels: the black box.",
+   "summary": "Security in the field: the black box. In Project Henson every decision Jean made on a phone was written to a SHA-256 hash-chained log and exported with the device's own Ed25519 signature, so a changed, removed or reordered line breaks the chain. The owner holds the keys.",
+   "text": "Lines from a real export; the edit is staged to show tampering.\nDec 2026 · Project Henson\nSecurity that travels: the black box.\nIn the field, every decision Jean makes goes into a black box on the device: each line chained to the one before, the export signed with the device's own key. Change one line and the chain breaks. The owner holds the keys; we hold none.\nHenson and the black box, on video"
   },
   {
    "id": "report",
@@ -464,7 +509,7 @@
    "page": "Jean for Robotics — mYa Solutions",
    "heading": "Then we put Jean on real hardware. Every number has its raw file.",
    "summary": "On a real arm. For four weeks, 23 October to 19 November 2026, Jean drove a Universal Robots UR12e industrial arm with real cameras, a real gripper and a person in the cell. Two physical test reports record it, and a script recomputes every figure from the raw logs. 0 of 30 moves made on a frame that failed a perception gate; let go 1.3 s after arming when a person took a mug; 42 of 47 arm signals at the card table completed; 26 unsafe or impossible commands refused in 40 hours of arm logs, each with its cause. Honest limits: hand-eye calibration reached 5.98 mm against a 3 mm target, the 72 ms stop timing was never saved to a file, and the sample sizes are small.",
-   "text": "On a real arm · Universal Robots UR12e · 23 Oct – 19 Nov 2026\nThen we put Jean on real hardware. Every number has its raw file.\nFor four weeks Jean drove an industrial arm with real cameras, a real gripper and a person in the cell. She tracked an instrument and refused to move on bad perception, handed a person a mug, and played cards at a table. Two physical test reports record it, and a script recomputes every figure from the logs.\n0 of 30\nMoves made on a camera frame that failed a perception gate. 25 frames refused, each with a stated cause\n1.3 s\nFrom watching for a hand-off to letting go, when a person took the mug at a 12.8 N pull\n42/47\nArm signals at the card table completed. The other 5 she stopped short and said why\n26\nUnsafe or impossible commands refused in 40 hours of arm logs, each naming its cause\nWhat was measured\nTest\nResult\nEvidence\nTracking with refusal, 24 Oct (PT-001)\nSettled within 0.41° on average, 0.63° worst; depth surface noise 0.551 mm\nRaw data\nHand-off, 15 Nov\nFive taught steps, each within 0.0021° of the taught pose; released on the person's pull\nRaw data\nCard table, 15–19 Nov\n35 blackjack plays and pieces of advice, 0 departures from basic strategy; 4 of 5 hole-card pairs read by her own camera\nRaw data\nThe arm's own logs, 15–19 Nov\n26 sessions, 40 hours at 20 Hz, no gap in the record longer than half a second\nRaw data\nStop path, 5 Nov\n72 ms worst case against a 2,000 ms requirement\nRecord only: shown on screen, never saved\nWhat the hardware did not show\nThe limits are in the reports, with the numbers.\nHand-eye calibration reached 5.98 mm against a 3 mm target, and the two calibration methods disagree by 128 mm. The 72 ms stop timing was never written to a file, so it stays record only. One operator, one arm, small samples: these are measured demonstrations, not a statistical qualification. Re-checking the logs also corrected PT-001's own count of refusals from 29 to 25. The arm has since been returned; the campaign is closed.\nRead the campaign report (PT-002)\nRead PT-001\nRequest repository access\nPDFs open in the browser · no registration · the raw logs, calibration files and the script that recomputes every figure are in a private repository, opened to reviewers on request."
+   "text": "On a real arm · Universal Robots UR12e · 23 Oct – 19 Nov 2026\nThen we put Jean on real hardware. Every number has its raw file.\nFor four weeks Jean drove an industrial arm with real cameras, a real gripper and a person in the cell. She tracked an instrument and refused to move on bad perception, handed a person a mug, and played cards at a table. Two physical test reports record it, and a script recomputes every figure from the logs.\nReal hardware: Universal Robots UR12e, sped up 1.5×.\nEvery test, on video →\n0 of 30\nMoves made on a camera frame that failed a perception gate. 25 frames refused, each with a stated cause\n1.3 s\nFrom watching for a hand-off to letting go, when a person took the mug at a 12.8 N pull\n42/47\nArm signals at the card table completed. The other 5 she stopped short and said why\n26\nUnsafe or impossible commands refused in 40 hours of arm logs, each naming its cause\nWhat was measured\nTest\nResult\nEvidence\nTracking with refusal, 24 Oct (PT-001)\nSettled within 0.41° on average, 0.63° worst; depth surface noise 0.551 mm\nRaw data\nHand-off, 15 Nov\nFive taught steps, each within 0.0021° of the taught pose; released on the person's pull\nRaw data\nCard table, 15–19 Nov\n35 blackjack plays and pieces of advice, 0 departures from basic strategy; 4 of 5 hole-card pairs read by her own camera\nRaw data\nThe arm's own logs, 15–19 Nov\n26 sessions, 40 hours at 20 Hz, no gap in the record longer than half a second\nRaw data\nStop path, 5 Nov\n72 ms worst case against a 2,000 ms requirement\nRecord only: shown on screen, never saved\nWhat the hardware did not show\nThe limits are in the reports, with the numbers.\nHand-eye calibration reached 5.98 mm against a 3 mm target, and the two calibration methods disagree by 128 mm. The 72 ms stop timing was never written to a file, so it stays record only. One operator, one arm, small samples: these are measured demonstrations, not a statistical qualification. Re-checking the logs also corrected PT-001's own count of refusals from 29 to 25. The arm has since been returned; the campaign is closed.\nRead the campaign report (PT-002)\nRead PT-001\nRequest repository access\nPDFs open in the browser · no registration · the raw logs, calibration files and the script that recomputes every figure are in a private repository, opened to reviewers on request."
   },
   {
    "id": "substrate",
@@ -603,6 +648,14 @@
    "text": "Who this is for\nBuilt for the deep, where you can't send a person to check.\nSubsea & Offshore\nControl on measured physics\nStation-keeping and depth-hold derived from the vehicle's own measured drag and buoyancy — not a policy trained in a pool that may not match your hull.\nDefense & Maritime\nDeterministic, auditable\nEvery control decision traces to a measured constant. Three runs within 1% means the behavior is repeatable — the precondition for trust in an environment you can't observe directly.\nResearchers\nHonest boundaries\nWe publish what we couldn't measure and why, the harness that lied, and the corrections that followed. The record is built to survive a hostile reader.\nInvestors\nSubsea without the training moat\nA second physical domain proven by the same small team, the same architecture — evidence that each new domain costs less than the last."
   },
   {
+   "id": "on-video",
+   "path": "products/marine.html",
+   "page": "Marine — Physical Intelligence",
+   "heading": "Station keeping, on video.",
+   "summary": "Marine, on video: the software-in-the-loop run, Jean holding a simulated 6-DOF underwater vehicle on station, with telemetry.",
+   "text": "Software-in-the-loop simulation.\nAug – Sep 2026 · simulated · TRL 4\nStation keeping, on video.\nThe software-in-the-loop run, with its telemetry: the vehicle held on station, no learned policy. A simulation; the physical vehicle comes next with our subsea partner.\nEvery test, on video"
+  },
+  {
    "id": "get-in-touch",
    "path": "products/marine.html",
    "page": "Marine — Physical Intelligence",
@@ -651,6 +704,14 @@
    "text": "Who this is for\nBuilt for ground autonomy that has to explain itself.\nFleet & Logistics\nRouting you can audit\nEvery route decision is a traceable evaluation over the real road graph — not a probability from a model you can't inspect. When a route is chosen, you can see why.\nDefense & Ground Systems\nNo training-data dependency\nDeterministic navigation reasons over the network it's given — no need to have driven the terrain a million times first. Critical where the map is new and the data is thin.\nResearchers\nReasoning, not black boxes\nZero LLM calls in the cognitive path means the navigation logic is inspectable end to end — a deterministic search you can audit, not a weight you have to trust.\nInvestors\nA third domain, same engine\nArm, ocean, road — three physical domains from one architecture and one small team. Each new domain reusing the last is the whole thesis, made concrete."
   },
   {
+   "id": "in-the-field",
+   "path": "products/ground.html",
+   "page": "Ground — Physical Intelligence",
+   "heading": "In the field, with no signal.",
+   "summary": "Ground, in the field: Project Henson, December 2026. Jean on ordinary phones in Airplane Mode, coordinating Jean to Jean over LoRa radio, seeing what is ahead with the camera and routing out, with every decision in a signed black box. Radio tests ran under 600 ft.",
+   "text": "Dec 2026 · field · TRL 6\nIn the field, with no signal.\nProject Henson put Jean on phones in Airplane Mode in the Oakland hills: two Jeans finding each other over LoRa radio, the camera calling out what's ahead and how far, every decision in a signed black box.\nProject Henson, on video"
+  },
+  {
    "id": "get-in-touch",
    "path": "products/ground.html",
    "page": "Ground — Physical Intelligence",
@@ -667,12 +728,20 @@
    "text": "Physical Intelligence · Air\nThe sky is next."
   },
   {
+   "id": "forest-flight",
+   "path": "products/air.html",
+   "page": "Air — Physical Intelligence",
+   "heading": "The first receipt: a forest she'd never seen.",
+   "summary": "The first receipt in the air, simulated, 22 December 2026: Jean flew a simulated quadcopter through Forest 01, a woodland she had never seen, with one forward depth camera and no map. 66 m in 1 minute 5 seconds, closest 97 cm against a 0.9 m margin, nothing touched, no training data. The physical flight on an F450 is next.",
+   "text": "Simulation, real time, Jean's own voice.\n22 Dec 2026 · simulated · TRL 4\nThe first receipt: a forest she'd never seen.\nOne forward depth camera, no map of the trees, Jean narrating as she goes. 66 m in 1:05, closest 97 cm against a 0.9 m margin, nothing touched, no training data. It's a simulation (Forest 01 by Spore Dynamics); the same flight on a physical F450 is next.\nEvery test, on video"
+  },
+  {
    "id": "one-architecture-now-taking-to-the-air",
    "path": "products/air.html",
    "page": "Air — Physical Intelligence",
    "heading": "One architecture, now taking to the air.",
    "summary": "On the horizon  We've proven the same reasoning engine across a robotic arm, an underwater vehicle, and a road network — three physics regimes, one mind, no retraining between them. Aerial is the natural next domain: dynamic, unforgiving, …",
-   "text": "On the horizon\nOne architecture, now taking to the air.\nWe've proven the same reasoning engine across a robotic arm, an underwater vehicle, and a road network — three physics regimes, one mind, no retraining between them. Aerial is the natural next domain: dynamic, unforgiving, and exactly the kind of problem architectural reasoning is built for.\nWhen the receipt exists, it will be published here in full — the honest boundaries included, like every domain before it.\nExplore what's proven\nInvestor briefing →\n← Ground\nAll domains\nRobotics →"
+   "text": "On the horizon\nOne architecture, now taking to the air.\nWe've proven the same reasoning engine across a robotic arm, an underwater vehicle, and a road network — three physics regimes, one mind, no retraining between them. Aerial is the natural next domain: dynamic, unforgiving, and exactly the kind of problem architectural reasoning is built for.\nThe first receipt is above, in simulation. The physical one will be published here in full when it exists — the honest boundaries included, like every domain before it.\nExplore what's proven\nInvestor briefing →\n← Ground\nAll domains\nRobotics →"
   },
   {
    "id": "arrival",
@@ -873,6 +942,134 @@
    "heading": "Ask for the raw data, or watch it work.",
    "summary": "Go further  Independent verification JSON trial reports and benchmark outputs. Tell us which domain and what you want to check.",
    "text": "Go further\nAsk for the raw data, or watch it work.\nIndependent verification\nJSON trial reports and benchmark outputs.\nTell us which domain and what you want to check. We send the raw data, not a summary of it.\nRequest raw data\nSends to ir@myasolutions.org · we respond personally\nThe film\nBecome a Believer.\nSee what's possible. The film is almost ready.\nGo to the film"
+  },
+  {
+   "id": "arrival",
+   "path": "evidence/proof.html",
+   "page": "Proof, on video — Evidence",
+   "heading": "Every claim, on camera.",
+   "summary": "Evidence · Proof, on video. Every claim, on camera. From May to December 2026 the same engine, Jean, was tested on a desk, in simulation, on an industrial arm, on phones with no signal and on a drone in a forest she had never seen. Each test answered the next question a buyer or investor asks, and each is shown here in date order with its limits and where to check it.",
+   "text": "Evidence · Proof, on video\nEvery claim, on camera."
+  },
+  {
+   "id": "ladder",
+   "path": "evidence/proof.html",
+   "page": "Proof, on video — Evidence",
+   "heading": "Every test retired a risk. In this order.",
+   "summary": "The ladder of proof, in date order. May 2026: does it defend itself? Built-in cybersecurity blocked 92.3% of APT-class attacks in MITRE CALDERA simulations with 0 false positives. June 2026: does it think without the cloud? A robotic simulation, every decision made on the machine, 4 of 4 impossible tasks refused, zero false successes. August–September 2026: does it control a body? An underwater vehicle held on station in simulation for up to 363 seconds. October–November 2026: does it see, understand and act? A real Universal Robots UR12e industrial arm. November 2026: does it run on any device? Mac, workstation, iPad, and an iPhone app live in the App Store. December 2026: does it work where signal is denied? Project Henson, phones in Airplane Mode coordinating over LoRa radio, with a signed black box. 18 December: Jean installed on a body and checked it before it moved. 22 December: a simulated drone flew a forest it had never seen. Next: coordinated movement in the field, on physical hardware.",
+   "text": "The ladder\nEvery test retired a risk. In this order.\nTRL is our own assessment on NASA's technology readiness scale: 4 is proven in simulation or the lab, 5 on real hardware in the lab, 6 a working system in a real setting.\nWhen\nThe question\nWhat answered it\nTRL\nMay 2026\nDoes it defend itself?\n92.3% of APT-class attacks blocked, 0 false positives\n4\nJun 2026\nDoes it think without the cloud?\nRobotic simulation: 4 of 4 impossible tasks refused, 0 false successes\n4\nAug–Sep 2026\nCan it control a body?\nUnderwater vehicle held on station in simulation\n4\nOct–Nov 2026\nDoes it see, understand and act?\nA real UR12e industrial arm, a person in the cell\n5\nDec 2026\nDoes it work where signal is denied?\nProject Henson: phones in Airplane Mode, LoRa radio\n6\nDec 2026\nIs it private, safe and auditable?\nA signed, hash-chained black box\n6\n18 Dec 2026\nCan it put itself on a body, safely?\nPair, size up, safety spin-up before anything moves\n4\n22 Dec 2026\nCan it fly somewhere it has never seen?\nA simulated drone through Forest 01, one depth camera, no map\n4\nNext\nCoordinated movement in the field\nOne person directing drones and robots together, on physical hardware\n—"
+  },
+  {
+   "id": "first-proofs",
+   "path": "evidence/proof.html",
+   "page": "Proof, on video — Evidence",
+   "heading": "First, prove the mind. Then give it a body.",
+   "summary": "Chapter 1 · On a desk and in simulation  92.3% APT-class attacks blocked · 0 false positives in 110 benign requests May 2026 · TRL 4 · Cyber defense Does it defend itself? Before Jean touched anything physical, her security layer faced sim…",
+   "text": "Chapter 1 · On a desk and in simulation\nFirst, prove the mind. Then give it a body.\n92.3%\nAPT-class attacks blocked · 0 false positives in 110 benign requests\nMay 2026 · TRL 4 · Cyber defense\nDoes it defend itself?\nBefore Jean touched anything physical, her security layer faced simulated nation-state playbooks in MITRE CALDERA.\n92.3% of APT-class attack steps blocked\n0 false positives across 110 benign requests\nAbout 1.07 ns per safety check\nIt runs on the Mac today. Moving it onto every device is in progress.\nBethanyShell and the public repository\nSimulation: ROS 2, MoveIt 2, Gazebo. Jean supplies the decisions.\nJune 2026 · TRL 4 · Robotics, simulated\nDoes it think without the cloud?\nEvery decision made on the machine. The hardest test was the ones she shouldn't try.\n4 of 4 impossible tasks refused, each with a reason\n0 false successes across every run\nRobotics, with the methodology\nSoftware-in-the-loop simulation, Phase 3 telemetry.\nAug – Sep 2026 · TRL 4 · Marine, simulated\nCan it control a body?\nHold an underwater vehicle still against the current, with no learned policy.\nUp to 363 s on station against a 120 s criterion\nMedian drift 0.042 m\n5 of 5 designed fails called correctly\nA simulation. The physical vehicle comes next, with our subsea partner.\nMarine, with every defect we found"
+  },
+  {
+   "id": "defense",
+   "path": "evidence/proof.html",
+   "page": "Proof, on video — Evidence",
+   "heading": "Does it defend itself?",
+   "summary": "May 2026, cyber defense, TRL 4. Jean's built-in security layer, BethanyShell, blocked 92.3% of APT-class attack steps in MITRE CALDERA adversary simulations, with 0 false positives across 110 benign requests and about 1.07 nanoseconds per safety check. It runs on the Mac today; running it on every device is in progress. The repository is public.",
+   "text": "92.3%\nAPT-class attacks blocked · 0 false positives in 110 benign requests\nMay 2026 · TRL 4 · Cyber defense\nDoes it defend itself?\nBefore Jean touched anything physical, her security layer faced simulated nation-state playbooks in MITRE CALDERA.\n92.3% of APT-class attack steps blocked\n0 false positives across 110 benign requests\nAbout 1.07 ns per safety check\nIt runs on the Mac today. Moving it onto every device is in progress.\nBethanyShell and the public repository"
+  },
+  {
+   "id": "robotics-sim",
+   "path": "evidence/proof.html",
+   "page": "Proof, on video — Evidence",
+   "heading": "Does it think without the cloud?",
+   "summary": "June 2026, robotics simulation, TRL 4. In a ROS 2, MoveIt 2 and Gazebo simulation, Jean supplied the reasoning for a robotic arm: which grasp to try, how to adjust, when to refuse. Four tasks were designed to be physically impossible and she refused all four, with reasons, and never reported a success she had not earned.",
+   "text": "Simulation: ROS 2, MoveIt 2, Gazebo. Jean supplies the decisions.\nJune 2026 · TRL 4 · Robotics, simulated\nDoes it think without the cloud?\nEvery decision made on the machine. The hardest test was the ones she shouldn't try.\n4 of 4 impossible tasks refused, each with a reason\n0 false successes across every run\nRobotics, with the methodology"
+  },
+  {
+   "id": "marine-sim",
+   "path": "evidence/proof.html",
+   "page": "Proof, on video — Evidence",
+   "heading": "Can it control a body?",
+   "summary": "August to September 2026, marine simulation, TRL 4. Jean held a simulated 6-DOF underwater vehicle on station, within half a metre of depth and a metre of drift, for up to 363 seconds against a 120 second criterion, median drift 0.042 m, and refused five of five designed fails. This is a software-in-the-loop simulation, not physical hardware.",
+   "text": "Software-in-the-loop simulation, Phase 3 telemetry.\nAug – Sep 2026 · TRL 4 · Marine, simulated\nCan it control a body?\nHold an underwater vehicle still against the current, with no learned policy.\nUp to 363 s on station against a 120 s criterion\nMedian drift 0.042 m\n5 of 5 designed fails called correctly\nA simulation. The physical vehicle comes next, with our subsea partner.\nMarine, with every defect we found"
+  },
+  {
+   "id": "bodies",
+   "path": "evidence/proof.html",
+   "page": "Proof, on video — Evidence",
+   "heading": "Real hardware, then any body.",
+   "summary": "Chapter 2 · Bodies  Real hardware: Universal Robots UR12e, sped up 1.5×. 23 Oct – 19 Nov 2026 · TRL 5 · Physical Does it see, understand and act?",
+   "text": "Chapter 2 · Bodies\nReal hardware, then any body.\nReal hardware: Universal Robots UR12e, sped up 1.5×.\n23 Oct – 19 Nov 2026 · TRL 5 · Physical\nDoes it see, understand and act?\nAn industrial arm, real cameras, a person in the cell, orders in plain English.\n0 of 30 moves made on a frame that failed a perception gate\nLet go 1.3 s after a person took the mug\n26 unsafe or impossible commands refused, each naming its cause\nCalibration reached 5.98 mm against a 3 mm target; one operator, small samples. It's all in the reports.\nThe arm campaign, with raw data\nSped up 3×. Pairing address and code blurred.\n18 Dec 2026 · TRL 4 · Any body\nCan it put itself on a body, safely?\nNo integration team. Pair with a code, and Jean works out what she's been given.\nSizes up firmware, motors, cameras, battery and failsafes\nAsks before it moves: \"Area clear and props safe?\"\nSafety spin-up, every rotor, one at a time\nThe body here is an ArduPilot simulator. Jean runs on a Raspberry Pi 5.\nSimulation, real time, Jean's own voice. Forest 01 by Spore Dynamics.\n22 Dec 2026 · TRL 4 · Air, simulated\nCan it fly somewhere it has never seen?\nOne depth camera looking forward. No map of the trees. She narrates as she goes: \"I can't see it anymore, but I remember it's there.\"\n66 m in 1:05, real time\nClosest 97 cm against a 0.9 m margin; nothing touched\nHer own map: up to 7,330 points. No training data\nA simulation. Next: the same flight on a physical F450.\nAir"
+  },
+  {
+   "id": "arm",
+   "path": "evidence/proof.html",
+   "page": "Proof, on video — Evidence",
+   "heading": "Does it see, understand and act?",
+   "summary": "23 October to 19 November 2026, physical, TRL 5. Jean drove a real Universal Robots UR12e industrial arm with real cameras, a real gripper and a person in the cell. 0 of 30 moves made on a camera frame that failed a perception gate; let go 1.3 s after arming when a person took a mug; 42 of 47 arm signals at the card table completed; 26 unsafe or impossible commands refused in 40 hours of logs, each with its cause. Limits: hand-eye calibration reached 5.98 mm against a 3 mm target, the 72 ms stop timing was never saved to a file, and the samples are small.",
+   "text": "Real hardware: Universal Robots UR12e, sped up 1.5×.\n23 Oct – 19 Nov 2026 · TRL 5 · Physical\nDoes it see, understand and act?\nAn industrial arm, real cameras, a person in the cell, orders in plain English.\n0 of 30 moves made on a frame that failed a perception gate\nLet go 1.3 s after a person took the mug\n26 unsafe or impossible commands refused, each naming its cause\nCalibration reached 5.98 mm against a 3 mm target; one operator, small samples. It's all in the reports.\nThe arm campaign, with raw data"
+  },
+  {
+   "id": "install",
+   "path": "evidence/proof.html",
+   "page": "Proof, on video — Evidence",
+   "heading": "Can it put itself on a body, safely?",
+   "summary": "18 December 2026, TRL 4. Putting Jean on a body. From a phone, Jean paired with a computer on the body using a six-digit code, sized it up (its firmware, motors, cameras, battery, settings and failsafes), asked whether the area was clear and the props safe, and spun up every rotor one at a time before anything could fly. The body was an ArduPilot simulator; Jean ran on a Raspberry Pi 5. The address and code are blurred.",
+   "text": "Sped up 3×. Pairing address and code blurred.\n18 Dec 2026 · TRL 4 · Any body\nCan it put itself on a body, safely?\nNo integration team. Pair with a code, and Jean works out what she's been given.\nSizes up firmware, motors, cameras, battery and failsafes\nAsks before it moves: \"Area clear and props safe?\"\nSafety spin-up, every rotor, one at a time\nThe body here is an ArduPilot simulator. Jean runs on a Raspberry Pi 5."
+  },
+  {
+   "id": "forest",
+   "path": "evidence/proof.html",
+   "page": "Proof, on video — Evidence",
+   "heading": "Can it fly somewhere it has never seen?",
+   "summary": "22 December 2026, TRL 4, simulated. Jean flew a simulated quadcopter through Forest 01, a woodland she had never seen, with one forward depth camera and no map of the trees. She built her own map as she flew, up to 7,330 points, and planned through the gaps, keeping 0.9 m from anything. 66 m to the bench in 1 minute 5 seconds; the closest she came was 97 cm; nothing touched; no training data. She remembered a branch after it left her camera's view. Forest 01 is a published simulation environment from Spore Dynamics; the physical flight is next.",
+   "text": "Simulation, real time, Jean's own voice. Forest 01 by Spore Dynamics.\n22 Dec 2026 · TRL 4 · Air, simulated\nCan it fly somewhere it has never seen?\nOne depth camera looking forward. No map of the trees. She narrates as she goes: \"I can't see it anymore, but I remember it's there.\"\n66 m in 1:05, real time\nClosest 97 cm against a 0.9 m margin; nothing touched\nHer own map: up to 7,330 points. No training data\nA simulation. Next: the same flight on a physical F450.\nAir"
+  },
+  {
+   "id": "henson",
+   "path": "evidence/proof.html",
+   "page": "Proof, on video — Evidence",
+   "heading": "Jean to Jean, when the network is gone.",
+   "summary": "Chapter 3, teams with no signal: Project Henson, December 2026, TRL 6. Jean on ordinary phones and an iPad in Airplane Mode, coordinating Jean to Jean over LoRa radio: finding a teammate, marking hazards, routing out, seeing obstacles with the camera. Messages travel sealed and the relays can't read them. Every decision goes into a signed, hash-chained black box. Five field tests from 8 to 12 December, then a 41-minute wildfire run; the black box held 197 entries with the chain intact. Radio tests ran under 600 ft; range, relays and long battery life are still to test.",
+   "text": "Chapter 3 · Teams with no signal · Project Henson\nJean to Jean, when the network is gone.\nHenson wasn't on the plan. It began as a way to test Jean on a phone and became the proof that two Jeans can coordinate with no cell, no internet and no cloud, and keep a record anyone can check.\niPhone, Airplane Mode. Sped up.\n8 – 14 Dec 2026 · TRL 6 · Field\nDoes it work where signal is denied?\nTwo phones, two Jeans, LoRa radios and nothing else. They find each other, share pins and warnings, and send the decision, not the data.\nFive field tests, 8–12 Dec, then a 41-minute wildfire run\nMessages sealed (AES-256-GCM); relays can't read them\nGuided a searcher to 19 ft of a lost phone, at night\nRadio tests ran under 600 ft. Range, relays and long battery life are still to test.\nThe Henson slide show\niPhone, walking the Oakland hills with Eyes on.\nDec 2026 · Field\nEyes, with no signal.\nThe phone's camera becomes Jean's: what's ahead, how far, and how steep. \"A shrub, 17 ft ahead,\" then 13, then the way around it.\nLines from a real export; the edit is staged to show what tampering looks like.\nDec 2026 · TRL 6 · Auditable\nTrust you can check.\nEvery decision is written to a black box on the device. Each line carries the hash of the one before, and the export is signed with the device's own key.\nSHA-256 chained, Ed25519 signed\n197 entries, chain intact (14 Dec export)\nThe owner holds the keys. We hold none.\nThe evidence page and the open checker"
+  },
+  {
+   "id": "henson-team",
+   "path": "evidence/proof.html",
+   "page": "Proof, on video — Evidence",
+   "heading": "Does it work where signal is denied?",
+   "summary": "Project Henson, December 2026. On an iPhone in Airplane Mode, a 41-minute wildfire run: Jean found a teammate over a LoRa radio link and guided the way, all on the phone.",
+   "text": "iPhone, Airplane Mode. Sped up.\n8 – 14 Dec 2026 · TRL 6 · Field\nDoes it work where signal is denied?\nTwo phones, two Jeans, LoRa radios and nothing else. They find each other, share pins and warnings, and send the decision, not the data.\nFive field tests, 8–12 Dec, then a 41-minute wildfire run\nMessages sealed (AES-256-GCM); relays can't read them\nGuided a searcher to 19 ft of a lost phone, at night\nRadio tests ran under 600 ft. Range, relays and long battery life are still to test.\nThe Henson slide show"
+  },
+  {
+   "id": "eyes",
+   "path": "evidence/proof.html",
+   "page": "Proof, on video — Evidence",
+   "heading": "Eyes, with no signal.",
+   "summary": "Project Henson, Eyes: Jean uses the phone's camera to see what is ahead and how far, for example a shrub at 17 feet, then 13, and the slope of the ground, offline.",
+   "text": "iPhone, walking the Oakland hills with Eyes on.\nDec 2026 · Field\nEyes, with no signal.\nThe phone's camera becomes Jean's: what's ahead, how far, and how steep. \"A shrub, 17 ft ahead,\" then 13, then the way around it."
+  },
+  {
+   "id": "blackbox",
+   "path": "evidence/proof.html",
+   "page": "Proof, on video — Evidence",
+   "heading": "Trust you can check.",
+   "summary": "The black box: every decision Jean makes in the field is written to a log on the device. Each entry is SHA-256 chained to the one before, and exports are signed with the device's own Ed25519 key, so changing, removing or reordering a line breaks the chain. The 14 December export held 197 entries with the chain intact. The owner holds the keys; mYa Solutions holds none.",
+   "text": "Lines from a real export; the edit is staged to show what tampering looks like.\nDec 2026 · TRL 6 · Auditable\nTrust you can check.\nEvery decision is written to a black box on the device. Each line carries the hash of the one before, and the export is signed with the device's own key.\nSHA-256 chained, Ed25519 signed\n197 entries, chain intact (14 Dec export)\nThe owner holds the keys. We hold none.\nThe evidence page and the open checker"
+  },
+  {
+   "id": "limits",
+   "path": "evidence/proof.html",
+   "page": "Proof, on video — Evidence",
+   "heading": "What hasn't happened yet.",
+   "summary": "What has not happened yet: the drone and rover runs are simulations, and the physical F450 flight is next; the marine vehicle is simulated; the humanoid has not been run; the cybersecurity layer runs on the Mac and is moving onto every device; the samples are small and the tests were run by the team that built Jean.",
+   "text": "Read this before you share it\nWhat hasn't happened yet.\nThe drone and the forest are simulated. The physical F450 flight is next.\nThe underwater vehicle is simulated. The real vehicle comes with our subsea partner.\nThe cybersecurity layer runs on the Mac today; every device is in progress.\nSmall samples, run by the team that built Jean. The reports say so, with the numbers."
+  },
+  {
+   "id": "go-further",
+   "path": "evidence/proof.html",
+   "page": "Proof, on video — Evidence",
+   "heading": "Methodology reports and raw data.",
+   "summary": "Check the work  Every domain, its criteria, and how to reproduce or request the raw files. Methodology reports See it live A working demo, or a conversation.",
+   "text": "Check the work\nMethodology reports and raw data.\nEvery domain, its criteria, and how to reproduce or request the raw files.\nMethodology reports\nSee it live\nA working demo, or a conversation.\nWe'll show you any of these running, offline, on the hardware it ran on.\nRequest a demo"
   },
   {
    "id": "arrival",
