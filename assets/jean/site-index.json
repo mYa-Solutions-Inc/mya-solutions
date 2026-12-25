@@ -1,7 +1,7 @@
 {
  "version": 1,
  "site": "https://myasolutions.org",
- "generated": "2026-12-25T21:22:59Z",
+ "generated": "2026-12-25T21:29:58Z",
  "pages": [
   {
    "path": "index.html",
@@ -965,7 +965,7 @@
    "page": "Proof, on video — Evidence",
    "heading": "First, prove the mind. Then give it a body.",
    "summary": "Chapter 1 · On a desk and in simulation  92.3% APT-class attacks blocked · 0 false positives in 110 benign requests May 2026 · TRL 4 · Cyber defense Does it defend itself? Before Jean touched anything physical, her security layer faced sim…",
-   "text": "Chapter 1 · On a desk and in simulation\nFirst, prove the mind. Then give it a body.\n92.3%\nAPT-class attacks blocked · 0 false positives in 110 benign requests\nMay 2026 · TRL 4 · Cyber defense\nDoes it defend itself?\nBefore Jean touched anything physical, her security layer faced simulated nation-state playbooks in MITRE CALDERA.\n92.3% of APT-class attack steps blocked\n0 false positives across 110 benign requests\nAbout 1.07 ns per safety check\nIt runs on the Mac today. Moving it onto every device is in progress.\nBethanyShell and the public repository\nSimulation: ROS 2, MoveIt 2, Gazebo. Jean supplies the decisions.\nJune 2026 · TRL 4 · Robotics, simulated\nDoes it think without the cloud?\nEvery decision made on the machine. The hardest test was the ones she shouldn't try.\n4 of 4 impossible tasks refused, each with a reason\n0 false successes across every run\nRobotics, with the methodology\nSoftware-in-the-loop simulation, Phase 3 telemetry.\nAug – Sep 2026 · TRL 4 · Marine, simulated\nCan it control a body?\nHold an underwater vehicle still against the current, with no learned policy.\nUp to 363 s on station against a 120 s criterion\nMedian drift 0.042 m\n5 of 5 designed fails called correctly\nA simulation. The physical vehicle comes next, with our subsea partner.\nMarine, with every defect we found"
+   "text": "Chapter 1 · On a desk and in simulation\nFirst, prove the mind. Then give it a body.\n92.3%\nAPT-class attacks blocked · 0 false positives in 110 benign requests\nMay 2026 · TRL 4 · Cyber defense\nDoes it defend itself?\nBefore Jean touched anything physical, her security layer faced simulated nation-state playbooks in MITRE CALDERA.\n92.3% of APT-class attack steps blocked\n0 false positives across 110 benign requests\nAbout 1.07 ns per safety check\nIt runs on the Mac today. Moving it onto every device is in progress.\nBethanyShell and the public repository\nSoftware-in-the-loop simulation, Phase 3 telemetry.\nAug – Sep 2026 · TRL 4 · Marine, simulated\nCan it control a body?\nHold an underwater vehicle still against the current, with no learned policy.\nUp to 363 s on station against a 120 s criterion\nMedian drift 0.042 m\n5 of 5 designed fails called correctly\nA simulation. The physical vehicle comes next, with our subsea partner.\nMarine, with every defect we found"
   },
   {
    "id": "defense",
@@ -974,14 +974,6 @@
    "heading": "Does it defend itself?",
    "summary": "May 2026, cyber defense, TRL 4. Jean's built-in security layer, BethanyShell, blocked 92.3% of APT-class attack steps in MITRE CALDERA adversary simulations, with 0 false positives across 110 benign requests and about 1.07 nanoseconds per safety check. It runs on the Mac today; running it on every device is in progress. The repository is public.",
    "text": "92.3%\nAPT-class attacks blocked · 0 false positives in 110 benign requests\nMay 2026 · TRL 4 · Cyber defense\nDoes it defend itself?\nBefore Jean touched anything physical, her security layer faced simulated nation-state playbooks in MITRE CALDERA.\n92.3% of APT-class attack steps blocked\n0 false positives across 110 benign requests\nAbout 1.07 ns per safety check\nIt runs on the Mac today. Moving it onto every device is in progress.\nBethanyShell and the public repository"
-  },
-  {
-   "id": "robotics-sim",
-   "path": "evidence/proof.html",
-   "page": "Proof, on video — Evidence",
-   "heading": "Does it think without the cloud?",
-   "summary": "June 2026, robotics simulation, TRL 4. In a ROS 2, MoveIt 2 and Gazebo simulation, Jean supplied the reasoning for a robotic arm: which grasp to try, how to adjust, when to refuse. Four tasks were designed to be physically impossible and she refused all four, with reasons, and never reported a success she had not earned.",
-   "text": "Simulation: ROS 2, MoveIt 2, Gazebo. Jean supplies the decisions.\nJune 2026 · TRL 4 · Robotics, simulated\nDoes it think without the cloud?\nEvery decision made on the machine. The hardest test was the ones she shouldn't try.\n4 of 4 impossible tasks refused, each with a reason\n0 false successes across every run\nRobotics, with the methodology"
   },
   {
    "id": "marine-sim",
