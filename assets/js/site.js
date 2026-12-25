@@ -35,6 +35,7 @@
       { label: "Pricing", href: "products/pricing.html" }
     ]},
     { name: "Evidence", items: [
+      { label: "Proof, on video", href: "evidence/proof.html" },
       { label: "Methodology reports", href: "evidence/reports.html" },
       { label: "Public repository ↗", href: REPO, external: true },
       { label: "Become a Believer (film)", href: "evidence/become-a-believer.html" }
@@ -60,7 +61,7 @@
       ["Robotics", "products/robotics.html"], ["Marine", "products/marine.html"], ["Ground", "products/ground.html"],
       ["Air (soon)", "products/air.html"], ["Pricing", "products/pricing.html"] ] },
     { h: "Evidence", items: [
-      ["Methodology reports", "evidence/reports.html"], ["Public repository ↗", REPO],
+      ["Proof, on video", "evidence/proof.html"], ["Methodology reports", "evidence/reports.html"], ["Public repository ↗", REPO],
       ["Become a Believer", "evidence/become-a-believer.html"] ] },
     { h: "Impact", items: [
       ["Giving Back", "impact/giving.html"], ["B Corp & the M-class share", "impact/b-corp.html"],
