@@ -64,6 +64,7 @@
       <div class="table-wrap"><table class="table">
         <thead><tr><th>When</th><th>The question</th><th>What answered it</th><th>TRL</th></tr></thead>
         <tbody>
+          <tr><td>Mar 2026</td><td>Can it navigate a real road network?</td><td><a href="#navigation">Oakland: 5,490 live route nodes, 0 LLM calls in the decision path</a></td><td>4</td></tr>
           <tr><td>May 2026</td><td>Does it defend itself?</td><td><a href="#defense">92.3% of APT-class attacks blocked, 0 false positives</a></td><td>4</td></tr>
           <tr><td>Jun 2026</td><td>Does it think without the cloud?</td><td><a href="../products/robotics.html">Robotic simulation: 4 of 4 impossible tasks refused, 0 false successes</a></td><td>4</td></tr>
           <tr><td>Aug–Sep 2026</td><td>Can it control a body?</td><td><a href="#marine-sim">Underwater vehicle held on station in simulation</a></td><td>4</td></tr>
@@ -86,6 +87,17 @@
         <h2 class="title">First, prove the mind. <span class="em">Then give it a body.</span></h2>
       </div>
       <div class="proof-list">
+
+        <article class="proof-item proof-item--rev" id="navigation" data-summary="March 2026, navigation simulation, TRL 4. Jean planned routes over a real Oakland road network, evaluating 5,490 live route nodes with zero LLM calls in the decision path: a deterministic search over the actual road graph, not a policy trained on driving demonstrations, re-routing as conditions changed.">
+          <div class="proof-media"><figure><div class="frame-16x9"><video class="proof-video" controls playsinline preload="none" poster="../media/proof/oakland-sil.jpg"><source src="../media/proof/oakland-sil.mp4" type="video/mp4"></video></div><figcaption>Simulation over the real Oakland road network.</figcaption></figure></div>
+          <div class="proof-copy">
+            <p class="proof-date">March 2026 · TRL 4 · Ground, simulated</p>
+            <h3>Can it navigate a real road network?</h3>
+            <p>Routes reasoned over the actual road graph, not drawn from millions of driving miles.</p>
+            <ul class="proof-facts"><li>5,490 live Oakland route nodes evaluated</li><li>0 LLM calls in the decision path</li><li>0 driving demonstrations used for training</li></ul>
+            <a class="link-arrow" href="../products/ground.html">Ground, with the methodology</a>
+          </div>
+        </article>
 
         <article class="proof-item" id="defense" data-summary="May 2026, cyber defense, TRL 4. Jean's built-in security layer, BethanyShell, blocked 92.3% of APT-class attack steps in MITRE CALDERA adversary simulations, with 0 false positives across 110 benign requests and about 1.07 nanoseconds per safety check. It runs on the Mac today; running it on every device is in progress. The repository is public.">
           <div class="proof-media"><div class="proof-nocam"><div><div class="big">92.3%</div><p class="fine" style="color:inherit;margin:.75rem 0 0">APT-class attacks blocked · 0 false positives in 110 benign requests</p></div></div></div>
