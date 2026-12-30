@@ -204,7 +204,7 @@
   }
 
   /* slide 3: the Jean stack */
-  #solution .in { max-width: 86rem; width: 100%; }
+  #solution .in, #product .in { max-width: 86rem; width: 100%; }
   .steps3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.8rem, 2vw, 1.6rem); margin-top: 1.4rem; }
   .step3 { margin: 0; }
   .step3 .n { font-size: .75rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--reef); margin: 0 0 .35rem; }
@@ -355,6 +355,20 @@
     .adopt { grid-template-columns: minmax(0, 1fr); gap: .5rem; margin-top: .8rem; } .adopt > div { padding: .6rem .8rem; } .adopt h3 { font-size: 1.15rem; margin-bottom: .2rem; } .adopt li { padding: .2rem 0; font-size: .8rem; }
     .cmap { grid-template-columns: minmax(0, 1fr); gap: .6rem; } .cside p { display: none; } .dot { font-size: .62rem; } .whynow { font-size: .75rem; padding: .5rem .7rem; } .whynow i { display: none; }
   }
+
+  /* solution: three boxes */
+  .sbox { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.8rem, 2vw, 1.6rem); margin-top: 2rem; }
+  .sbox > div { background: var(--sand-2); border-radius: 1.2rem; padding: 1.4rem 1.4rem 1.5rem; }
+  .sbox svg { width: 3rem; height: 3rem; display: block; margin-bottom: 1rem; }
+  .sbox h3 { margin: 0 0 .5rem; font-family: var(--serif, Georgia, serif); font-weight: 400; font-size: clamp(1.5rem, 2.4vw, 2.1rem); line-height: 1.15; color: var(--deep); }
+  .sbox p { margin: 0; font-size: clamp(1rem, 1.3vw, 1.15rem); color: var(--soft); }
+  #solution h2 { max-width: 22ch; }
+  @media (max-width: 860px), (max-aspect-ratio: 4/5) {
+    .sbox { grid-template-columns: minmax(0, 1fr); gap: .6rem; margin-top: 1rem; }
+    .sbox > div { display: grid; grid-template-columns: 2.4rem 1fr; gap: .1rem .8rem; padding: .8rem 1rem; }
+    .sbox svg { width: 2.2rem; height: 2.2rem; margin: 0; grid-row: 1 / span 2; }
+    .sbox h3 { font-size: 1.2rem; margin: 0; } .sbox p { font-size: .9rem; }
+  }
   /* Jean (the website guide): styles copied from assets/css/base.css, as on henson/ */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 3rem; padding: 0 1.5rem; border: 1.5px solid currentColor; border-radius: 999px; font: 500 1.0625rem/1.2 var(--sans); text-decoration: none; cursor: pointer; text-align: center; color: inherit; transition: background 0.2s, filter 0.2s; }
 .btn.primary, .btn--primary { background: var(--sea); color: var(--deep); border-color: var(--sea); font-weight: 600; }
@@ -462,7 +476,41 @@
   <section id="solution" class="slide" data-title="Solution">
     <div class="in">
       <p class="eyebrow">Solution</p>
-      <h2>A brain <span class="em">on a chip.</span></h2>
+      <h2>JeanOS: a brain on a chip <span class="em">for the machines you already own.</span></h2>
+      <div class="sbox">
+        <div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color:var(--reef)" aria-hidden="true"><circle cx="24" cy="26" r="16"/><path d="M24 17v9l6 4"/><path d="M19 5h10"/></svg><h3>Autonomy in 30 days</h3><p>Not a six-month, $200K hire.</p></div>
+        <div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color:var(--reef)" aria-hidden="true"><circle cx="24" cy="12" r="5"/><path d="M15 26c1.5-5 16.5-5 18 0"/><rect x="4" y="34" width="10" height="7" rx="2"/><rect x="19" y="34" width="10" height="7" rx="2"/><rect x="34" y="34" width="10" height="7" rx="2"/><path d="M24 26v5M9 34v-3h30v3"/></svg><h3>One operator, many vehicles</h3><p>Jean does the flying. People oversee the job.</p></div>
+        <div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color:var(--reef)" aria-hidden="true"><path d="M24 4l15 6v11c0 10-6.5 17.5-15 21-8.5-3.5-15-11-15-21V10z"/><path d="M17 24l5 5 9-10"/></svg><h3>Offline, and it explains itself</h3><p>No signal, no tokens. Every decision explained and sealed.</p></div>
+      </div>
+      <details class="more"><summary>More detail</summary><div class="body">
+        <p>JeanOS is plug-and-play embodied AI: a brain on a chip that drops onto the drones, marine vehicles, ground robots and arms customers already own. It answers the three problems one for one.</p>
+        <p>Autonomy in 30 days: instead of spending months and $150,000 to $200,000 or more a year hiring an autonomy engineer, a team gets one validated autonomous behaviour in a 30-day pilot. One operator, many vehicles: Jean does the flying, and people oversee the job instead of piloting each vehicle by hand. Offline, and it explains itself: the control and safety core runs on the machine with no cloud and no tokens, Jean can say in plain English why she acted, and every decision is recorded in a signed, hash-chained black box.</p>
+      </div></details>
+    </div>
+  </section>
+
+  <section id="validation" class="slide dark" data-title="Validation">
+    <div class="in">
+      <p class="eyebrow">Validation · the demand is already here</p>
+      <h2>Half a million pilots. <span class="em">A million drones.</span></h2>
+      <div class="vnums">
+        <div><b>493K</b><p><strong>FAA-certified drone pilots</strong> fly commercial jobs by hand. +70,000 last year.<span class="src">FAA Aerospace Forecast 2026&ndash;2046</span></p></div>
+        <div><b>1M+</b><p><strong>drones run the open autopilot</strong> Jean already speaks. No new hardware to buy.<span class="src">Dronecode Foundation / Linux Foundation</span></p></div>
+        <div><b>$195K</b><p><strong>a year for one robotics engineer</strong>, if you can find one. That's today's alternative.<span class="src">Apollo Technical, Robotics Engineering Report 2026</span></p></div>
+      </div>
+      <p class="vline">People already pay for this. They just do it by hand.</p>
+      <details class="more"><summary>More detail</summary><div class="body">
+        <p>The demand for autonomy is already visible in public numbers. The FAA counted 493,396 certificated remote pilots in December 2025, more than 70,000 added in a single year (FAA Aerospace Forecast Compendium FY2026&ndash;2046, as summarised by sUAS News). Those pilots fly commercial drones by hand; JeanOS lets one person oversee the work instead of flying every vehicle.</p>
+        <p>The Dronecode Foundation, part of the Linux Foundation, says its open drone stack (PX4, Pixhawk and MAVLink) is used by over a million drones worldwide. Jean speaks MAVLink to ArduPilot and PX4 autopilots, so that installed base is hardware she could plug into. The figure is worldwide and includes every kind of use, so it shows reach, not customers.</p>
+        <p>The alternative today is hiring: Apollo Technical's Robotics Engineering Report 2026 puts the typical robotics engineering job post at about $195,000 base salary, and autonomy engineer postings run roughly $150,000 to $290,000.</p>
+      </div></details>
+    </div>
+  </section>
+
+  <section id="product" class="slide" data-title="Product">
+    <div class="in">
+      <p class="eyebrow">Product · how it works</p>
+      <h2>Plug it in. <span class="em">She does the job.</span></h2>
       <div class="steps3">
         <figure class="step3">
           <p class="n">1 · Plug it in</p>
@@ -503,24 +551,6 @@
         <p>Second, she learns the body. On 24 December 2026, on a real F450 quadcopter with a Pixhawk flight controller, Jean spun up the propellers on the bench before any flight. On 18 December she had run the full install on an ArduPilot simulator: paired from a phone, sized the body up (firmware, motors, cameras, battery, failsafes), asked whether the area was clear and the props safe, and spun up each rotor one at a time.</p>
         <p>Third, she does the job on her own. In the forest flight (December 2026, simulated), Jean ran on a Raspberry Pi and flew ArduPilot's simulated F450 66 metres through trees in 1 minute 5 seconds, never closer than 97 cm to a branch against her 0.9 m margin, saying what she was doing as she went.</p>
         <p>Inside, Jean makes sense of the sensor data herself, a deterministic safety core is the only part that moves the motors and can refuse a command, and a language model lets her explain herself in plain English. Every decision is recorded in a cryptographic black box, hash-chained and signed.</p>
-      </div></details>
-    </div>
-  </section>
-
-  <section id="validation" class="slide dark" data-title="Validation">
-    <div class="in">
-      <p class="eyebrow">Validation · the demand is already here</p>
-      <h2>Half a million pilots. <span class="em">A million drones.</span></h2>
-      <div class="vnums">
-        <div><b>493K</b><p><strong>FAA-certified drone pilots</strong> fly commercial jobs by hand. +70,000 last year.<span class="src">FAA Aerospace Forecast 2026&ndash;2046</span></p></div>
-        <div><b>1M+</b><p><strong>drones run the open autopilot</strong> Jean already speaks. No new hardware to buy.<span class="src">Dronecode Foundation / Linux Foundation</span></p></div>
-        <div><b>$195K</b><p><strong>a year for one robotics engineer</strong>, if you can find one. That's today's alternative.<span class="src">Apollo Technical, Robotics Engineering Report 2026</span></p></div>
-      </div>
-      <p class="vline">People already pay for this. They just do it by hand.</p>
-      <details class="more"><summary>More detail</summary><div class="body">
-        <p>The demand for autonomy is already visible in public numbers. The FAA counted 493,396 certificated remote pilots in December 2025, more than 70,000 added in a single year (FAA Aerospace Forecast Compendium FY2026&ndash;2046, as summarised by sUAS News). Those pilots fly commercial drones by hand; JeanOS lets one person oversee the work instead of flying every vehicle.</p>
-        <p>The Dronecode Foundation, part of the Linux Foundation, says its open drone stack (PX4, Pixhawk and MAVLink) is used by over a million drones worldwide. Jean speaks MAVLink to ArduPilot and PX4 autopilots, so that installed base is hardware she could plug into. The figure is worldwide and includes every kind of use, so it shows reach, not customers.</p>
-        <p>The alternative today is hiring: Apollo Technical's Robotics Engineering Report 2026 puts the typical robotics engineering job post at about $195,000 base salary, and autonomy engineer postings run roughly $150,000 to $290,000.</p>
       </div></details>
     </div>
   </section>
@@ -728,7 +758,7 @@
 
 <nav class="nav" aria-label="Slides">
   <button class="arrow" type="button" id="prev" aria-label="Previous slide">←</button>
-  <span class="count" id="count">1 / 11</span>
+  <span class="count" id="count">1 / 12</span>
   <button class="arrow" type="button" id="next" aria-label="Next slide">→</button>
 </nav>
 
