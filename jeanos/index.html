@@ -202,6 +202,159 @@
     .layer, .proofrow, .vs div, .uof div { grid-template-columns: 1fr; }
     .demos, .miles { grid-template-columns: 1fr 1fr; }
   }
+
+  /* slide 3: the Jean stack */
+  #solution .in { max-width: 86rem; width: 100%; }
+  .steps3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.8rem, 2vw, 1.6rem); margin-top: 1.4rem; }
+  .step3 { margin: 0; }
+  .step3 .n { font-size: .75rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--reef); margin: 0 0 .35rem; }
+  .step3 h3 { font-family: var(--serif, Georgia, serif); font-weight: 400; font-size: clamp(1.4rem, 2.2vw, 2rem); margin: 0 0 .7rem; color: var(--deep); }
+  .step3 .pic { aspect-ratio: 16 / 10; border-radius: 1rem; overflow: hidden; background: var(--night); box-shadow: 0 14px 30px oklch(20% 0.04 240 / .22); }
+  .step3 .pic video, .step3 .pic svg { width: 100%; height: 100%; display: block; object-fit: cover; }
+  .step3 .pic.phone video { object-fit: contain; }
+  .step3 p { margin: .7rem 0 0; font-size: clamp(.95rem, 1.2vw, 1.08rem); color: var(--soft); }
+  .step3 p b { color: var(--deep); font-weight: 600; }
+  .step3 .tag { display: inline-block; font-size: .7rem; font-weight: 600; letter-spacing: .06em; color: var(--reef); margin-top: .3rem; }
+  .samechip { margin-top: 1.3rem; font-size: clamp(1rem, 1.3vw, 1.15rem); color: var(--deep); }
+  .samechip span { color: var(--reef); font-style: italic; font-family: var(--serif, Georgia, serif); }
+  @media (max-width: 860px), (max-aspect-ratio: 4/5) {
+    .steps3 { grid-template-columns: minmax(0, 1fr); gap: .7rem; margin-top: .6rem; }
+    .step3 { display: grid; grid-template-columns: 7.5rem 1fr; gap: .2rem .8rem; align-items: center; }
+    .step3 .pic { grid-row: 1 / span 3; grid-column: 1; aspect-ratio: 1; }
+    .step3 h3 { font-size: 1.2rem; margin: 0; } .step3 p { margin: 0; font-size: .9rem; } .step3 .tag { display: none; }
+    .samechip { font-size: .95rem; margin-top: .8rem; }
+  }
+
+  /* slide 4: proof tiles */
+  #proof .in { max-width: 86rem; width: 100%; }
+  #proof h2 { font-size: clamp(2rem, 3.4vw, 3rem); margin-bottom: 0; }
+  #proof .eyebrow { margin-bottom: .5rem; }
+  .tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.7rem, 1.4vw, 1.2rem); margin-top: 1rem; }
+  .tile { display: block; text-decoration: none; color: inherit; background: var(--sand); border-radius: 1rem; overflow: hidden; box-shadow: 0 10px 24px oklch(20% 0.04 240 / .12); }
+  .tile .img { position: relative; aspect-ratio: 16 / 6.4; background: var(--night) center / cover no-repeat; }
+  .tile .img.top { background-position: center 48%; }
+  .tile .img.low { background-position: center 85%; }
+  .tile .badges { position: absolute; left: .6rem; top: .6rem; right: .6rem; display: flex; justify-content: space-between; }
+  .tile .badges span { font-size: .7rem; font-weight: 700; letter-spacing: .08em; padding: .28rem .6rem; border-radius: 99px; }
+  .tile .trl { background: var(--night); color: var(--sea); }
+  .tile .real { background: var(--sea); color: var(--night); }
+  .tile .sim { background: oklch(98% 0.008 85 / .92); color: var(--deep); }
+  .tile .txt { padding: .6rem .9rem .75rem; }
+  .tile h3 { margin: 0; font-size: clamp(1.02rem, 1.35vw, 1.22rem); color: var(--deep); line-height: 1.25; }
+  .tile h3 small { display: block; font-size: .7rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--reef); margin-bottom: .2rem; }
+  .tile p { margin: .3rem 0 0; font-size: clamp(.85rem, 1.05vw, .96rem); line-height: 1.4; color: var(--soft); }
+  .loi { margin-top: .9rem; display: flex; gap: .8rem; align-items: baseline; font-size: clamp(.95rem, 1.2vw, 1.08rem); color: var(--deep); }
+  .loi b { font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--reef); white-space: nowrap; }
+  @media (max-width: 860px), (max-aspect-ratio: 4/5) {
+    .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; margin-top: .6rem; }
+    .tile .img { aspect-ratio: 16 / 9; }
+    .tile .txt { padding: .45rem .55rem .55rem; }
+    .tile p { display: none; }
+    .tile h3 { font-size: .9rem; } .tile .badges span { font-size: .6rem; padding: .2rem .45rem; }
+    .loi { font-size: .85rem; flex-direction: column; gap: .1rem; margin-top: .6rem; }
+  }
+
+  /* business model: the flow */
+  #business-model .in { max-width: 86rem; width: 100%; }
+  #business-model h2 { font-size: clamp(2rem, 3.6vw, 3.2rem); }
+  .bflow { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr auto 1.15fr; align-items: stretch; gap: .5rem; margin-top: 1.6rem; }
+  .bstep { background: var(--sand); border-radius: 1.1rem; padding: 1rem 1.1rem 1.1rem; box-shadow: 0 10px 24px oklch(20% 0.04 240 / .10); display: flex; flex-direction: column; }
+  .bstep .k { font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--reef); margin: 0 0 .5rem; }
+  .bstep .v { font-family: var(--serif, Georgia, serif); font-size: clamp(2rem, 3.4vw, 3rem); line-height: 1; color: var(--deep); margin: 0 0 .5rem; }
+  .bstep .v small { font-family: var(--sans, sans-serif); font-size: .9rem; color: var(--soft); }
+  .bstep p { margin: 0; font-size: clamp(.9rem, 1.1vw, 1rem); line-height: 1.4; color: var(--soft); }
+  .bstep p b { color: var(--deep); font-weight: 600; }
+  .bstep.who .v { font-size: clamp(1.25rem, 1.9vw, 1.6rem); line-height: 1.2; }
+  .bstep.grow { background: var(--night); color: var(--on); }
+  .bstep.grow .k { color: var(--sea); } .bstep.grow .v { color: var(--sea); } .bstep.grow .v small { color: var(--on-soft); } .bstep.grow p { color: var(--on-soft); }
+  .barrow { align-self: center; color: var(--reef); font-size: 1.6rem; }
+  .bars3 { display: flex; align-items: flex-end; gap: .55rem; margin-top: auto; padding-top: .8rem; height: 6.2rem; }
+  .bars3 div { flex: 1; background: var(--sea); border-radius: .4rem .4rem 0 0; display: flex; flex-direction: column; justify-content: flex-start; align-items: center; color: var(--night); font-size: .72rem; font-weight: 700; padding-top: .25rem; position: relative; }
+  .bars3 div span { position: absolute; bottom: -1.25rem; color: var(--on-soft); font-weight: 600; white-space: nowrap; }
+  .bstep.grow { padding-bottom: 1.6rem; }
+  .econ { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.2rem; }
+  .econ div { border-top: 2px solid var(--sea); padding-top: .55rem; }
+  .econ b { display: block; font-family: var(--serif, Georgia, serif); font-weight: 400; font-size: clamp(1.4rem, 2.2vw, 1.9rem); color: var(--reef); line-height: 1.1; }
+  .econ span { font-size: clamp(.85rem, 1.05vw, .95rem); color: var(--soft); }
+  @media (max-width: 860px), (max-aspect-ratio: 4/5) {
+    .bflow { grid-template-columns: 1fr; gap: .25rem; margin-top: .8rem; }
+    .barrow { transform: rotate(90deg); justify-self: center; font-size: 1rem; line-height: 1; }
+    .bstep { padding: .6rem .8rem; } .bstep p { font-size: .8rem; } .bstep .v { font-size: 1.5rem; margin-bottom: .2rem; }
+    .bars3 { display: none; } .bstep.grow { padding-bottom: .6rem; }
+    .econ { grid-template-columns: 1fr 1fr 1fr; gap: .4rem; margin-top: .6rem; } .econ span { font-size: .7rem; } .econ b { font-size: 1.1rem; }
+  }
+
+  /* market: three circles */
+  #market .in { max-width: 82rem; width: 100%; }
+  #market h2 { font-size: clamp(1.9rem, 3.4vw, 3rem); }
+  .dest { margin-top: 1rem; display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1.1rem; padding: .8rem 1.2rem; border-radius: 1rem; background: var(--night); color: var(--on-soft); }
+  .dest b { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--sea); }
+  .dest .big2 { font-family: var(--serif, Georgia, serif); font-size: clamp(1.3rem, 2.2vw, 1.9rem); color: var(--on); }
+  .dest .note { font-size: clamp(.88rem, 1.1vw, 1rem); }
+  .dest .src { font-size: .7rem; opacity: .7; flex-basis: 100%; }
+  .mk { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 3vw, 3rem); align-items: end; margin-top: 1rem; text-align: center; }
+  .mk .k { font-size: .75rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--reef); margin: 0 0 .8rem; }
+  .mk .c { margin: 0 auto; border-radius: 50%; display: grid; place-items: center; }
+  .mk .c b { font-family: var(--serif, Georgia, serif); font-weight: 400; line-height: 1; }
+  .mk .tam .c { width: min(16rem, 19vw); aspect-ratio: 1; background: oklch(90% 0.05 195); }
+  .mk .tam .c b { font-size: clamp(2rem, 3.8vw, 3.4rem); color: var(--deep); }
+  .mk .sam .c { width: min(11.5rem, 14vw); aspect-ratio: 1; background: var(--sea); }
+  .mk .sam .c b { font-size: clamp(1.4rem, 2.5vw, 2.2rem); color: var(--night); }
+  .mk .som .c { width: min(7.8rem, 9.5vw); aspect-ratio: 1; background: var(--night); }
+  .mk .som .c b { font-size: clamp(1rem, 1.6vw, 1.45rem); color: var(--sea); }
+  .mk p.t { margin: .7rem auto 0; max-width: 20rem; font-size: clamp(.92rem, 1.15vw, 1.05rem); line-height: 1.4; color: var(--soft); }
+  .mk p.t b { color: var(--deep); }
+  .mk .src { display: block; font-size: .72rem; margin-top: .35rem; color: var(--soft); opacity: .8; }
+  @media (max-width: 860px), (max-aspect-ratio: 4/5) {
+    .mk { grid-template-columns: minmax(0, 1fr); gap: .9rem; margin-top: .8rem; }
+    .dest { padding: .6rem .8rem; } .dest .src { display: none; } .dest .note { font-size: .8rem; }
+    .mk > div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .2rem .9rem; align-items: center; text-align: left; }
+    .mk .k { grid-column: 2; margin: 0; } .mk p.t { grid-column: 2; margin: 0; font-size: .85rem; }
+    .mk .c { grid-row: 1 / span 2; grid-column: 1; }
+    .mk .tam .c { width: 6.5rem; } .mk .sam .c { width: 5rem; } .mk .som .c { width: 3.8rem; }
+    .mk .tam .c b { font-size: 1.6rem; } .mk .sam .c b { font-size: 1.05rem; } .mk .som .c b { font-size: .75rem; }
+  }
+
+  /* airbnb story: validation, adoption, competition map */
+  #validation .in, #adoption .in, #competition .in { max-width: 84rem; width: 100%; }
+  .vnums { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 3vw, 3rem); margin-top: 2rem; }
+  .vnums b { display: block; font-family: var(--serif, Georgia, serif); font-weight: 400; font-size: clamp(3rem, 6.5vw, 5.6rem); line-height: 1; color: var(--sea); }
+  .vnums p { margin: .7rem 0 0; font-size: clamp(1rem, 1.35vw, 1.2rem); color: var(--on-soft); }
+  .vnums p strong { color: var(--on); font-weight: 600; }
+  .vnums .src { display: block; font-size: .72rem; margin-top: .4rem; opacity: .65; }
+  .vline { margin-top: 2rem; font-family: var(--serif, Georgia, serif); font-style: italic; font-size: clamp(1.3rem, 2.2vw, 1.9rem); color: var(--sea); }
+  .adopt { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.8rem, 2vw, 1.6rem); margin-top: 1.6rem; }
+  .adopt > div { background: var(--sand); border-radius: 1.1rem; padding: 1.1rem 1.2rem 1.2rem; box-shadow: 0 10px 24px oklch(20% 0.04 240 / .10); }
+  .adopt .k { font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--reef); margin: 0 0 .4rem; }
+  .adopt h3 { margin: 0 0 .7rem; font-family: var(--serif, Georgia, serif); font-weight: 400; font-size: clamp(1.4rem, 2.2vw, 1.9rem); color: var(--deep); }
+  .adopt ul { margin: 0; padding: 0; list-style: none; }
+  .adopt li { padding: .45rem 0; border-top: 1px solid oklch(40% 0.03 75 / .14); font-size: clamp(.9rem, 1.1vw, 1rem); color: var(--soft); }
+  .adopt li b { color: var(--deep); font-weight: 600; }
+  .trigger { margin-top: 1.2rem; font-size: clamp(1rem, 1.35vw, 1.2rem); color: var(--deep); }
+  .trigger span { font-family: var(--serif, Georgia, serif); font-style: italic; color: var(--reef); }
+  .cmap { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(1rem, 3vw, 3rem); align-items: center; margin-top: 1rem; }
+  .plot { position: relative; aspect-ratio: 16 / 10.5; border-radius: 1.1rem; background: var(--sand); box-shadow: 0 10px 24px oklch(20% 0.04 240 / .10); }
+  .plot::before, .plot::after { content: ""; position: absolute; background: oklch(40% 0.03 75 / .22); }
+  .plot::before { left: 50%; top: 8%; bottom: 8%; width: 1px; }
+  .plot::after { top: 50%; left: 6%; right: 6%; height: 1px; }
+  .ax { position: absolute; font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--reef); }
+  .ax.t { top: 3%; left: 50%; transform: translateX(-50%); } .ax.b { bottom: 3%; left: 50%; transform: translateX(-50%); }
+  .ax.l { left: 2.5%; top: 50%; transform: translateY(-50%) rotate(180deg); writing-mode: vertical-rl; } .ax.r { right: 2.5%; top: 50%; transform: translateY(-50%); writing-mode: vertical-rl; }
+  .dot { position: absolute; transform: translate(-50%, -50%); display: flex; align-items: center; gap: .35rem; font-size: clamp(.72rem, .95vw, .88rem); color: var(--soft); white-space: nowrap; }
+  .dot::before { content: ""; width: .6rem; height: .6rem; border-radius: 50%; background: oklch(55% 0.03 235); flex: none; }
+  .dot.jean { font-size: clamp(.95rem, 1.3vw, 1.15rem); font-weight: 700; color: var(--deep); }
+  .dot.jean::before { width: 1.3rem; height: 1.3rem; background: var(--sea); box-shadow: 0 0 0 .35rem oklch(80% 0.12 192 / .3); }
+  .cside h3 { margin: 0 0 .6rem; font-family: var(--serif, Georgia, serif); font-weight: 400; font-size: clamp(1.3rem, 2vw, 1.7rem); color: var(--deep); line-height: 1.25; }
+  .cside p { font-size: clamp(.92rem, 1.15vw, 1.05rem); }
+  .whynow { margin-top: 1.1rem; display: flex; flex-wrap: wrap; gap: .35rem 1.4rem; align-items: baseline; padding: .75rem 1.1rem; border-radius: 1rem; background: var(--night); color: var(--on-soft); font-size: clamp(.85rem, 1.05vw, .98rem); }
+  .whynow b { font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: var(--sea); }
+  .whynow span strong { color: var(--on); font-weight: 600; }
+  .whynow i { flex-basis: 100%; font-style: normal; opacity: .75; }
+  @media (max-width: 860px), (max-aspect-ratio: 4/5) {
+    .vnums { grid-template-columns: minmax(0, 1fr); gap: 1rem; margin-top: 1rem; } .vnums b { font-size: 2.6rem; } .vnums p { font-size: .9rem; margin-top: .2rem; } .vline { margin-top: 1rem; font-size: 1.1rem; }
+    .adopt { grid-template-columns: minmax(0, 1fr); gap: .5rem; margin-top: .8rem; } .adopt > div { padding: .6rem .8rem; } .adopt h3 { font-size: 1.15rem; margin-bottom: .2rem; } .adopt li { padding: .2rem 0; font-size: .8rem; }
+    .cmap { grid-template-columns: minmax(0, 1fr); gap: .6rem; } .cside p { display: none; } .dot { font-size: .62rem; } .whynow { font-size: .75rem; padding: .5rem .7rem; } .whynow i { display: none; }
+  }
   /* Jean (the website guide): styles copied from assets/css/base.css, as on henson/ */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 3rem; padding: 0 1.5rem; border: 1.5px solid currentColor; border-radius: 999px; font: 500 1.0625rem/1.2 var(--sans); text-decoration: none; cursor: pointer; text-align: center; color: inherit; transition: background 0.2s, filter 0.2s; }
 .btn.primary, .btn--primary { background: var(--sea); color: var(--deep); border-color: var(--sea); font-weight: 600; }
@@ -310,42 +463,95 @@
     <div class="in">
       <p class="eyebrow">Solution</p>
       <h2>A brain <span class="em">on a chip.</span></h2>
-      <div class="layers">
-        <div class="layer core"><h3>Control and safety core</h3><p>Deterministic, on the machine: state, constraints, real-time control. Zero cloud, zero tokens.</p></div>
-        <div class="layer"><h3>Perception</h3><p>Local models see; the core decides what to do with what they see.</p></div>
-        <div class="layer"><h3>Language layer</h3><p>Reasons in context and answers "why did you stop?" from real sensor readings.</p></div>
-        <div class="layer"><h3>Cryptographic black box</h3><p>Every decision, hash-chained and signed: what happened, and why.</p></div>
+      <div class="steps3">
+        <figure class="step3">
+          <p class="n">1 · Plug it in</p>
+          <div class="pic" style="background:#10263a"><svg viewBox="0 0 400 270" preserveAspectRatio="xMidYMid meet" role="img" aria-label="The Jean chip going onto a drone you already own">
+  
+  <g fill="#5fd3c8" opacity=".6"><rect x="94" y="38" width="5" height="7" rx="1"/><rect x="94" y="105" width="5" height="7" rx="1"/><rect x="106" y="38" width="5" height="7" rx="1"/><rect x="106" y="105" width="5" height="7" rx="1"/><rect x="118" y="38" width="5" height="7" rx="1"/><rect x="118" y="105" width="5" height="7" rx="1"/><rect x="130" y="38" width="5" height="7" rx="1"/><rect x="130" y="105" width="5" height="7" rx="1"/><rect x="142" y="38" width="5" height="7" rx="1"/><rect x="142" y="105" width="5" height="7" rx="1"/><rect x="154" y="38" width="5" height="7" rx="1"/><rect x="154" y="105" width="5" height="7" rx="1"/><rect x="80" y="52" width="7" height="5" rx="1"/><rect x="163" y="52" width="7" height="5" rx="1"/><rect x="80" y="64" width="7" height="5" rx="1"/><rect x="163" y="64" width="7" height="5" rx="1"/><rect x="80" y="76" width="7" height="5" rx="1"/><rect x="163" y="76" width="7" height="5" rx="1"/><rect x="80" y="88" width="7" height="5" rx="1"/><rect x="163" y="88" width="7" height="5" rx="1"/><rect x="80" y="100" width="7" height="5" rx="1"/><rect x="163" y="100" width="7" height="5" rx="1"/></g>
+  <rect x="87" y="45" width="76" height="60" rx="10" fill="#0d1b2a" stroke="#5fd3c8" stroke-width="2"/>
+  <text x="125" y="80" text-anchor="middle" font-family="Hanken Grotesk, system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#5fd3c8">JEAN</text>
+  <path d="M170 92 C 215 100, 230 120, 248 140" fill="none" stroke="#5fd3c8" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 8"/>
+  <path d="M242 128 l9 15 l-17 2" fill="none" stroke="#5fd3c8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke="#9fb3c4" stroke-width="6" stroke-linecap="round"><line x1="232" y1="132" x2="348" y2="226"/><line x1="348" y1="132" x2="232" y2="226"/></g>
+  <circle cx="232" cy="132" r="27" fill="none" stroke="#9fb3c4" stroke-width="2" stroke-dasharray="5 4"/><circle cx="232" cy="132" r="6" fill="#9fb3c4"/><circle cx="348" cy="132" r="27" fill="none" stroke="#9fb3c4" stroke-width="2" stroke-dasharray="5 4"/><circle cx="348" cy="132" r="6" fill="#9fb3c4"/><circle cx="232" cy="226" r="27" fill="none" stroke="#9fb3c4" stroke-width="2" stroke-dasharray="5 4"/><circle cx="232" cy="226" r="6" fill="#9fb3c4"/><circle cx="348" cy="226" r="27" fill="none" stroke="#9fb3c4" stroke-width="2" stroke-dasharray="5 4"/><circle cx="348" cy="226" r="6" fill="#9fb3c4"/>
+  <rect x="270" y="160" width="40" height="38" rx="9" fill="#1c3a52" stroke="#9fb3c4" stroke-width="2"/>
+  <rect x="280" y="170" width="20" height="18" rx="3" fill="#5fd3c8"/>
+  <text x="200" y="236" text-anchor="middle" font-family="Hanken Grotesk, system-ui, sans-serif" font-size="12" fill="#9fb3c4" opacity="0">.</text>
+</svg></div>
+          <h3 style="margin-top:.8rem">Your hardware.</h3>
+          <p>The Jean chip goes onto the <b>drone, ROV or robot you already own.</b></p>
+        </figure>
+        <figure class="step3">
+          <p class="n">2 · She learns it</p>
+          <div class="pic"><video src="../media/proof/spinup.mp4" poster="../media/proof/spinup.jpg" muted loop playsinline preload="metadata" autoplay></video></div>
+          <h3 style="margin-top:.8rem">Her new body.</h3>
+          <p>Sizes it up and <b>spins up the motors</b> before it ever flies.</p>
+          <span class="tag">Real F450 with a Pixhawk, 24 Dec 2026</span>
+        </figure>
+        <figure class="step3">
+          <p class="n">3 · She does the job</p>
+          <div class="pic"><video src="../media/proof/forest-loop.mp4" poster="../media/proof/forest.jpg" muted loop playsinline preload="metadata" autoplay></video></div>
+          <h3 style="margin-top:.8rem">On her own.</h3>
+          <p>Flies the route, <b>tells you why</b>, seals every decision.</p>
+          <span class="tag">Jean on a Pi flying a simulated F450, Dec 2026</span>
+        </figure>
       </div>
-      <p style="margin-top:1.2rem">Ships pre-flashed on Orin Nano / Raspberry Pi 5 from Q2 2027 · first for MAVLink drones (ArduPilot / PX4) and BlueROV-class marine.</p>
+      <p class="samechip">Same chip, any body: <span>drone · ROV · rover · arm.</span> No autonomy team, no cloud.</p>
       <details class="more"><summary>More detail</summary><div class="body">
-        <p>JeanOS separates the thinking from the body. Like a driver moving from a compact car to an SUV, it adapts to dimensions, handling and stopping distance without relearning how to drive: the cognitive layers stay the same and the embodiment parameters change.</p>
-        <p>The control and safety core is deterministic and runs on the machine, with no cloud and no tokens. Perception uses local models. A language layer handles context and explanation, so an operator can ask why the machine stopped and get an answer grounded in actual sensor readings and recorded constraints. A cryptographic black box records every decision.</p>
-        <p>The pre-flashed compute module (Orin Nano or Raspberry Pi 5) ships from Q2 2027, first for MAVLink drones running ArduPilot or PX4 and for BlueROV-class marine vehicles. Shipping a sealed module avoids the services trap, aims to bring installs under a day, and protects the compiled code.</p>
+        <p>JeanOS is a brain on a chip, and using it takes three steps. First, plug it in: the pre-flashed Jean module (Orin Nano or Raspberry Pi 5, shipping from Q2 2027) goes onto the drone, marine vehicle, ground robot or arm the customer already owns, first for MAVLink drones running ArduPilot or PX4 and for BlueROV-class marine vehicles.</p>
+        <p>Second, she learns the body. On 24 December 2026, on a real F450 quadcopter with a Pixhawk flight controller, Jean spun up the propellers on the bench before any flight. On 18 December she had run the full install on an ArduPilot simulator: paired from a phone, sized the body up (firmware, motors, cameras, battery, failsafes), asked whether the area was clear and the props safe, and spun up each rotor one at a time.</p>
+        <p>Third, she does the job on her own. In the forest flight (December 2026, simulated), Jean ran on a Raspberry Pi and flew ArduPilot's simulated F450 66 metres through trees in 1 minute 5 seconds, never closer than 97 cm to a branch against her 0.9 m margin, saying what she was doing as she went.</p>
+        <p>Inside, Jean makes sense of the sensor data herself, a deterministic safety core is the only part that moves the motors and can refuse a command, and a language model lets her explain herself in plain English. Every decision is recorded in a cryptographic black box, hash-chained and signed.</p>
       </div></details>
-
     </div>
   </section>
 
-  <section id="proof" class="slide sand2" data-title="Proof">
+  <section id="validation" class="slide dark" data-title="Validation">
     <div class="in">
-      <p class="eyebrow">Proof · one core, many bodies</p>
-      <h2>Working hardware, <span class="em">honest records.</span></h2>
-      <div class="proofrows">
-        <div class="proofrow"><span class="k">UR12e arm · real</span><p>0 of 30 moves on a failed perception frame; 26 unsafe commands refused, each with its cause. <span>Oct–Nov 2026</span></p></div>
-        <div class="proofrow"><span class="k">F450 Hawk · real</span><p>Checked, armed and issued a signed take-off on a Pixhawk. The first flight flipped; the flight log traced it to motor direction. Liftoff supervisor in build. <span>Dec 2026</span></p></div>
-        <div class="proofrow"><span class="k">Navigation · sim</span><p>Real Oakland road network: 5,490 live route nodes, 0 LLM calls in the decision path. <span>Mar 2026</span></p></div>
-        <div class="proofrow"><span class="k">Marine · sim</span><p>356.8 s station hold, 0.042 m median drift; a ten-phase inspection in 328 s with no human in the loop. <span>Aug–Sep 2026</span></p></div>
-        <div class="proofrow"><span class="k">Field · real</span><p>7 offline field tests: phones in Airplane Mode coordinating over LoRa radio, signed black box. <span>Dec 2026</span></p></div>
-        <div class="proofrow"><span class="k">Customer</span><p>Non-binding development LOI from a Bay Area subsea inspection operator, signed in 38 days. 1 of 12 founding slots. <span>Aug 2026</span></p></div>
+      <p class="eyebrow">Validation · the demand is already here</p>
+      <h2>Half a million pilots. <span class="em">A million drones.</span></h2>
+      <div class="vnums">
+        <div><b>493K</b><p><strong>FAA-certified drone pilots</strong> fly commercial jobs by hand. +70,000 last year.<span class="src">FAA Aerospace Forecast 2026&ndash;2046</span></p></div>
+        <div><b>1M+</b><p><strong>drones run the open autopilot</strong> Jean already speaks. No new hardware to buy.<span class="src">Dronecode Foundation / Linux Foundation</span></p></div>
+        <div><b>$195K</b><p><strong>a year for one robotics engineer</strong>, if you can find one. That's today's alternative.<span class="src">Apollo Technical, Robotics Engineering Report 2026</span></p></div>
       </div>
+      <p class="vline">People already pay for this. They just do it by hand.</p>
       <details class="more"><summary>More detail</summary><div class="body">
-        <p>On a real Universal Robots UR12e industrial arm (23 October to 19 November 2026), Jean made 0 of 30 moves on a camera frame that failed a perception gate and refused 26 unsafe or impossible commands in 40 hours of logs, each naming its cause. Hand-eye calibration reached 5.98 mm against a 3 mm target, and the samples are small.</p>
-        <p>On a real F450 quadcopter with a Pixhawk flight controller (December 2026), Jean checked the body, spun it up, armed it and issued one signed take-off order. The first flight flipped. The Pixhawk's own flight log, analysed afterwards, traced it to motor direction; Jean's black box recorded the order but not the crash. The liftoff supervisor that compares what she asked for with what the body does is being built.</p>
-        <p>In simulation over the real Oakland road network (March 2026), Jean evaluated 5,490 live route nodes with zero LLM calls in the decision path. In marine simulation (August to September 2026) she held station for 356.8 seconds with 0.042 m median drift and ran a ten-phase structure inspection on a BlueROV2-class vehicle in 328 seconds with no human in the loop.</p>
-        <p>In the field (December 2026), Project Henson ran seven offline field tests with phones in Airplane Mode coordinating over LoRa radio, with a signed, hash-chained black box. Readiness is assessed per subsystem: these show the same core reused across bodies, not general transfer learning.</p>
-        <p>The customer signal is a non-binding development LOI from a Bay Area subsea inspection operator, signed 38 days after first contact. It costs the operator nothing and does not commit them to buy. Revenue to date is $0.</p>
+        <p>The demand for autonomy is already visible in public numbers. The FAA counted 493,396 certificated remote pilots in December 2025, more than 70,000 added in a single year (FAA Aerospace Forecast Compendium FY2026&ndash;2046, as summarised by sUAS News). Those pilots fly commercial drones by hand; JeanOS lets one person oversee the work instead of flying every vehicle.</p>
+        <p>The Dronecode Foundation, part of the Linux Foundation, says its open drone stack (PX4, Pixhawk and MAVLink) is used by over a million drones worldwide. Jean speaks MAVLink to ArduPilot and PX4 autopilots, so that installed base is hardware she could plug into. The figure is worldwide and includes every kind of use, so it shows reach, not customers.</p>
+        <p>The alternative today is hiring: Apollo Technical's Robotics Engineering Report 2026 puts the typical robotics engineering job post at about $195,000 base salary, and autonomy engineer postings run roughly $150,000 to $290,000.</p>
       </div></details>
+    </div>
+  </section>
 
+  <section id="proof" class="slide sand2" data-title="Traction">
+    <div class="in">
+      <p class="eyebrow">Traction · one core, many bodies</p>
+      <h2>Working hardware, <span class="em">honest records.</span></h2>
+      <div class="tiles">
+        <a class="tile" href="../evidence/proof.html#arm"><div class="img " style="background-image:url('../media/jeanos/arm.jpg')"><div class="badges"><span class="trl">TRL 5</span><span class="real">REAL</span></div></div>
+          <div class="txt"><h3><small>UR12e industrial arm</small>Sees, decides, refuses.</h3><p>26 unsafe commands refused · 0 moves on a bad camera frame</p></div></a>
+        <a class="tile" href="../evidence/proof.html#henson-team"><div class="img top" style="background-image:url('../media/henson/fire_route.jpg')"><div class="badges"><span class="trl">TRL 6</span><span class="real">REAL</span></div></div>
+          <div class="txt"><h3><small>Project Henson · field</small>Works with no signal.</h3><p>Phones in Airplane Mode over LoRa · 5 field tests + a wildfire run</p></div></a>
+        <a class="tile" href="../evidence/proof.html#blackbox"><div class="img " style="background-image:url('../media/proof/blackbox.jpg')"><div class="badges"><span class="trl">TRL 6</span><span class="real">REAL</span></div></div>
+          <div class="txt"><h3><small>Black box</small>Every decision sealed.</h3><p>197 entries, chain intact · change one line, the chain breaks</p></div></a>
+        <a class="tile" href="../evidence/proof.html"><div class="img low" style="background-image:url('../media/proof/f450.jpg')"><div class="badges"><span class="trl">TRL 4</span><span class="real">REAL</span></div></div>
+          <div class="txt"><h3><small>F450 drone · Pixhawk</small>A real drone, an honest log.</h3><p>Checked, armed, signed take-off · first flight flipped; the log showed why</p></div></a>
+        <a class="tile" href="../evidence/proof.html#marine-sim"><div class="img " style="background-image:url('../media/jeanos/rov.jpg')"><div class="badges"><span class="trl">TRL 4</span><span class="sim">SIM</span></div></div>
+          <div class="txt"><h3><small>Marine · BlueROV2-class</small>Holds station, inspects.</h3><p>356.8 s hold, 4 cm median drift · 10-phase inspection, no human</p></div></a>
+        <a class="tile" href="../evidence/proof.html#navigation"><div class="img " style="background-image:url('../media/proof/oakland-sil.jpg')"><div class="badges"><span class="trl">TRL 4</span><span class="sim">SIM</span></div></div>
+          <div class="txt"><h3><small>Navigation · Oakland</small>Plans on real streets.</h3><p>5,490 live route nodes · 0 LLM calls in the decision</p></div></a>
+      </div>
+      <p class="loi"><b>Customer</b><span>Non-binding development LOI from a Bay Area subsea inspection operator, signed in 38 days. 1 of 12 founding slots.</span></p>
+      <details class="more"><summary>More detail</summary><div class="body">
+        <p>TRL is the technology readiness level, assessed per subsystem: 4 is validated in the lab or in simulation, 5 in a relevant environment, 6 demonstrated in a relevant environment. These show the same core reused across bodies, not general transfer learning.</p>
+        <p>On a real Universal Robots UR12e industrial arm (23 October to 19 November 2026, TRL 5), Jean made 0 of 30 moves on a camera frame that failed a perception gate and refused 26 unsafe or impossible commands in 40 hours of logs, each naming its cause. Hand-eye calibration reached 5.98 mm against a 3 mm target, and the samples are small.</p>
+        <p>In Project Henson (December 2026, TRL 6), Jean ran on ordinary phones and an iPad in Airplane Mode, coordinating over LoRa radio, in five field tests from 8 to 12 December and then a 41-minute wildfire run. Radio tests ran under 600 feet; range, relays and long battery life are still to test. Every decision went into a signed, hash-chained black box (TRL 6): 197 entries with the chain intact, and changing one line breaks the chain.</p>
+        <p>On a real F450 quadcopter with a Pixhawk flight controller (December 2026, TRL 4), Jean checked the body, spun it up, armed it and issued one signed take-off order. The first flight flipped. The Pixhawk's own flight log, analysed afterwards, traced it to motor direction; Jean's black box recorded the order but not the crash. The liftoff supervisor that compares what she asked for with what the body does is being built.</p>
+        <p>In marine simulation (August to September 2026, TRL 4) Jean held station for 356.8 seconds with 0.042 m median drift and ran a ten-phase structure inspection on a BlueROV2-class vehicle in 328 seconds with no human in the loop. In simulation over the real Oakland road network (March 2026, TRL 4), she evaluated 5,490 live route nodes with zero LLM calls in the decision path.</p>
+        <p>The customer signal is a non-binding development LOI from a Bay Area subsea inspection operator, signed 38 days after first contact in August 2026. It costs the operator nothing and does not commit them to buy. Revenue to date is $0.</p>
+      </div></details>
     </div>
   </section>
 
@@ -370,57 +576,113 @@
 
   <section id="business-model" class="slide sand2" data-title="Business model">
     <div class="in">
-      <p class="eyebrow">Business model · modelled</p>
-      <h2>Cash-positive onboarding, <span class="em">then a per-vehicle meter.</span></h2>
-      <div class="stats" style="grid-template-columns:repeat(3,1fr)">
-        <div class="stat"><p class="big" style="font-size:clamp(2.6rem,5.5vw,4.6rem)">$25K</p><p>30-day pilot for startups: one validated behaviour + black box. Credited to the install.</p></div>
-        <div class="stat"><p class="big" style="font-size:clamp(2.6rem,5.5vw,4.6rem)">$35K</p><p>Install, two-vehicle site. $12K to deliver = $23K contribution, 2.6× the $9K CAC on day one.</p></div>
-        <div class="stat"><p class="big" style="font-size:clamp(2.6rem,5.5vw,4.6rem)">$28K</p><p>Runtime licence per vehicle per year. 75% recurring gross margin; grows with the fleet.</p></div>
+      <p class="eyebrow">Business model</p>
+      <h2>We charge <span class="em">$28K a year for every vehicle Jean runs.</span></h2>
+      <div class="bflow">
+        <div class="bstep who"><p class="k">1 · Who</p><p class="v">Funded robotics startups &amp; inspection operators</p><p>Teams with hardware that needs autonomy now: bridges, ports, utilities, subsea.</p></div>
+        <div class="barrow" aria-hidden="true">&rarr;</div>
+        <div class="bstep"><p class="k">2 · Try</p><p class="v">$25K</p><p><b>30-day pilot of one behaviour</b>, not full autonomy. Black box included.</p></div>
+        <div class="barrow" aria-hidden="true">&rarr;</div>
+        <div class="bstep"><p class="k">3 · Install</p><p class="v">$35K</p><p><b>On site, two vehicles.</b> The pilot fee is credited when they sign a multi-year licence.</p></div>
+        <div class="barrow" aria-hidden="true">&rarr;</div>
+        <div class="bstep grow"><p class="k">4 · Grow</p><p class="v">$28K <small>/ vehicle / year</small></p><p>The bill grows with the fleet.</p>
+          <div class="bars3"><div style="height:20%">$28K<span>1 vehicle</span></div><div style="height:60%">$84K<span>3 vehicles</span></div><div style="height:100%">$140K<span>5 vehicles</span></div></div></div>
+      </div>
+      <div class="econ">
+        <div><b>2.6&times;</b><span>The install alone repays the cost of winning the customer.</span></div>
+        <div><b>75%</b><span>Gross margin on every licence dollar.</span></div>
+        <div><b>~$270K</b><span>Lifetime value per customer. Still ~7.5&times; its cost when stress-tested.</span></div>
       </div>
       <details class="more"><summary>More detail</summary><div class="body">
-        <p>A 30-day pilot for startups costs $25,000 and delivers one validated autonomous behaviour plus the black box; the fee is credited toward the install if they continue. A full install is $23,000 per site plus $6,000 per vehicle, so $35,000 for a two-vehicle site; it costs about $12,000 to deliver, leaving $23,000 of contribution, 2.6 times the $9,000 fully burdened customer acquisition cost. Each vehicle also takes a $4,200 pre-flashed brain.</p>
-        <p>The runtime licence is $28,000 per vehicle per year. Cost of service is $7,000 per vehicle per year ($4,200 support, $2,800 field engineering), a 75% recurring gross margin. A first two-vehicle operator deal brings in about $99,400 in year one at a blended margin of about 67%.</p>
-        <p>Lifetime value is quoted blended: about $270,000 per account (20% grow their fleet, 55% stay flat, 25% lost after one year). Halve that value and double the acquisition cost and it is still about 7.5 times. All of these figures are modelled, not measured; revenue to date is $0.</p>
+        <p>The business model in one line: mYa Solutions charges $28,000 a year for every vehicle Jean runs. Customers reach that licence in four steps.</p>
+        <p>Who: funded robotics and drone startups that need autonomy for their next milestone, and compliance-driven inspection operators (bridges, dams, ports, utilities, pipelines, subsea) limited by how many vehicles a person can pilot by hand.</p>
+        <p>Try: a $25,000 30-day pilot that delivers one validated autonomous behaviour, not full autonomy, plus the black box. Install: $23,000 per site plus $6,000 per vehicle, so $35,000 for a two-vehicle site, with the pilot fee credited when the customer signs a multi-year licence. Each vehicle also takes a $4,200 pre-flashed brain. Grow: the runtime licence is $28,000 per vehicle per year, so one vehicle is $28,000 a year, three are $84,000 and five are $140,000.</p>
+        <p>Unit economics, all modelled: a two-vehicle install costs about $12,000 to deliver, leaving $23,000 of contribution, 2.6 times the $9,000 fully burdened cost of acquiring a customer. Cost of service is $7,000 per vehicle per year ($4,200 support, $2,800 field engineering), a 75% recurring gross margin, with product liability and E&amp;O insurance budgeted. A first two-vehicle deal brings in about $99,400 in year one. Lifetime value is quoted blended at about $270,000 per customer (20% grow their fleet, 55% stay flat, 25% lost after year one); halve that value and double the acquisition cost and it is still about 7.5 times. Revenue to date is $0.</p>
       </div></details>
-
     </div>
   </section>
 
   <section id="market" class="slide" data-title="Market">
     <div class="in">
-      <p class="eyebrow">Market · US, bottom-up</p>
-      <h2>$28M recurring beachhead, <span class="em">$84M with modest fleets.</span></h2>
-      <div class="stats" style="grid-template-columns:repeat(3,1fr)">
-        <div class="stat"><p class="big" style="font-size:clamp(2.6rem,5.5vw,4.6rem)">$28M</p><p>ARR at 1 vehicle per account: ~400 funded robotics startups + ~600 inspection operators × $28K.</p></div>
-        <div class="stat"><p class="big" style="font-size:clamp(2.6rem,5.5vw,4.6rem)">$84M</p><p>ARR at 3 vehicles per account. $59M year-one value including pilots and installs.</p></div>
-        <div class="stat"><p class="big" style="font-size:clamp(2.6rem,5.5vw,4.6rem)">12</p><p>Founding customers in 12–24 months: $636K–$1.19M year-one cash. Starts with the signed LOI.</p></div>
+      <p class="eyebrow">Market</p>
+      <h2>Physical AI is the destination. <span class="em">Inspection is the door.</span></h2>
+      <div class="dest"><b>Where this goes: physical AI</b><span class="big2">~$5B today &rarr; ~$35B by 2031, worldwide</span><span class="note">We start with inspection drones, then marine, ground and arms. Same chip.</span><span class="src">Mordor Intelligence; SNS Insider and others land near $5B for 2025</span></div>
+      <div class="mk">
+        <div class="tam"><p class="k">Total available</p><div class="c"><b>$4.3B</b></div>
+          <p class="t"><b>US drone inspection &amp; monitoring</b>, 2025. Subsea and ground robots come on top.<span class="src">Research and Markets, 2025</span></p></div>
+        <div class="sam"><p class="k">Serviceable</p><div class="c"><b>$28M&ndash;<br>$84M</b></div>
+          <p class="t"><b>~1,000 US accounts</b> &times; $28K per vehicle, from 1 vehicle each to 3.<span class="src">Our estimate; named list in build</span></p></div>
+        <div class="som"><p class="k">Obtainable</p><div class="c"><b>$0.6&ndash;<br>1.2M</b></div>
+          <p class="t"><b>12 founding customers</b>, year-one cash. Starts with the signed LOI.<span class="src">Financial model v2</span></p></div>
       </div>
-      <p class="fine" style="margin-top:1.2rem">Account counts are estimates while the named list is built. Long term: commercial and defense edge autonomy is a multi-billion-dollar market.</p>
       <details class="more"><summary>More detail</summary><div class="body">
-        <p>The bottom-up US market starts from about 400 funded robotics and drone startups (SBIR/STTR awardees from 2024 to 2026 and major hardware accelerator cohorts) and about 600 compliance-driven inspection operators using drones, ground robots or ROVs for bridge, dam, port, utility, solar, tower and pipeline work. These counts are estimates while the named list is being built.</p>
-        <p>At one vehicle per account and $28,000 a year that is $28 million of annual recurring revenue; at three vehicles per account it is $84 million. Including startup pilots and operator installs, the first-year value is about $59 million.</p>
-        <p>The obtainable target is a founding cohort of 12 customers in 12 to 24 months: between $636,000 of first-year cash (every account a pilot plus one vehicle licence) and about $1.19 million (every account a two-vehicle install). It starts with the signed, non-binding subsea LOI.</p>
+        <p>Where this goes: physical AI, the market for AI that senses and acts in the physical world, was about $5 billion in 2025 and is projected to reach about $35 billion by 2031 (Mordor Intelligence: $5.06 billion to $34.89 billion; SNS Insider and others also estimate about $5 billion for 2025; published estimates range widely because definitions differ). mYa Solutions starts with inspection drones, then marine, ground robots and arms, on the same chip.</p>
+        <p>Total available market today: the US drone inspection and monitoring market was valued at about $4.3 billion in 2025 (Research and Markets, Drone Inspection and Monitoring Global Strategic Business Report), within a global market of about $14.8 billion. That figure covers drones only; subsea and ground inspection robots are additional.</p>
+        <p>Serviceable market: about 400 funded US robotics and drone startups (SBIR/STTR awardees from 2024 to 2026 and hardware accelerator cohorts) and about 600 compliance-driven inspection operators (bridges, dams, ports, utilities, solar, towers, pipelines, subsea). These counts are mYa Solutions estimates while the named list is being built. At $28,000 per vehicle per year that is $28 million of annual recurring revenue at one vehicle per account and $84 million at three; including pilots and installs, the first-year value is about $59 million.</p>
+        <p>Obtainable market: a founding cohort of 12 customers in 12 to 24 months, worth between about $636,000 of first-year cash (every account a pilot plus one vehicle licence) and about $1.19 million (every account a two-vehicle install). It starts with the signed, non-binding subsea LOI. Revenue to date is $0.</p>
       </div></details>
-
     </div>
   </section>
 
-  <section id="competition" class="slide sand2" data-title="Competition">
+  <section id="adoption" class="slide sand2" data-title="Adoption">
     <div class="in">
-      <p class="eyebrow">Competition · the four S's</p>
-      <h2>Speed · Safety · Sovereignty · <span class="em">Savings.</span></h2>
-      <div class="vs">
-        <div><h3>vs hiring in-house</h3><p>$150K–$200K+ a year and 3–6 months. We deliver in 30 days, no equity or headcount.</p></div>
-        <div><h3>vs cloud LLM wrappers</h3><p>Token bills, offline failure. Deterministic local loop, no cloud required.</p></div>
-        <div><h3>vs full-stack OEMs</h3><p>Locked hardware. Device-agnostic, on hardware you already own.</p></div>
-        <div><h3>vs bespoke consultancies</h3><p>Fragile one-off code. Reusable core plus a cryptographic black box.</p></div>
+      <p class="eyebrow">Adoption · how we find our first 12</p>
+      <h2>We go where teams <span class="em">have to prove it works.</span></h2>
+      <div class="adopt">
+        <div><p class="k">1 · Lists</p><h3>Just funded</h3><ul>
+          <li><b>SBIR / STTR awardees</b> in robotics and drones (public on SBIR.gov)</li>
+          <li><b>Accelerator graduates:</b> hardware cohorts, AFWERX, defense programs</li>
+          <li><b>Our LOI operator's</b> peers in subsea inspection</li></ul></div>
+        <div><p class="k">2 · Events</p><h3>Live demos</h3><ul>
+          <li><b>XPONENTIAL</b> · Miami Beach · 17&ndash;20 May 2027</li>
+          <li><b>Commercial UAV Expo</b> · Las Vegas · 7&ndash;9 Sep 2027</li>
+          <li><b>Ocean Business USA</b> · Newport, RI · 28&ndash;30 Sep 2027</li></ul></div>
+        <div><p class="k">3 · Proof moments</p><h3>Competitions &amp; grants</h3><ul>
+          <li><b>Maple Awards</b> · second round</li>
+          <li><b>Army xTech</b> and defense innovation challenges</li>
+          <li><b>Jean Autonomy Accelerator:</b> Maxie Run 01, Feb 2027</li></ul></div>
       </div>
-      <p class="tagline">Today companies build intelligence around machines. We build the intelligence layer machines are built around.</p>
+      <p class="trigger">The trigger: <span>they just got funded, and now they have to show it flies.</span></p>
       <details class="more"><summary>More detail</summary><div class="body">
-        <p>The strongest competitor is usually hiring in-house or doing nothing. Against hiring, JeanOS delivers in 30 days with no equity or headcount. Against cloud LLM wrappers, it runs a deterministic local loop with no cloud and no token bill. Against full-stack OEMs, it is device-agnostic and runs on hardware the customer already owns. Against bespoke consultancies, it is a reusable core with a cryptographic black box rather than one-off code.</p>
-        <p>Differentiation is stated in measurable deployment terms: integration time, token-free control loops, traceable decision logs and safety constraint performance.</p>
+        <p>mYa Solutions finds its first 12 customers through three channels. Lists: SBIR and STTR awardees in robotics and drones (the awards are public on SBIR.gov), hardware accelerator and defense program graduates, and peers of the subsea inspection operator that signed the non-binding LOI. These teams have just been funded and now have to prove their systems work, which is when a 30-day pilot is easiest to buy.</p>
+        <p>Events with live demos: XPONENTIAL in Miami Beach, 17 to 20 May 2027; Commercial UAV Expo in Las Vegas, 7 to 9 September 2027; and Ocean Business USA in Newport, Rhode Island, 28 to 30 September 2027.</p>
+        <p>Proof moments: competitions and grants including the Maple Awards (mYa Solutions is in the second round), Army xTech and other defense innovation challenges, and the Jean Autonomy Accelerator's first cohort, Maxie Run 01, targeted for 9 February 2027.</p>
       </div></details>
+    </div>
+  </section>
 
+  <section id="competition" class="slide" data-title="Competition">
+    <div class="in">
+      <p class="eyebrow">Competition</p>
+      <h2>They build giant brains. <span class="em">We ship one on your drone.</span></h2>
+      <div class="cmap">
+        <div class="plot" role="img" aria-label="Competition map: Jean alone in the corner that runs on hardware you already own and explains every decision">
+          <span class="ax t">Explains every decision · sealed record</span>
+          <span class="ax b">Learned end-to-end · harder to audit</span>
+          <span class="ax l">Buy their hardware</span>
+          <span class="ax r">Hardware you own</span>
+          <span class="dot jean" style="left:80%;top:20%">Jean</span>
+          <span class="dot" style="left:24%;top:62%">Skydio</span>
+          <span class="dot" style="left:33%;top:40%">Shield AI</span>
+          <span class="dot" style="left:72%;top:56%">Auterion</span>
+          <span class="dot" style="left:62%;top:78%">Skild AI</span>
+          <span class="dot" style="left:80%;top:70%">Physical Intelligence</span>
+          <span class="dot" style="left:66%;top:44%">FieldAI</span>
+          <span class="dot" style="left:30%;top:80%">In-house hire</span>
+        </div>
+        <div class="cside">
+          <h3>Speed · Safety · Sovereignty · Savings</h3>
+          <p>30 days, not a 6-month hire. Runs offline on hardware you already own. Every decision explained and sealed.</p>
+          <p class="tagline" style="margin-top:.8rem;color:var(--reef)">We build the layer machines are built around.</p>
+        </div>
+      </div>
+      <div class="whynow"><b>Why now</b>
+        <span><strong>Physical Intelligence</strong> $20.6B</span><span><strong>Skild AI</strong> $14B</span><span><strong>Shield AI</strong> $12.7B</span><span><strong>FieldAI</strong> ~$10B</span><span><strong>Auterion</strong> $1.75B</span>
+        <i>Reported 2026 valuations. Investors are paying billions for robot brains. Ours is built for the inspection fleets customers already own, with every decision sealed.</i></div>
+      <details class="more"><summary>More detail</summary><div class="body">
+        <p>The competition map places companies on two axes, as mYa Solutions reads their public materials: whether the customer buys the company's hardware or runs it on hardware they already own, and whether decisions are made by rules that can be audited and explained with a sealed record or learned end-to-end from data. Skydio sells its own drones. Shield AI sells aircraft such as the V-BAT and licenses its Hivemind autonomy. Auterion's operating system runs on many drones built on the open PX4 autopilot. Skild AI, Physical Intelligence and FieldAI build general-purpose robot foundation models trained on data. Hiring an in-house autonomy engineer is the most common alternative. JeanOS runs on hardware the customer already owns, with a deterministic safety core, plain-English explanations and a cryptographic black box.</p>
+        <p>Why now: investors are pouring money into robot brains. Reported 2026 valuations: Physical Intelligence about $20.6 billion (December 2026, Forbes and Reuters), Skild AI more than $14 billion (January 2026), Shield AI $12.7 billion (March 2026), FieldAI about $10 billion (October 2026, reported), and Auterion $1.75 billion (December 2026, Financial Times). These are large, general efforts; JeanOS is a pre-flashed module for inspection fleets that customers already own.</p>
+      </div></details>
     </div>
   </section>
 
@@ -466,7 +728,7 @@
 
 <nav class="nav" aria-label="Slides">
   <button class="arrow" type="button" id="prev" aria-label="Previous slide">←</button>
-  <span class="count" id="count">1 / 9</span>
+  <span class="count" id="count">1 / 11</span>
   <button class="arrow" type="button" id="next" aria-label="Next slide">→</button>
 </nav>
 
